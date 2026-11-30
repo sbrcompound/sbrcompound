@@ -2208,18 +2208,13 @@
   },
   "2026-09": {
    "countries": {
-    "1220": {
-     "name": "Canada",
-     "qty": 0.0,
-     "value": 0.0
-    },
     "2010": {
      "name": "Mexico",
      "qty": 15005.0,
      "value": 66472.0
     },
-    "4759": {
-     "name": "Italy",
+    "4280": {
+     "name": "Germany",
      "qty": 0.0,
      "value": 0.0
     },
@@ -2263,8 +2258,13 @@
      "qty": 40320.0,
      "value": 93744.0
     },
-    "7650": {
-     "name": "Liberia",
+    "7490": {
+     "name": "Ghana",
+     "qty": 0.0,
+     "value": 0.0
+    },
+    "7530": {
+     "name": "Nigeria",
      "qty": 0.0,
      "value": 0.0
     }

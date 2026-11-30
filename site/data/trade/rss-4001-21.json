@@ -37,13 +37,7 @@
    "value": 52224.0
   },
   {
-   "name": "Canada",
-   "qty": 0.0,
-   "share_pct": 0.0,
-   "value": 0.0
-  },
-  {
-   "name": "Italy",
+   "name": "Germany",
    "qty": 0.0,
    "share_pct": 0.0,
    "value": 0.0
@@ -56,6 +50,12 @@
   },
   {
    "name": "China",
+   "qty": 0.0,
+   "share_pct": 0.0,
+   "value": 0.0
+  },
+  {
+   "name": "Guinea",
    "qty": 0.0,
    "share_pct": 0.0,
    "value": 0.0
