@@ -5,11 +5,10 @@
   "warnings": []
  },
  "news": {
-  "at": "2026-11-29T21:52:34Z",
+  "at": "2026-11-30T01:20:01Z",
   "ok": true,
   "warnings": [
-   "Recycling Today: mismatched tag: line 7, column 9",
-   "Rubber Journal Asia: Gave up on https://rubberjournalasia.com/feed/: HTTP Error 503: Service Temporarily Unavailable"
+   "Rubber Journal Asia: Gave up on https://rubberjournalasia.com/feed/: HTTP Error 508: Loop Detected"
   ]
  },
  "oil": {
