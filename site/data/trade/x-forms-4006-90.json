@@ -3,60 +3,70 @@
   {
    "name": "Germany",
    "qty": 11171.0,
+   "qty_share_pct": 2.0,
    "share_pct": 19.2,
    "value": 951145.0
   },
   {
    "name": "Canada",
    "qty": 7841.0,
+   "qty_share_pct": 1.4,
    "share_pct": 12.2,
    "value": 606377.0
   },
   {
    "name": "United Kingdom",
    "qty": 10598.0,
+   "qty_share_pct": 1.9,
    "share_pct": 12.2,
    "value": 605453.0
   },
   {
    "name": "India",
    "qty": 454453.0,
+   "qty_share_pct": 83.0,
    "share_pct": 9.2,
    "value": 453906.0
   },
   {
    "name": "Mexico",
    "qty": 17974.0,
+   "qty_share_pct": 3.3,
    "share_pct": 8.1,
    "value": 399499.0
   },
   {
    "name": "Singapore",
    "qty": 2036.0,
+   "qty_share_pct": 0.4,
    "share_pct": 7.4,
    "value": 364332.0
   },
   {
    "name": "Ireland",
    "qty": 2157.0,
+   "qty_share_pct": 0.4,
    "share_pct": 3.5,
    "value": 174800.0
   },
   {
    "name": "Italy",
    "qty": 3419.0,
+   "qty_share_pct": 0.6,
    "share_pct": 3.2,
    "value": 156265.0
   },
   {
    "name": "Malaysia",
    "qty": 656.0,
+   "qty_share_pct": 0.1,
    "share_pct": 2.8,
    "value": 140712.0
   },
   {
    "name": "Dominican Republic",
    "qty": 300.0,
+   "qty_share_pct": 0.1,
    "share_pct": 2.6,
    "value": 127055.0
   }

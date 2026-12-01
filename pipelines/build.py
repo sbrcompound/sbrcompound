@@ -124,11 +124,13 @@ def trade_line(line):
         "spark": [[m, data[m][key]] for m in ms[-24:]],
     }
     total = data[last]["value"] or 1
+    total_qty = data[last]["qty"] or 0
     detail = {
         **{k: summary[k] for k in ("id", "label", "hts", "flow", "unit", "latest_month")},
         "months": [{"month": m, "qty": data[m]["qty"], "value": data[m]["value"], "unit_value": uv(data[m])} for m in ms],
         "countries": sorted(
-            [{"name": c["name"], "value": c["value"], "qty": c["qty"], "share_pct": round(c["value"] / total * 100, 1)}
+            [{"name": c["name"], "value": c["value"], "qty": c["qty"], "share_pct": round(c["value"] / total * 100, 1),
+              "qty_share_pct": round(c["qty"] / total_qty * 100, 1) if total_qty > 0 and c["qty"] > 0 else None}
              for c in data[last]["countries"].values()],
             key=lambda c: -c["value"])[:10],
     }

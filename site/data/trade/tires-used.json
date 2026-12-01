@@ -3,60 +3,70 @@
   {
    "name": "Japan",
    "qty": 0.0,
+   "qty_share_pct": null,
    "share_pct": 29.1,
    "value": 531349.0
   },
   {
    "name": "Canada",
    "qty": 0.0,
+   "qty_share_pct": null,
    "share_pct": 17.3,
    "value": 314929.0
   },
   {
    "name": "Thailand",
    "qty": 0.0,
+   "qty_share_pct": null,
    "share_pct": 15.1,
    "value": 275197.0
   },
   {
    "name": "Germany",
    "qty": 0.0,
+   "qty_share_pct": null,
    "share_pct": 8.3,
    "value": 151606.0
   },
   {
    "name": "Spain",
    "qty": 0.0,
+   "qty_share_pct": null,
    "share_pct": 5.8,
    "value": 106203.0
   },
   {
    "name": "France",
    "qty": 0.0,
+   "qty_share_pct": null,
    "share_pct": 5.2,
    "value": 94548.0
   },
   {
    "name": "Korea, South",
    "qty": 0.0,
+   "qty_share_pct": null,
    "share_pct": 3.5,
    "value": 63434.0
   },
   {
    "name": "United Kingdom",
    "qty": 0.0,
+   "qty_share_pct": null,
    "share_pct": 3.1,
    "value": 57259.0
   },
   {
    "name": "China",
    "qty": 0.0,
+   "qty_share_pct": null,
    "share_pct": 3.0,
    "value": 54521.0
   },
   {
    "name": "Netherlands",
    "qty": 0.0,
+   "qty_share_pct": null,
    "share_pct": 1.9,
    "value": 35266.0
   }
