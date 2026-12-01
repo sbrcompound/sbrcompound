@@ -227,3 +227,4 @@ main.wrap > h2:first-child { margin-top: 8px; }
 .slab a { color: var(--link); }
 .index-meta .up { color: var(--up); }
 .index-meta .down { color: var(--down); }
+.chart-block[data-p^="fillers"] { --c: var(--ink); }
