@@ -181,14 +181,19 @@ def build():
 
     rubber = {k: monthly_block(wb.get(k, {}).get("months", {})) for k in ("tsr20", "rss3")}
     oil_out = {k: daily_block(oil.get(k, {})) for k in ("brent", "wti")}
-    # Carbon black: U.S. import value per kg (HTS 2803.00.0010), month by month, as a price line.
-    cb = (store.load(raw(os.path.join("trade", "2803000010_imports.json"))) or {}).get("months", {})
-    cb_uv = {}
-    for m in cb:
-        win = [cb.get(M.add(m, -k)) for k in range(3)]
-        if all(w and w.get("qty") for w in win):
-            cb_uv[m] = sum(w["value"] for w in win) / sum(w["qty"] for w in win)
-    fillers_out = {"carbon_black": monthly_block(cb_uv)}
+    # Import value per kg, as a 3-month rolling average, used as a monthly price line where no
+    # free published price exists (carbon black, E-SBR, S-SBR, polybutadiene).
+    def import_uv(file_key):
+        ms = (store.load(raw(os.path.join("trade", f"{file_key}_imports.json"))) or {}).get("months", {})
+        out = {}
+        for m in ms:
+            win = [ms.get(M.add(m, -k)) for k in range(3)]
+            if all(w and w.get("qty") for w in win):
+                out[m] = sum(w["value"] for w in win) / sum(w["qty"] for w in win)
+        return out
+    fillers_out = {"carbon_black": monthly_block(import_uv("2803000010"))}
+    for k, fk in (("esbr", "4002190015"), ("ssbr", "4002190016"), ("br", "4002200000")):
+        rubber[k] = monthly_block(import_uv(fk))
     diesel = store.load(raw("diesel.json"), {})
     diesel_out = {k: daily_block(diesel.get(k, {}), keep=160) for k in ("us", "lower_atlantic", "gulf_coast")}
     fx_out = {}

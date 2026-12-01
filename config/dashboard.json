@@ -155,12 +155,32 @@
           "countries": true
         },
         {
-          "id": "esbr-4002-19",
-          "label": "SBR in bales",
+          "id": "sbr-4002-19",
+          "label": "SBR, all dry forms",
           "hts": "4002.19.00",
           "flow": "imports",
           "codes": [
             "400219*"
+          ],
+          "countries": true
+        },
+        {
+          "id": "esbr-4002-19-0015",
+          "label": "E-SBR in bales",
+          "hts": "4002.19.0015",
+          "flow": "imports",
+          "codes": [
+            "4002190015"
+          ],
+          "countries": true
+        },
+        {
+          "id": "ssbr-4002-19-0016",
+          "label": "S-SBR in bales",
+          "hts": "4002.19.0016",
+          "flow": "imports",
+          "codes": [
+            "4002190016"
           ],
           "countries": true
         },
