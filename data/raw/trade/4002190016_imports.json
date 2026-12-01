@@ -1,0 +1,2221 @@
+{
+ "code": "4002190016",
+ "flow": "imports",
+ "months": {
+  "2023-12": {
+   "countries": {
+    "2010": {
+     "name": "Mexico",
+     "qty": 850780.0,
+     "value": 1764418.0
+    },
+    "4120": {
+     "name": "United Kingdom",
+     "qty": 67311.0,
+     "value": 145398.0
+    },
+    "4279": {
+     "name": "France",
+     "qty": 469740.0,
+     "value": 1315666.0
+    },
+    "4280": {
+     "name": "Germany",
+     "qty": 642272.0,
+     "value": 1426246.0
+    },
+    "4370": {
+     "name": "Hungary",
+     "qty": 16800.0,
+     "value": 60614.0
+    },
+    "5490": {
+     "name": "Thailand",
+     "qty": 240450.0,
+     "value": 581262.0
+    },
+    "5590": {
+     "name": "Singapore",
+     "qty": 869400.0,
+     "value": 1982621.0
+    },
+    "5600": {
+     "name": "Indonesia",
+     "qty": 277006.0,
+     "value": 955948.0
+    },
+    "5700": {
+     "name": "China",
+     "qty": 0.0,
+     "value": 0.0
+    },
+    "5800": {
+     "name": "Korea, South",
+     "qty": 570054.0,
+     "value": 1360934.0
+    },
+    "5830": {
+     "name": "Taiwan",
+     "qty": 52920.0,
+     "value": 99966.0
+    },
+    "5880": {
+     "name": "Japan",
+     "qty": 140139.0,
+     "value": 422691.0
+    }
+   },
+   "qty": 4196872.0,
+   "value": 10115764.0
+  },
+  "2024-01": {
+   "countries": {
+    "2010": {
+     "name": "Mexico",
+     "qty": 663617.0,
+     "value": 1009158.0
+    },
+    "4120": {
+     "name": "United Kingdom",
+     "qty": 107219.0,
+     "value": 226342.0
+    },
+    "4279": {
+     "name": "France",
+     "qty": 1017051.0,
+     "value": 3329910.0
+    },
+    "4280": {
+     "name": "Germany",
+     "qty": 1139408.0,
+     "value": 2568289.0
+    },
+    "4370": {
+     "name": "Hungary",
+     "qty": 33600.0,
+     "value": 128150.0
+    },
+    "4550": {
+     "name": "Poland",
+     "qty": 612844.0,
+     "value": 1301250.0
+    },
+    "5490": {
+     "name": "Thailand",
+     "qty": 206850.0,
+     "value": 491344.0
+    },
+    "5590": {
+     "name": "Singapore",
+     "qty": 611720.0,
+     "value": 1479967.0
+    },
+    "5600": {
+     "name": "Indonesia",
+     "qty": 763590.0,
+     "value": 2528327.0
+    },
+    "5800": {
+     "name": "Korea, South",
+     "qty": 990630.0,
+     "value": 2257156.0
+    },
+    "5830": {
+     "name": "Taiwan",
+     "qty": 52920.0,
+     "value": 108804.0
+    },
+    "5880": {
+     "name": "Japan",
+     "qty": 156161.0,
+     "value": 484099.0
+    }
+   },
+   "qty": 6355610.0,
+   "value": 15912796.0
+  },
+  "2024-02": {
+   "countries": {
+    "2010": {
+     "name": "Mexico",
+     "qty": 678124.0,
+     "value": 1310312.0
+    },
+    "4120": {
+     "name": "United Kingdom",
+     "qty": 0.0,
+     "value": 0.0
+    },
+    "4279": {
+     "name": "France",
+     "qty": 358706.0,
+     "value": 824930.0
+    },
+    "4280": {
+     "name": "Germany",
+     "qty": 768000.0,
+     "value": 1813439.0
+    },
+    "4370": {
+     "name": "Hungary",
+     "qty": 33600.0,
+     "value": 125126.0
+    },
+    "4550": {
+     "name": "Poland",
+     "qty": 406886.0,
+     "value": 751597.0
+    },
+    "5490": {
+     "name": "Thailand",
+     "qty": 319200.0,
+     "value": 760957.0
+    },
+    "5590": {
+     "name": "Singapore",
+     "qty": 1237757.0,
+     "value": 2933648.0
+    },
+    "5600": {
+     "name": "Indonesia",
+     "qty": 295072.0,
+     "value": 909722.0
+    },
+    "5800": {
+     "name": "Korea, South",
+     "qty": 1088523.0,
+     "value": 2523429.0
+    },
+    "5830": {
+     "name": "Taiwan",
+     "qty": 0.0,
+     "value": 0.0
+    },
+    "5880": {
+     "name": "Japan",
+     "qty": 20703.0,
+     "value": 59448.0
+    }
+   },
+   "qty": 5206571.0,
+   "value": 12012608.0
+  },
+  "2024-03": {
+   "countries": {
+    "2010": {
+     "name": "Mexico",
+     "qty": 656974.0,
+     "value": 1362953.0
+    },
+    "4120": {
+     "name": "United Kingdom",
+     "qty": 0.0,
+     "value": 0.0
+    },
+    "4279": {
+     "name": "France",
+     "qty": 666255.0,
+     "value": 1972451.0
+    },
+    "4280": {
+     "name": "Germany",
+     "qty": 1087680.0,
+     "value": 2546178.0
+    },
+    "4370": {
+     "name": "Hungary",
+     "qty": 0.0,
+     "value": 0.0
+    },
+    "4550": {
+     "name": "Poland",
+     "qty": 521263.0,
+     "value": 856765.0
+    },
+    "5490": {
+     "name": "Thailand",
+     "qty": 274050.0,
+     "value": 696325.0
+    },
+    "5590": {
+     "name": "Singapore",
+     "qty": 1173480.0,
+     "value": 2796746.0
+    },
+    "5600": {
+     "name": "Indonesia",
+     "qty": 848384.0,
+     "value": 2310652.0
+    },
+    "5800": {
+     "name": "Korea, South",
+     "qty": 1064256.0,
+     "value": 2677760.0
+    },
+    "5830": {
+     "name": "Taiwan",
+     "qty": 88200.0,
+     "value": 171902.0
+    },
+    "5880": {
+     "name": "Japan",
+     "qty": 57505.0,
+     "value": 206486.0
+    }
+   },
+   "qty": 6438047.0,
+   "value": 15598218.0
+  },
+  "2024-04": {
+   "countries": {
+    "2010": {
+     "name": "Mexico",
+     "qty": 1811468.0,
+     "value": 4211804.0
+    },
+    "4120": {
+     "name": "United Kingdom",
+     "qty": 84652.0,
+     "value": 229077.0
+    },
+    "4279": {
+     "name": "France",
+     "qty": 437099.0,
+     "value": 907788.0
+    },
+    "4280": {
+     "name": "Germany",
+     "qty": 916960.0,
+     "value": 2139465.0
+    },
+    "4370": {
+     "name": "Hungary",
+     "qty": 0.0,
+     "value": 0.0
+    },
+    "4550": {
+     "name": "Poland",
+     "qty": 1210334.0,
+     "value": 2063590.0
+    },
+    "5490": {
+     "name": "Thailand",
+     "qty": 168000.0,
+     "value": 434230.0
+    },
+    "5590": {
+     "name": "Singapore",
+     "qty": 1664460.0,
+     "value": 4160610.0
+    },
+    "5600": {
+     "name": "Indonesia",
+     "qty": 454778.0,
+     "value": 1229955.0
+    },
+    "5800": {
+     "name": "Korea, South",
+     "qty": 743784.0,
+     "value": 1820103.0
+    },
+    "5830": {
+     "name": "Taiwan",
+     "qty": 35280.0,
+     "value": 71407.0
+    },
+    "5880": {
+     "name": "Japan",
+     "qty": 56700.0,
+     "value": 183374.0
+    }
+   },
+   "qty": 7583515.0,
+   "value": 17451403.0
+  },
+  "2024-05": {
+   "countries": {
+    "2010": {
+     "name": "Mexico",
+     "qty": 740236.0,
+     "value": 1759055.0
+    },
+    "3510": {
+     "name": "Brazil",
+     "qty": 254651.0,
+     "value": 409213.0
+    },
+    "4120": {
+     "name": "United Kingdom",
+     "qty": 0.0,
+     "value": 0.0
+    },
+    "4279": {
+     "name": "France",
+     "qty": 305116.0,
+     "value": 1106603.0
+    },
+    "4280": {
+     "name": "Germany",
+     "qty": 869056.0,
+     "value": 2137210.0
+    },
+    "4550": {
+     "name": "Poland",
+     "qty": 1208499.0,
+     "value": 1848395.0
+    },
+    "5490": {
+     "name": "Thailand",
+     "qty": 168000.0,
+     "value": 447805.0
+    },
+    "5590": {
+     "name": "Singapore",
+     "qty": 959280.0,
+     "value": 2344898.0
+    },
+    "5600": {
+     "name": "Indonesia",
+     "qty": 355416.0,
+     "value": 932917.0
+    },
+    "5800": {
+     "name": "Korea, South",
+     "qty": 985110.0,
+     "value": 2444588.0
+    },
+    "5830": {
+     "name": "Taiwan",
+     "qty": 70560.0,
+     "value": 156714.0
+    },
+    "5880": {
+     "name": "Japan",
+     "qty": 117600.0,
+     "value": 319377.0
+    }
+   },
+   "qty": 6033524.0,
+   "value": 13906775.0
+  },
+  "2024-06": {
+   "countries": {
+    "2010": {
+     "name": "Mexico",
+     "qty": 529799.0,
+     "value": 1298571.0
+    },
+    "3510": {
+     "name": "Brazil",
+     "qty": 760946.0,
+     "value": 1221766.0
+    },
+    "4279": {
+     "name": "France",
+     "qty": 622791.0,
+     "value": 1517918.0
+    },
+    "4280": {
+     "name": "Germany",
+     "qty": 970328.0,
+     "value": 2387290.0
+    },
+    "4370": {
+     "name": "Hungary",
+     "qty": 16800.0,
+     "value": 62160.0
+    },
+    "4550": {
+     "name": "Poland",
+     "qty": 609648.0,
+     "value": 1126580.0
+    },
+    "5490": {
+     "name": "Thailand",
+     "qty": 186480.0,
+     "value": 480597.0
+    },
+    "5590": {
+     "name": "Singapore",
+     "qty": 768208.0,
+     "value": 1756974.0
+    },
+    "5600": {
+     "name": "Indonesia",
+     "qty": 296922.0,
+     "value": 812642.0
+    },
+    "5800": {
+     "name": "Korea, South",
+     "qty": 869822.0,
+     "value": 2121793.0
+    },
+    "5830": {
+     "name": "Taiwan",
+     "qty": 35280.0,
+     "value": 78357.0
+    },
+    "5880": {
+     "name": "Japan",
+     "qty": 558194.0,
+     "value": 1351052.0
+    }
+   },
+   "qty": 6225218.0,
+   "value": 14215700.0
+  },
+  "2024-07": {
+   "countries": {
+    "2010": {
+     "name": "Mexico",
+     "qty": 1304387.0,
+     "value": 3114561.0
+    },
+    "3510": {
+     "name": "Brazil",
+     "qty": 1015174.0,
+     "value": 1872865.0
+    },
+    "4279": {
+     "name": "France",
+     "qty": 364726.0,
+     "value": 1098819.0
+    },
+    "4280": {
+     "name": "Germany",
+     "qty": 1014660.0,
+     "value": 2567877.0
+    },
+    "4370": {
+     "name": "Hungary",
+     "qty": 16800.0,
+     "value": 62160.0
+    },
+    "4550": {
+     "name": "Poland",
+     "qty": 512333.0,
+     "value": 777567.0
+    },
+    "5490": {
+     "name": "Thailand",
+     "qty": 218400.0,
+     "value": 582137.0
+    },
+    "5590": {
+     "name": "Singapore",
+     "qty": 711124.0,
+     "value": 1818031.0
+    },
+    "5600": {
+     "name": "Indonesia",
+     "qty": 178172.0,
+     "value": 556093.0
+    },
+    "5700": {
+     "name": "China",
+     "qty": 307.0,
+     "value": 7930.0
+    },
+    "5800": {
+     "name": "Korea, South",
+     "qty": 1039692.0,
+     "value": 2932595.0
+    },
+    "5880": {
+     "name": "Japan",
+     "qty": 461849.0,
+     "value": 1003775.0
+    }
+   },
+   "qty": 6838581.0,
+   "value": 16398812.0
+  },
+  "2024-08": {
+   "countries": {
+    "1220": {
+     "name": "Canada",
+     "qty": 4402.0,
+     "value": 16878.0
+    },
+    "2010": {
+     "name": "Mexico",
+     "qty": 672423.0,
+     "value": 1569524.0
+    },
+    "4279": {
+     "name": "France",
+     "qty": 885896.0,
+     "value": 2969564.0
+    },
+    "4280": {
+     "name": "Germany",
+     "qty": 661401.0,
+     "value": 1713718.0
+    },
+    "4370": {
+     "name": "Hungary",
+     "qty": 16800.0,
+     "value": 65386.0
+    },
+    "4550": {
+     "name": "Poland",
+     "qty": 429920.0,
+     "value": 919094.0
+    },
+    "5490": {
+     "name": "Thailand",
+     "qty": 233100.0,
+     "value": 618728.0
+    },
+    "5590": {
+     "name": "Singapore",
+     "qty": 462000.0,
+     "value": 1218722.0
+    },
+    "5600": {
+     "name": "Indonesia",
+     "qty": 177362.0,
+     "value": 569405.0
+    },
+    "5800": {
+     "name": "Korea, South",
+     "qty": 1833894.0,
+     "value": 5056146.0
+    },
+    "5830": {
+     "name": "Taiwan",
+     "qty": 35280.0,
+     "value": 83261.0
+    },
+    "5880": {
+     "name": "Japan",
+     "qty": 73500.0,
+     "value": 189717.0
+    }
+   },
+   "qty": 5485978.0,
+   "value": 14990143.0
+  },
+  "2024-09": {
+   "countries": {
+    "2010": {
+     "name": "Mexico",
+     "qty": 710587.0,
+     "value": 1708496.0
+    },
+    "3310": {
+     "name": "Ecuador",
+     "qty": 11550.0,
+     "value": 55209.0
+    },
+    "4279": {
+     "name": "France",
+     "qty": 814215.0,
+     "value": 1517348.0
+    },
+    "4280": {
+     "name": "Germany",
+     "qty": 399400.0,
+     "value": 1239976.0
+    },
+    "4550": {
+     "name": "Poland",
+     "qty": 474126.0,
+     "value": 986002.0
+    },
+    "5490": {
+     "name": "Thailand",
+     "qty": 252000.0,
+     "value": 706196.0
+    },
+    "5590": {
+     "name": "Singapore",
+     "qty": 651835.0,
+     "value": 1738049.0
+    },
+    "5600": {
+     "name": "Indonesia",
+     "qty": 177849.0,
+     "value": 523369.0
+    },
+    "5700": {
+     "name": "China",
+     "qty": 0.0,
+     "value": 0.0
+    },
+    "5800": {
+     "name": "Korea, South",
+     "qty": 1298336.0,
+     "value": 3301343.0
+    },
+    "5830": {
+     "name": "Taiwan",
+     "qty": 0.0,
+     "value": 0.0
+    },
+    "5880": {
+     "name": "Japan",
+     "qty": 313368.0,
+     "value": 805522.0
+    }
+   },
+   "qty": 5103266.0,
+   "value": 12581510.0
+  },
+  "2024-10": {
+   "countries": {
+    "1220": {
+     "name": "Canada",
+     "qty": 17907.0,
+     "value": 40663.0
+    },
+    "2010": {
+     "name": "Mexico",
+     "qty": 696400.0,
+     "value": 1620334.0
+    },
+    "4210": {
+     "name": "Netherlands",
+     "qty": 696.0,
+     "value": 2176.0
+    },
+    "4279": {
+     "name": "France",
+     "qty": 986633.0,
+     "value": 2510619.0
+    },
+    "4280": {
+     "name": "Germany",
+     "qty": 744256.0,
+     "value": 1931636.0
+    },
+    "4550": {
+     "name": "Poland",
+     "qty": 510173.0,
+     "value": 888790.0
+    },
+    "5490": {
+     "name": "Thailand",
+     "qty": 169680.0,
+     "value": 473053.0
+    },
+    "5590": {
+     "name": "Singapore",
+     "qty": 778260.0,
+     "value": 2142158.0
+    },
+    "5600": {
+     "name": "Indonesia",
+     "qty": 39456.0,
+     "value": 130032.0
+    },
+    "5700": {
+     "name": "China",
+     "qty": 9072.0,
+     "value": 23405.0
+    },
+    "5800": {
+     "name": "Korea, South",
+     "qty": 1206516.0,
+     "value": 3482184.0
+    },
+    "5880": {
+     "name": "Japan",
+     "qty": 574540.0,
+     "value": 1665638.0
+    }
+   },
+   "qty": 5733589.0,
+   "value": 14910688.0
+  },
+  "2024-11": {
+   "countries": {
+    "2010": {
+     "name": "Mexico",
+     "qty": 425049.0,
+     "value": 981090.0
+    },
+    "3510": {
+     "name": "Brazil",
+     "qty": 90776.0,
+     "value": 155162.0
+    },
+    "4279": {
+     "name": "France",
+     "qty": 340031.0,
+     "value": 1225093.0
+    },
+    "4280": {
+     "name": "Germany",
+     "qty": 469382.0,
+     "value": 1241927.0
+    },
+    "4550": {
+     "name": "Poland",
+     "qty": 376900.0,
+     "value": 852995.0
+    },
+    "4759": {
+     "name": "Italy",
+     "qty": 2000.0,
+     "value": 9373.0
+    },
+    "5490": {
+     "name": "Thailand",
+     "qty": 100800.0,
+     "value": 285465.0
+    },
+    "5590": {
+     "name": "Singapore",
+     "qty": 488040.0,
+     "value": 1345434.0
+    },
+    "5600": {
+     "name": "Indonesia",
+     "qty": 59054.0,
+     "value": 194946.0
+    },
+    "5800": {
+     "name": "Korea, South",
+     "qty": 979716.0,
+     "value": 2889533.0
+    },
+    "5830": {
+     "name": "Taiwan",
+     "qty": 38427.0,
+     "value": 112671.0
+    },
+    "5880": {
+     "name": "Japan",
+     "qty": 129040.0,
+     "value": 432460.0
+    }
+   },
+   "qty": 3499215.0,
+   "value": 9726149.0
+  },
+  "2024-12": {
+   "countries": {
+    "2010": {
+     "name": "Mexico",
+     "qty": 342727.0,
+     "value": 758126.0
+    },
+    "3510": {
+     "name": "Brazil",
+     "qty": 418073.0,
+     "value": 710633.0
+    },
+    "4279": {
+     "name": "France",
+     "qty": 625293.0,
+     "value": 1712733.0
+    },
+    "4280": {
+     "name": "Germany",
+     "qty": 560698.0,
+     "value": 1421497.0
+    },
+    "4370": {
+     "name": "Hungary",
+     "qty": 151200.0,
+     "value": 439220.0
+    },
+    "4550": {
+     "name": "Poland",
+     "qty": 84653.0,
+     "value": 194027.0
+    },
+    "4759": {
+     "name": "Italy",
+     "qty": 80624.0,
+     "value": 62632.0
+    },
+    "5490": {
+     "name": "Thailand",
+     "qty": 86100.0,
+     "value": 246939.0
+    },
+    "5590": {
+     "name": "Singapore",
+     "qty": 537600.0,
+     "value": 1475412.0
+    },
+    "5600": {
+     "name": "Indonesia",
+     "qty": 98289.0,
+     "value": 340397.0
+    },
+    "5800": {
+     "name": "Korea, South",
+     "qty": 650556.0,
+     "value": 1779268.0
+    },
+    "5880": {
+     "name": "Japan",
+     "qty": 296304.0,
+     "value": 815585.0
+    }
+   },
+   "qty": 3951798.0,
+   "value": 10008332.0
+  },
+  "2025-01": {
+   "countries": {
+    "1220": {
+     "name": "Canada",
+     "qty": 9829.0,
+     "value": 34303.0
+    },
+    "2010": {
+     "name": "Mexico",
+     "qty": 275818.0,
+     "value": 602285.0
+    },
+    "4279": {
+     "name": "France",
+     "qty": 161719.0,
+     "value": 510210.0
+    },
+    "4280": {
+     "name": "Germany",
+     "qty": 949712.0,
+     "value": 2438428.0
+    },
+    "4370": {
+     "name": "Hungary",
+     "qty": 184800.0,
+     "value": 496978.0
+    },
+    "4550": {
+     "name": "Poland",
+     "qty": 127914.0,
+     "value": 249332.0
+    },
+    "5490": {
+     "name": "Thailand",
+     "qty": 95550.0,
+     "value": 302640.0
+    },
+    "5590": {
+     "name": "Singapore",
+     "qty": 388080.0,
+     "value": 954779.0
+    },
+    "5600": {
+     "name": "Indonesia",
+     "qty": 765839.0,
+     "value": 2745035.0
+    },
+    "5800": {
+     "name": "Korea, South",
+     "qty": 1113067.0,
+     "value": 3025629.0
+    },
+    "5830": {
+     "name": "Taiwan",
+     "qty": 17640.0,
+     "value": 46499.0
+    },
+    "5880": {
+     "name": "Japan",
+     "qty": 362755.0,
+     "value": 1239930.0
+    }
+   },
+   "qty": 4452723.0,
+   "value": 12646048.0
+  },
+  "2025-02": {
+   "countries": {
+    "2010": {
+     "name": "Mexico",
+     "qty": 1432630.0,
+     "value": 2862889.0
+    },
+    "4210": {
+     "name": "Netherlands",
+     "qty": 300.0,
+     "value": 910.0
+    },
+    "4279": {
+     "name": "France",
+     "qty": 634733.0,
+     "value": 1899843.0
+    },
+    "4280": {
+     "name": "Germany",
+     "qty": 1261110.0,
+     "value": 3147814.0
+    },
+    "4370": {
+     "name": "Hungary",
+     "qty": 106050.0,
+     "value": 313157.0
+    },
+    "4550": {
+     "name": "Poland",
+     "qty": 609584.0,
+     "value": 1340601.0
+    },
+    "4759": {
+     "name": "Italy",
+     "qty": 4086.0,
+     "value": 10822.0
+    },
+    "5490": {
+     "name": "Thailand",
+     "qty": 191100.0,
+     "value": 580831.0
+    },
+    "5590": {
+     "name": "Singapore",
+     "qty": 863520.0,
+     "value": 2308498.0
+    },
+    "5600": {
+     "name": "Indonesia",
+     "qty": 472833.0,
+     "value": 1569977.0
+    },
+    "5800": {
+     "name": "Korea, South",
+     "qty": 1262004.0,
+     "value": 3301396.0
+    },
+    "5880": {
+     "name": "Japan",
+     "qty": 90262.0,
+     "value": 344619.0
+    }
+   },
+   "qty": 6928212.0,
+   "value": 17681357.0
+  },
+  "2025-03": {
+   "countries": {
+    "2010": {
+     "name": "Mexico",
+     "qty": 1098678.0,
+     "value": 2247374.0
+    },
+    "4279": {
+     "name": "France",
+     "qty": 879187.0,
+     "value": 2477257.0
+    },
+    "4280": {
+     "name": "Germany",
+     "qty": 349680.0,
+     "value": 882794.0
+    },
+    "4370": {
+     "name": "Hungary",
+     "qty": 302400.0,
+     "value": 994256.0
+    },
+    "4550": {
+     "name": "Poland",
+     "qty": 959389.0,
+     "value": 1346884.0
+    },
+    "4700": {
+     "name": "Spain",
+     "qty": 22553.0,
+     "value": 9384.0
+    },
+    "5490": {
+     "name": "Thailand",
+     "qty": 45780.0,
+     "value": 124797.0
+    },
+    "5590": {
+     "name": "Singapore",
+     "qty": 1041600.0,
+     "value": 2732445.0
+    },
+    "5600": {
+     "name": "Indonesia",
+     "qty": 39344.0,
+     "value": 127230.0
+    },
+    "5800": {
+     "name": "Korea, South",
+     "qty": 1028040.0,
+     "value": 2637364.0
+    },
+    "5830": {
+     "name": "Taiwan",
+     "qty": 17640.0,
+     "value": 39778.0
+    },
+    "5880": {
+     "name": "Japan",
+     "qty": 81564.0,
+     "value": 323220.0
+    }
+   },
+   "qty": 5865855.0,
+   "value": 13942783.0
+  },
+  "2025-04": {
+   "countries": {
+    "2010": {
+     "name": "Mexico",
+     "qty": 696720.0,
+     "value": 1468267.0
+    },
+    "4210": {
+     "name": "Netherlands",
+     "qty": 0.0,
+     "value": 0.0
+    },
+    "4279": {
+     "name": "France",
+     "qty": 476881.0,
+     "value": 1314372.0
+    },
+    "4280": {
+     "name": "Germany",
+     "qty": 1062720.0,
+     "value": 2735557.0
+    },
+    "4370": {
+     "name": "Hungary",
+     "qty": 235200.0,
+     "value": 649492.0
+    },
+    "4550": {
+     "name": "Poland",
+     "qty": 738869.0,
+     "value": 911957.0
+    },
+    "5490": {
+     "name": "Thailand",
+     "qty": 119280.0,
+     "value": 337970.0
+    },
+    "5590": {
+     "name": "Singapore",
+     "qty": 554400.0,
+     "value": 1453316.0
+    },
+    "5600": {
+     "name": "Indonesia",
+     "qty": 294595.0,
+     "value": 843079.0
+    },
+    "5800": {
+     "name": "Korea, South",
+     "qty": 2523830.0,
+     "value": 6402913.0
+    },
+    "5830": {
+     "name": "Taiwan",
+     "qty": 35280.0,
+     "value": 91304.0
+    },
+    "5880": {
+     "name": "Japan",
+     "qty": 36750.0,
+     "value": 107084.0
+    }
+   },
+   "qty": 6774525.0,
+   "value": 16315311.0
+  },
+  "2025-05": {
+   "countries": {
+    "2010": {
+     "name": "Mexico",
+     "qty": 505193.0,
+     "value": 990734.0
+    },
+    "4210": {
+     "name": "Netherlands",
+     "qty": 0.0,
+     "value": 0.0
+    },
+    "4279": {
+     "name": "France",
+     "qty": 628389.0,
+     "value": 1578616.0
+    },
+    "4280": {
+     "name": "Germany",
+     "qty": 802765.0,
+     "value": 2083557.0
+    },
+    "4370": {
+     "name": "Hungary",
+     "qty": 100800.0,
+     "value": 303255.0
+    },
+    "4550": {
+     "name": "Poland",
+     "qty": 615219.0,
+     "value": 610439.0
+    },
+    "5490": {
+     "name": "Thailand",
+     "qty": 117600.0,
+     "value": 358372.0
+    },
+    "5590": {
+     "name": "Singapore",
+     "qty": 840000.0,
+     "value": 2278604.0
+    },
+    "5600": {
+     "name": "Indonesia",
+     "qty": 78533.0,
+     "value": 234025.0
+    },
+    "5800": {
+     "name": "Korea, South",
+     "qty": 885058.0,
+     "value": 2342358.0
+    },
+    "5830": {
+     "name": "Taiwan",
+     "qty": 35280.0,
+     "value": 79944.0
+    },
+    "5880": {
+     "name": "Japan",
+     "qty": 73873.0,
+     "value": 160987.0
+    }
+   },
+   "qty": 4682710.0,
+   "value": 11020891.0
+  },
+  "2025-06": {
+   "countries": {
+    "2010": {
+     "name": "Mexico",
+     "qty": 444340.0,
+     "value": 832776.0
+    },
+    "4210": {
+     "name": "Netherlands",
+     "qty": 0.0,
+     "value": 0.0
+    },
+    "4279": {
+     "name": "France",
+     "qty": 814536.0,
+     "value": 1491760.0
+    },
+    "4280": {
+     "name": "Germany",
+     "qty": 792480.0,
+     "value": 2085340.0
+    },
+    "4370": {
+     "name": "Hungary",
+     "qty": 67200.0,
+     "value": 188075.0
+    },
+    "4550": {
+     "name": "Poland",
+     "qty": 36757.0,
+     "value": 85036.0
+    },
+    "5490": {
+     "name": "Thailand",
+     "qty": 184800.0,
+     "value": 551510.0
+    },
+    "5590": {
+     "name": "Singapore",
+     "qty": 818678.0,
+     "value": 2129684.0
+    },
+    "5600": {
+     "name": "Indonesia",
+     "qty": 229005.0,
+     "value": 664311.0
+    },
+    "5800": {
+     "name": "Korea, South",
+     "qty": 1277995.0,
+     "value": 3300146.0
+    },
+    "5830": {
+     "name": "Taiwan",
+     "qty": 35280.0,
+     "value": 80050.0
+    },
+    "5880": {
+     "name": "Japan",
+     "qty": 92044.0,
+     "value": 300030.0
+    }
+   },
+   "qty": 4793115.0,
+   "value": 11708718.0
+  },
+  "2025-07": {
+   "countries": {
+    "2010": {
+     "name": "Mexico",
+     "qty": 992058.0,
+     "value": 1881198.0
+    },
+    "4210": {
+     "name": "Netherlands",
+     "qty": 0.0,
+     "value": 0.0
+    },
+    "4279": {
+     "name": "France",
+     "qty": 1102989.0,
+     "value": 2736989.0
+    },
+    "4280": {
+     "name": "Germany",
+     "qty": 751725.0,
+     "value": 1907032.0
+    },
+    "4370": {
+     "name": "Hungary",
+     "qty": 50400.0,
+     "value": 144580.0
+    },
+    "4759": {
+     "name": "Italy",
+     "qty": 2318.0,
+     "value": 5643.0
+    },
+    "5490": {
+     "name": "Thailand",
+     "qty": 352380.0,
+     "value": 1001938.0
+    },
+    "5590": {
+     "name": "Singapore",
+     "qty": 826560.0,
+     "value": 2153128.0
+    },
+    "5600": {
+     "name": "Indonesia",
+     "qty": 112363.0,
+     "value": 313839.0
+    },
+    "5800": {
+     "name": "Korea, South",
+     "qty": 1954866.0,
+     "value": 4393607.0
+    },
+    "5830": {
+     "name": "Taiwan",
+     "qty": 17640.0,
+     "value": 38755.0
+    },
+    "5880": {
+     "name": "Japan",
+     "qty": 73290.0,
+     "value": 255343.0
+    }
+   },
+   "qty": 6236589.0,
+   "value": 14832052.0
+  },
+  "2025-08": {
+   "countries": {
+    "2010": {
+     "name": "Mexico",
+     "qty": 445750.0,
+     "value": 825473.0
+    },
+    "3510": {
+     "name": "Brazil",
+     "qty": 3661.0,
+     "value": 17798.0
+    },
+    "4279": {
+     "name": "France",
+     "qty": 1104686.0,
+     "value": 3308703.0
+    },
+    "4280": {
+     "name": "Germany",
+     "qty": 929040.0,
+     "value": 2436354.0
+    },
+    "4370": {
+     "name": "Hungary",
+     "qty": 84000.0,
+     "value": 239972.0
+    },
+    "4550": {
+     "name": "Poland",
+     "qty": 31200.0,
+     "value": 63195.0
+    },
+    "5490": {
+     "name": "Thailand",
+     "qty": 44100.0,
+     "value": 126721.0
+    },
+    "5590": {
+     "name": "Singapore",
+     "qty": 806400.0,
+     "value": 2190340.0
+    },
+    "5600": {
+     "name": "Indonesia",
+     "qty": 59133.0,
+     "value": 147241.0
+    },
+    "5800": {
+     "name": "Korea, South",
+     "qty": 1423603.0,
+     "value": 3360394.0
+    },
+    "5830": {
+     "name": "Taiwan",
+     "qty": 52920.0,
+     "value": 113601.0
+    },
+    "5880": {
+     "name": "Japan",
+     "qty": 25200.0,
+     "value": 84462.0
+    }
+   },
+   "qty": 5009693.0,
+   "value": 12914254.0
+  },
+  "2025-09": {
+   "countries": {
+    "1220": {
+     "name": "Canada",
+     "qty": 17064.0,
+     "value": 7106.0
+    },
+    "2010": {
+     "name": "Mexico",
+     "qty": 966880.0,
+     "value": 1795938.0
+    },
+    "3510": {
+     "name": "Brazil",
+     "qty": 40811.0,
+     "value": 29663.0
+    },
+    "4279": {
+     "name": "France",
+     "qty": 1070718.0,
+     "value": 3445494.0
+    },
+    "4280": {
+     "name": "Germany",
+     "qty": 789360.0,
+     "value": 2026685.0
+    },
+    "4370": {
+     "name": "Hungary",
+     "qty": 84000.0,
+     "value": 253899.0
+    },
+    "4759": {
+     "name": "Italy",
+     "qty": 4472.0,
+     "value": 6618.0
+    },
+    "5590": {
+     "name": "Singapore",
+     "qty": 832963.0,
+     "value": 2361688.0
+    },
+    "5600": {
+     "name": "Indonesia",
+     "qty": 549617.0,
+     "value": 1640191.0
+    },
+    "5800": {
+     "name": "Korea, South",
+     "qty": 1649160.0,
+     "value": 3889766.0
+    },
+    "5830": {
+     "name": "Taiwan",
+     "qty": 35280.0,
+     "value": 71177.0
+    },
+    "5880": {
+     "name": "Japan",
+     "qty": 54261.0,
+     "value": 221717.0
+    }
+   },
+   "qty": 6094586.0,
+   "value": 15749942.0
+  },
+  "2025-10": {
+   "countries": {
+    "2010": {
+     "name": "Mexico",
+     "qty": 458351.0,
+     "value": 805951.0
+    },
+    "3510": {
+     "name": "Brazil",
+     "qty": 0.0,
+     "value": 0.0
+    },
+    "4210": {
+     "name": "Netherlands",
+     "qty": 0.0,
+     "value": 0.0
+    },
+    "4279": {
+     "name": "France",
+     "qty": 77166.0,
+     "value": 128280.0
+    },
+    "4280": {
+     "name": "Germany",
+     "qty": 516976.0,
+     "value": 1315491.0
+    },
+    "4370": {
+     "name": "Hungary",
+     "qty": 201600.0,
+     "value": 584289.0
+    },
+    "5490": {
+     "name": "Thailand",
+     "qty": 235200.0,
+     "value": 647803.0
+    },
+    "5590": {
+     "name": "Singapore",
+     "qty": 810892.0,
+     "value": 2066309.0
+    },
+    "5600": {
+     "name": "Indonesia",
+     "qty": 0.0,
+     "value": 0.0
+    },
+    "5800": {
+     "name": "Korea, South",
+     "qty": 1830311.0,
+     "value": 4474017.0
+    },
+    "5830": {
+     "name": "Taiwan",
+     "qty": 17640.0,
+     "value": 35262.0
+    },
+    "5880": {
+     "name": "Japan",
+     "qty": 228998.0,
+     "value": 191225.0
+    }
+   },
+   "qty": 4377134.0,
+   "value": 10248627.0
+  },
+  "2025-11": {
+   "countries": {
+    "2010": {
+     "name": "Mexico",
+     "qty": 577023.0,
+     "value": 1031727.0
+    },
+    "4279": {
+     "name": "France",
+     "qty": 302157.0,
+     "value": 880399.0
+    },
+    "4280": {
+     "name": "Germany",
+     "qty": 513600.0,
+     "value": 1271947.0
+    },
+    "4370": {
+     "name": "Hungary",
+     "qty": 134400.0,
+     "value": 343120.0
+    },
+    "4550": {
+     "name": "Poland",
+     "qty": 15600.0,
+     "value": 30763.0
+    },
+    "4759": {
+     "name": "Italy",
+     "qty": 4523.0,
+     "value": 12668.0
+    },
+    "5490": {
+     "name": "Thailand",
+     "qty": 151200.0,
+     "value": 451286.0
+    },
+    "5590": {
+     "name": "Singapore",
+     "qty": 999061.0,
+     "value": 2560768.0
+    },
+    "5700": {
+     "name": "China",
+     "qty": 386.0,
+     "value": 9589.0
+    },
+    "5800": {
+     "name": "Korea, South",
+     "qty": 1406456.0,
+     "value": 3407081.0
+    },
+    "5830": {
+     "name": "Taiwan",
+     "qty": 35280.0,
+     "value": 70807.0
+    },
+    "5880": {
+     "name": "Japan",
+     "qty": 33600.0,
+     "value": 132255.0
+    }
+   },
+   "qty": 4173286.0,
+   "value": 10202410.0
+  },
+  "2025-12": {
+   "countries": {
+    "1220": {
+     "name": "Canada",
+     "qty": 10.0,
+     "value": 939.0
+    },
+    "2010": {
+     "name": "Mexico",
+     "qty": 361591.0,
+     "value": 633155.0
+    },
+    "4279": {
+     "name": "France",
+     "qty": 394549.0,
+     "value": 1168338.0
+    },
+    "4280": {
+     "name": "Germany",
+     "qty": 315600.0,
+     "value": 797587.0
+    },
+    "4370": {
+     "name": "Hungary",
+     "qty": 16800.0,
+     "value": 56834.0
+    },
+    "5490": {
+     "name": "Thailand",
+     "qty": 0.0,
+     "value": 0.0
+    },
+    "5590": {
+     "name": "Singapore",
+     "qty": 420000.0,
+     "value": 937724.0
+    },
+    "5600": {
+     "name": "Indonesia",
+     "qty": 0.0,
+     "value": 0.0
+    },
+    "5700": {
+     "name": "China",
+     "qty": 0.0,
+     "value": 0.0
+    },
+    "5800": {
+     "name": "Korea, South",
+     "qty": 1371877.0,
+     "value": 3144793.0
+    },
+    "5830": {
+     "name": "Taiwan",
+     "qty": 50591.0,
+     "value": 117519.0
+    },
+    "5880": {
+     "name": "Japan",
+     "qty": 113039.0,
+     "value": 259401.0
+    }
+   },
+   "qty": 3044057.0,
+   "value": 7116290.0
+  },
+  "2026-01": {
+   "countries": {
+    "2010": {
+     "name": "Mexico",
+     "qty": 1060111.0,
+     "value": 1797052.0
+    },
+    "4279": {
+     "name": "France",
+     "qty": 701331.0,
+     "value": 1773763.0
+    },
+    "4280": {
+     "name": "Germany",
+     "qty": 592560.0,
+     "value": 1382846.0
+    },
+    "4370": {
+     "name": "Hungary",
+     "qty": 201600.0,
+     "value": 542568.0
+    },
+    "4550": {
+     "name": "Poland",
+     "qty": 138330.0,
+     "value": 430244.0
+    },
+    "5490": {
+     "name": "Thailand",
+     "qty": 169680.0,
+     "value": 458816.0
+    },
+    "5590": {
+     "name": "Singapore",
+     "qty": 711215.0,
+     "value": 1703328.0
+    },
+    "5600": {
+     "name": "Indonesia",
+     "qty": 39445.0,
+     "value": 98613.0
+    },
+    "5800": {
+     "name": "Korea, South",
+     "qty": 971318.0,
+     "value": 2023591.0
+    },
+    "5830": {
+     "name": "Taiwan",
+     "qty": 49425.0,
+     "value": 123792.0
+    },
+    "5880": {
+     "name": "Japan",
+     "qty": 22050.0,
+     "value": 73886.0
+    }
+   },
+   "qty": 4657065.0,
+   "value": 10408499.0
+  },
+  "2026-02": {
+   "countries": {
+    "2010": {
+     "name": "Mexico",
+     "qty": 350235.0,
+     "value": 654078.0
+    },
+    "4279": {
+     "name": "France",
+     "qty": 754611.0,
+     "value": 2224351.0
+    },
+    "4280": {
+     "name": "Germany",
+     "qty": 951360.0,
+     "value": 2274862.0
+    },
+    "4370": {
+     "name": "Hungary",
+     "qty": 151200.0,
+     "value": 428684.0
+    },
+    "4550": {
+     "name": "Poland",
+     "qty": 408000.0,
+     "value": 1062408.0
+    },
+    "5490": {
+     "name": "Thailand",
+     "qty": 115500.0,
+     "value": 283181.0
+    },
+    "5590": {
+     "name": "Singapore",
+     "qty": 764984.0,
+     "value": 1874916.0
+    },
+    "5600": {
+     "name": "Indonesia",
+     "qty": 59176.0,
+     "value": 142614.0
+    },
+    "5800": {
+     "name": "Korea, South",
+     "qty": 1195940.0,
+     "value": 2397294.0
+    },
+    "5830": {
+     "name": "Taiwan",
+     "qty": 0.0,
+     "value": 0.0
+    },
+    "5880": {
+     "name": "Japan",
+     "qty": 122850.0,
+     "value": 324573.0
+    }
+   },
+   "qty": 4873856.0,
+   "value": 11666961.0
+  },
+  "2026-03": {
+   "countries": {
+    "2010": {
+     "name": "Mexico",
+     "qty": 1424775.0,
+     "value": 2711374.0
+    },
+    "4279": {
+     "name": "France",
+     "qty": 1406680.0,
+     "value": 3879863.0
+    },
+    "4280": {
+     "name": "Germany",
+     "qty": 971760.0,
+     "value": 2332572.0
+    },
+    "4370": {
+     "name": "Hungary",
+     "qty": 50400.0,
+     "value": 118389.0
+    },
+    "4550": {
+     "name": "Poland",
+     "qty": 0.0,
+     "value": 0.0
+    },
+    "5490": {
+     "name": "Thailand",
+     "qty": 57750.0,
+     "value": 177404.0
+    },
+    "5590": {
+     "name": "Singapore",
+     "qty": 688800.0,
+     "value": 1800932.0
+    },
+    "5600": {
+     "name": "Indonesia",
+     "qty": 19634.0,
+     "value": 55957.0
+    },
+    "5800": {
+     "name": "Korea, South",
+     "qty": 2220976.0,
+     "value": 4557480.0
+    },
+    "5830": {
+     "name": "Taiwan",
+     "qty": 32391.0,
+     "value": 73014.0
+    },
+    "5880": {
+     "name": "Japan",
+     "qty": 172161.0,
+     "value": 484847.0
+    }
+   },
+   "qty": 7045327.0,
+   "value": 16191832.0
+  },
+  "2026-04": {
+   "countries": {
+    "2010": {
+     "name": "Mexico",
+     "qty": 1015449.0,
+     "value": 2415872.0
+    },
+    "4279": {
+     "name": "France",
+     "qty": 340414.0,
+     "value": 1274037.0
+    },
+    "4280": {
+     "name": "Germany",
+     "qty": 1170000.0,
+     "value": 2893050.0
+    },
+    "4370": {
+     "name": "Hungary",
+     "qty": 168000.0,
+     "value": 406089.0
+    },
+    "4550": {
+     "name": "Poland",
+     "qty": 0.0,
+     "value": 0.0
+    },
+    "5490": {
+     "name": "Thailand",
+     "qty": 271950.0,
+     "value": 669694.0
+    },
+    "5590": {
+     "name": "Singapore",
+     "qty": 604800.0,
+     "value": 1451407.0
+    },
+    "5600": {
+     "name": "Indonesia",
+     "qty": 59103.0,
+     "value": 164093.0
+    },
+    "5800": {
+     "name": "Korea, South",
+     "qty": 1451005.0,
+     "value": 3444169.0
+    },
+    "5830": {
+     "name": "Taiwan",
+     "qty": 0.0,
+     "value": 0.0
+    },
+    "5880": {
+     "name": "Japan",
+     "qty": 342047.0,
+     "value": 756509.0
+    }
+   },
+   "qty": 5422768.0,
+   "value": 13474920.0
+  },
+  "2026-05": {
+   "countries": {
+    "2010": {
+     "name": "Mexico",
+     "qty": 2013712.0,
+     "value": 5109485.0
+    },
+    "4279": {
+     "name": "France",
+     "qty": 130500.0,
+     "value": 487697.0
+    },
+    "4280": {
+     "name": "Germany",
+     "qty": 909600.0,
+     "value": 2597831.0
+    },
+    "4370": {
+     "name": "Hungary",
+     "qty": 201600.0,
+     "value": 482162.0
+    },
+    "4550": {
+     "name": "Poland",
+     "qty": 15360.0,
+     "value": 56116.0
+    },
+    "5490": {
+     "name": "Thailand",
+     "qty": 0.0,
+     "value": 0.0
+    },
+    "5590": {
+     "name": "Singapore",
+     "qty": 882050.0,
+     "value": 2317119.0
+    },
+    "5600": {
+     "name": "Indonesia",
+     "qty": 59156.0,
+     "value": 157947.0
+    },
+    "5800": {
+     "name": "Korea, South",
+     "qty": 1388906.0,
+     "value": 3357871.0
+    },
+    "5830": {
+     "name": "Taiwan",
+     "qty": 32951.0,
+     "value": 79952.0
+    },
+    "5880": {
+     "name": "Japan",
+     "qty": 213276.0,
+     "value": 658805.0
+    }
+   },
+   "qty": 5847111.0,
+   "value": 15304985.0
+  },
+  "2026-06": {
+   "countries": {
+    "2010": {
+     "name": "Mexico",
+     "qty": 708474.0,
+     "value": 1855842.0
+    },
+    "4279": {
+     "name": "France",
+     "qty": 184993.0,
+     "value": 698246.0
+    },
+    "4280": {
+     "name": "Germany",
+     "qty": 705940.0,
+     "value": 2165726.0
+    },
+    "4370": {
+     "name": "Hungary",
+     "qty": 100800.0,
+     "value": 232950.0
+    },
+    "4550": {
+     "name": "Poland",
+     "qty": 30617.0,
+     "value": 51737.0
+    },
+    "5490": {
+     "name": "Thailand",
+     "qty": 270480.0,
+     "value": 739610.0
+    },
+    "5590": {
+     "name": "Singapore",
+     "qty": 558609.0,
+     "value": 1423216.0
+    },
+    "5600": {
+     "name": "Indonesia",
+     "qty": 118897.0,
+     "value": 319360.0
+    },
+    "5800": {
+     "name": "Korea, South",
+     "qty": 1024674.0,
+     "value": 3321324.0
+    },
+    "5830": {
+     "name": "Taiwan",
+     "qty": 0.0,
+     "value": 0.0
+    },
+    "5880": {
+     "name": "Japan",
+     "qty": 119280.0,
+     "value": 356763.0
+    }
+   },
+   "qty": 3822764.0,
+   "value": 11164774.0
+  },
+  "2026-07": {
+   "countries": {
+    "2010": {
+     "name": "Mexico",
+     "qty": 639668.0,
+     "value": 1499157.0
+    },
+    "4279": {
+     "name": "France",
+     "qty": 761743.0,
+     "value": 1719320.0
+    },
+    "4280": {
+     "name": "Germany",
+     "qty": 1205179.0,
+     "value": 3782658.0
+    },
+    "4370": {
+     "name": "Hungary",
+     "qty": 84000.0,
+     "value": 202659.0
+    },
+    "4550": {
+     "name": "Poland",
+     "qty": 0.0,
+     "value": 0.0
+    },
+    "4700": {
+     "name": "Spain",
+     "qty": 15560.0,
+     "value": 59247.0
+    },
+    "5490": {
+     "name": "Thailand",
+     "qty": 168000.0,
+     "value": 593813.0
+    },
+    "5590": {
+     "name": "Singapore",
+     "qty": 386400.0,
+     "value": 1040147.0
+    },
+    "5600": {
+     "name": "Indonesia",
+     "qty": 0.0,
+     "value": 0.0
+    },
+    "5800": {
+     "name": "Korea, South",
+     "qty": 1086736.0,
+     "value": 3199128.0
+    },
+    "5830": {
+     "name": "Taiwan",
+     "qty": 16475.0,
+     "value": 47447.0
+    },
+    "5880": {
+     "name": "Japan",
+     "qty": 347808.0,
+     "value": 539519.0
+    }
+   },
+   "qty": 4711569.0,
+   "value": 12683095.0
+  },
+  "2026-08": {
+   "countries": {
+    "1220": {
+     "name": "Canada",
+     "qty": 17794.0,
+     "value": 42368.0
+    },
+    "2010": {
+     "name": "Mexico",
+     "qty": 973010.0,
+     "value": 2171773.0
+    },
+    "4279": {
+     "name": "France",
+     "qty": 397504.0,
+     "value": 1607644.0
+    },
+    "4280": {
+     "name": "Germany",
+     "qty": 690308.0,
+     "value": 2044173.0
+    },
+    "4370": {
+     "name": "Hungary",
+     "qty": 50400.0,
+     "value": 142077.0
+    },
+    "4550": {
+     "name": "Poland",
+     "qty": 0.0,
+     "value": 0.0
+    },
+    "5490": {
+     "name": "Thailand",
+     "qty": 240286.0,
+     "value": 782946.0
+    },
+    "5590": {
+     "name": "Singapore",
+     "qty": 943484.0,
+     "value": 2543375.0
+    },
+    "5600": {
+     "name": "Indonesia",
+     "qty": 197225.0,
+     "value": 666623.0
+    },
+    "5800": {
+     "name": "Korea, South",
+     "qty": 1402050.0,
+     "value": 3911048.0
+    },
+    "5830": {
+     "name": "Taiwan",
+     "qty": 32950.0,
+     "value": 101003.0
+    },
+    "5880": {
+     "name": "Japan",
+     "qty": 151200.0,
+     "value": 518345.0
+    }
+   },
+   "qty": 5096211.0,
+   "value": 14531375.0
+  },
+  "2026-09": {
+   "countries": {
+    "2010": {
+     "name": "Mexico",
+     "qty": 214005.0,
+     "value": 481556.0
+    },
+    "4279": {
+     "name": "France",
+     "qty": 682732.0,
+     "value": 1549690.0
+    },
+    "4280": {
+     "name": "Germany",
+     "qty": 953602.0,
+     "value": 2893384.0
+    },
+    "4370": {
+     "name": "Hungary",
+     "qty": 117600.0,
+     "value": 333664.0
+    },
+    "4550": {
+     "name": "Poland",
+     "qty": 19451.0,
+     "value": 81908.0
+    },
+    "4700": {
+     "name": "Spain",
+     "qty": 0.0,
+     "value": 0.0
+    },
+    "5490": {
+     "name": "Thailand",
+     "qty": 50400.0,
+     "value": 190310.0
+    },
+    "5590": {
+     "name": "Singapore",
+     "qty": 1285784.0,
+     "value": 4162107.0
+    },
+    "5600": {
+     "name": "Indonesia",
+     "qty": 19924.0,
+     "value": 68937.0
+    },
+    "5800": {
+     "name": "Korea, South",
+     "qty": 1155691.0,
+     "value": 3061935.0
+    },
+    "5830": {
+     "name": "Taiwan",
+     "qty": 0.0,
+     "value": 0.0
+    },
+    "5880": {
+     "name": "Japan",
+     "qty": 252784.0,
+     "value": 906273.0
+    }
+   },
+   "qty": 4751973.0,
+   "value": 13729764.0
+  }
+ },
+ "unit": "KG"
+}

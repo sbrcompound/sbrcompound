@@ -1,0 +1,286 @@
+{
+ "countries": [
+  {
+   "name": "Singapore",
+   "qty": 1285784.0,
+   "qty_share_pct": 27.1,
+   "share_pct": 30.3,
+   "value": 4162107.0
+  },
+  {
+   "name": "Korea, South",
+   "qty": 1155691.0,
+   "qty_share_pct": 24.3,
+   "share_pct": 22.3,
+   "value": 3061935.0
+  },
+  {
+   "name": "Germany",
+   "qty": 953602.0,
+   "qty_share_pct": 20.1,
+   "share_pct": 21.1,
+   "value": 2893384.0
+  },
+  {
+   "name": "France",
+   "qty": 682732.0,
+   "qty_share_pct": 14.4,
+   "share_pct": 11.3,
+   "value": 1549690.0
+  },
+  {
+   "name": "Japan",
+   "qty": 252784.0,
+   "qty_share_pct": 5.3,
+   "share_pct": 6.6,
+   "value": 906273.0
+  },
+  {
+   "name": "Mexico",
+   "qty": 214005.0,
+   "qty_share_pct": 4.5,
+   "share_pct": 3.5,
+   "value": 481556.0
+  },
+  {
+   "name": "Hungary",
+   "qty": 117600.0,
+   "qty_share_pct": 2.5,
+   "share_pct": 2.4,
+   "value": 333664.0
+  },
+  {
+   "name": "Thailand",
+   "qty": 50400.0,
+   "qty_share_pct": 1.1,
+   "share_pct": 1.4,
+   "value": 190310.0
+  },
+  {
+   "name": "Poland",
+   "qty": 19451.0,
+   "qty_share_pct": 0.4,
+   "share_pct": 0.6,
+   "value": 81908.0
+  },
+  {
+   "name": "Indonesia",
+   "qty": 19924.0,
+   "qty_share_pct": 0.4,
+   "share_pct": 0.5,
+   "value": 68937.0
+  }
+ ],
+ "flow": "imports",
+ "hts": "4002.19.0016",
+ "id": "ssbr-4002-19-0016",
+ "label": "S-SBR in bales",
+ "latest_month": "2026-09",
+ "months": [
+  {
+   "month": "2023-12",
+   "qty": 4196872.0,
+   "unit_value": 2.4103,
+   "value": 10115764.0
+  },
+  {
+   "month": "2024-01",
+   "qty": 6355610.0,
+   "unit_value": 2.5037,
+   "value": 15912796.0
+  },
+  {
+   "month": "2024-02",
+   "qty": 5206571.0,
+   "unit_value": 2.3072,
+   "value": 12012608.0
+  },
+  {
+   "month": "2024-03",
+   "qty": 6438047.0,
+   "unit_value": 2.4228,
+   "value": 15598218.0
+  },
+  {
+   "month": "2024-04",
+   "qty": 7583515.0,
+   "unit_value": 2.3012,
+   "value": 17451403.0
+  },
+  {
+   "month": "2024-05",
+   "qty": 6033524.0,
+   "unit_value": 2.3049,
+   "value": 13906775.0
+  },
+  {
+   "month": "2024-06",
+   "qty": 6225218.0,
+   "unit_value": 2.2836,
+   "value": 14215700.0
+  },
+  {
+   "month": "2024-07",
+   "qty": 6838581.0,
+   "unit_value": 2.398,
+   "value": 16398812.0
+  },
+  {
+   "month": "2024-08",
+   "qty": 5485978.0,
+   "unit_value": 2.7324,
+   "value": 14990143.0
+  },
+  {
+   "month": "2024-09",
+   "qty": 5103266.0,
+   "unit_value": 2.4654,
+   "value": 12581510.0
+  },
+  {
+   "month": "2024-10",
+   "qty": 5733589.0,
+   "unit_value": 2.6006,
+   "value": 14910688.0
+  },
+  {
+   "month": "2024-11",
+   "qty": 3499215.0,
+   "unit_value": 2.7795,
+   "value": 9726149.0
+  },
+  {
+   "month": "2024-12",
+   "qty": 3951798.0,
+   "unit_value": 2.5326,
+   "value": 10008332.0
+  },
+  {
+   "month": "2025-01",
+   "qty": 4452723.0,
+   "unit_value": 2.8401,
+   "value": 12646048.0
+  },
+  {
+   "month": "2025-02",
+   "qty": 6928212.0,
+   "unit_value": 2.5521,
+   "value": 17681357.0
+  },
+  {
+   "month": "2025-03",
+   "qty": 5865855.0,
+   "unit_value": 2.3769,
+   "value": 13942783.0
+  },
+  {
+   "month": "2025-04",
+   "qty": 6774525.0,
+   "unit_value": 2.4083,
+   "value": 16315311.0
+  },
+  {
+   "month": "2025-05",
+   "qty": 4682710.0,
+   "unit_value": 2.3535,
+   "value": 11020891.0
+  },
+  {
+   "month": "2025-06",
+   "qty": 4793115.0,
+   "unit_value": 2.4428,
+   "value": 11708718.0
+  },
+  {
+   "month": "2025-07",
+   "qty": 6236589.0,
+   "unit_value": 2.3782,
+   "value": 14832052.0
+  },
+  {
+   "month": "2025-08",
+   "qty": 5009693.0,
+   "unit_value": 2.5779,
+   "value": 12914254.0
+  },
+  {
+   "month": "2025-09",
+   "qty": 6094586.0,
+   "unit_value": 2.5843,
+   "value": 15749942.0
+  },
+  {
+   "month": "2025-10",
+   "qty": 4377134.0,
+   "unit_value": 2.3414,
+   "value": 10248627.0
+  },
+  {
+   "month": "2025-11",
+   "qty": 4173286.0,
+   "unit_value": 2.4447,
+   "value": 10202410.0
+  },
+  {
+   "month": "2025-12",
+   "qty": 3044057.0,
+   "unit_value": 2.3378,
+   "value": 7116290.0
+  },
+  {
+   "month": "2026-01",
+   "qty": 4657065.0,
+   "unit_value": 2.235,
+   "value": 10408499.0
+  },
+  {
+   "month": "2026-02",
+   "qty": 4873856.0,
+   "unit_value": 2.3938,
+   "value": 11666961.0
+  },
+  {
+   "month": "2026-03",
+   "qty": 7045327.0,
+   "unit_value": 2.2982,
+   "value": 16191832.0
+  },
+  {
+   "month": "2026-04",
+   "qty": 5422768.0,
+   "unit_value": 2.4849,
+   "value": 13474920.0
+  },
+  {
+   "month": "2026-05",
+   "qty": 5847111.0,
+   "unit_value": 2.6175,
+   "value": 15304985.0
+  },
+  {
+   "month": "2026-06",
+   "qty": 3822764.0,
+   "unit_value": 2.9206,
+   "value": 11164774.0
+  },
+  {
+   "month": "2026-07",
+   "qty": 4711569.0,
+   "unit_value": 2.6919,
+   "value": 12683095.0
+  },
+  {
+   "month": "2026-08",
+   "qty": 5096211.0,
+   "unit_value": 2.8514,
+   "value": 14531375.0
+  },
+  {
+   "month": "2026-09",
+   "qty": 4751973.0,
+   "unit_value": 2.8893,
+   "value": 13729764.0
+  }
+ ],
+ "unit": "kg"
+}
