@@ -157,7 +157,7 @@ main.wrap { padding-top: 32px; padding-bottom: 56px; }
 @media (max-width: 720px) { .grid2 { grid-template-columns: 1fr; } }
 .chart-block { --c: var(--ink); background: var(--surface); padding: 18px 20px 10px; border-top: 6px solid var(--c); border-radius: 3px; --chart-line: var(--c); }
 .chart-block[data-p^="rubber"] { --c: var(--c-virgin); }
-.chart-block[data-p^="oil"] { --c: var(--c-energy); }
+.chart-block[data-p^="oil"], .chart-block[data-p^="diesel"] { --c: var(--c-energy); }
 .chart-block[data-p^="fx"] { --c: var(--c-fx); }
 .chart-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
 .chart-head .val { font-size: 26px; font-weight: 900; font-stretch: var(--wide); letter-spacing: -0.02em; }

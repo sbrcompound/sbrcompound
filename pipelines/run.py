@@ -46,6 +46,13 @@ def job_oil(cfg):
     for k, v in eia.fetch_daily(key, start_date(cfg)).items():
         stored.setdefault(k, {}).update(v)
     store.save(raw("oil.json"), stored)
+    diesel = store.load(raw("diesel.json"), {})
+    got = eia.fetch_diesel(key, start_date(cfg), "weekly")
+    for k, v in got.items():
+        diesel.setdefault(k, {}).update(v)
+    if not any(got.values()):
+        raise RuntimeError("EIA returned no diesel prices (check the series IDs in marketdata/eia.py)")
+    store.save(raw("diesel.json"), diesel)
 
 
 def job_fx(cfg):

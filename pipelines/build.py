@@ -179,6 +179,8 @@ def build():
 
     rubber = {k: monthly_block(wb.get(k, {}).get("months", {})) for k in ("tsr20", "rss3")}
     oil_out = {k: daily_block(oil.get(k, {})) for k in ("brent", "wti")}
+    diesel = store.load(raw("diesel.json"), {})
+    diesel_out = {k: daily_block(diesel.get(k, {}), keep=160) for k in ("us", "lower_atlantic", "gulf_coast")}
     fx_out = {}
     for cur, meta in cfg["fx"].items():
         blk = daily_block(store.load(raw(f"fx_{cur}.json"), {}))
@@ -211,6 +213,7 @@ def build():
         "jobs": {k: {"ok": v.get("ok"), "at": v.get("at") if v.get("ok") else v.get("last_ok")} for k, v in status.items()},
         "rubber": rubber,
         "oil": oil_out,
+        "diesel": diesel_out,
         "fx": fx_out,
         "trade": {"asof_month": max(latest_months) if latest_months else None, "groups": groups},
         "factors": {
@@ -218,7 +221,9 @@ def build():
             "virgin": rubber["tsr20"] and {"value": rubber["tsr20"]["latest"]["value"], "unit": "$/kg",
                                            "month": rubber["tsr20"]["latest"]["month"], "change_pct": rubber["tsr20"]["change_pct"]},
             "energy": oil_out["brent"] and {"value": oil_out["brent"]["latest"]["value"], "unit": "$/bbl",
-                                             "date": oil_out["brent"]["latest"]["date"], "change_30d_pct": oil_out["brent"]["change_30d_pct"]},
+                                             "date": oil_out["brent"]["latest"]["date"], "change_30d_pct": oil_out["brent"]["change_30d_pct"],
+                                             "diesel": diesel_out["us"] and {"value": diesel_out["us"]["latest"]["value"], "date": diesel_out["us"]["latest"]["date"],
+                                                                             "change_30d_pct": diesel_out["us"]["change_30d_pct"]}},
             "policy": {"count_30d": len(policy), "latest": policy[:2]} if items else None,
         },
     }

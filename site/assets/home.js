@@ -86,6 +86,14 @@
     if (f.energy) {
       value(li("energy"), "$" + num(f.energy.value), "/bbl");
       context(li("energy"), "Brent crude, " + day(f.energy.date) + ".", f.energy.change_30d_pct, "over 30 days");
+      if (f.energy.diesel) {
+        const p = li("energy").querySelector(".ctx");
+        if (p) {
+          const ch = f.energy.diesel.change_30d_pct;
+          p.append(" Diesel, which sets freight cost: ", h("strong", {}, "$" + f.energy.diesel.value.toFixed(3) + "/gal"),
+            ch === null || ch === undefined ? "." : ", " + (ch >= 0 ? "up " : "down ") + Math.abs(ch).toFixed(1) + "% over 30 days.");
+        }
+      }
     } else pending(li("energy"));
 
     if (f.policy) {
