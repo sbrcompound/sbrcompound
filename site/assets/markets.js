@@ -86,7 +86,7 @@
   SBR.json("/data/dashboard.json").then(d => {
     const b = document.getElementById("banner");
     b.textContent = d.trade.asof_month
-      ? "Census trade data through " + month(d.trade.asof_month) + " (released about five weeks after each month ends). Oil prices update daily; rubber prices monthly."
+      ? "Census trade data through " + month(d.trade.asof_month) + " (released about five weeks after each month ends). Oil prices update daily and diesel weekly; rubber and carbon black monthly."
       : "Figures appear here as each public source reports. Census trade data is released about five weeks after each month ends.";
     document.querySelectorAll("[data-p]").forEach(sec => priceBlock(sec, d));
     tradeTable(d.trade.groups);
