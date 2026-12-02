@@ -29,16 +29,20 @@
     sec.appendChild(head);
     if (!blk) { sec.appendChild(h("p", { class: "pending-note" }, "Data pending")); return; }
     const isDaily = !!blk.latest.date;
-    const v = h("span", { class: "val" }, "$" + num(blk.latest.value) + " ");
-    v.appendChild(h("small", { class: "muted" }, sec.dataset.unit.replace("$", "")));
+    // Per-pound prices follow the reader's unit choice; $/bbl and $/gal stay as they are.
+    const perWeight = sec.dataset.unit === "$/lb";
+    const conv = y => perWeight ? SBR.pr(y) : y;
+    const unitTxt = perWeight ? "$/" + SBR.wu : sec.dataset.unit;
+    const v = h("span", { class: "val" }, "$" + num(conv(blk.latest.value)) + " ");
+    v.appendChild(h("small", { class: "muted" }, unitTxt.replace("$", "")));
     head.appendChild(v);
     const sub = h("p", { class: "small muted", style: "margin:2px 0 0" }, (isDaily ? day(blk.latest.date) : month(blk.latest.month)) + " · ");
     sub.appendChild(change(h("span"), isDaily ? blk.change_30d_pct : blk.change_pct, isDaily ? "over 30 days" : "on the month"));
     sec.appendChild(sub);
     const box = h("div");
     sec.appendChild(box);
-    lineChart(box, blk.series.map(([x, y]) => ({ x, y })), {
-      label: sec.dataset.name + " price", unit: sec.dataset.unit, height: 200, format: y => num(y),
+    lineChart(box, blk.series.map(([x, y]) => ({ x, y: conv(y) })), {
+      label: sec.dataset.name + " price", unit: unitTxt, height: 200, format: y => num(y),
     });
   }
 
@@ -64,9 +68,9 @@
           tr.appendChild(h("td", { class: "num" }, month(l.latest_month)));
           tr.appendChild(l.measure === "value"
             ? h("td", { class: "num", title: "Census reports dollar value only for this code" }, "$" + big(l.value))
-            : h("td", { class: "num" }, big(l.qty) + (l.unit ? " " + (l.unit === "tire" ? "tires" : l.unit) : "")));
+            : h("td", { class: "num" }, l.unit === "lb" ? big(SBR.wt(l.qty)) + " " + SBR.wu : big(l.qty) + (l.unit ? " " + (l.unit === "tire" ? "tires" : l.unit) : "")));
           tr.appendChild(change(h("td", { class: "num" }), l.qty_vs_12m_pct));
-          tr.appendChild(h("td", { class: "num" }, l.unit_value === null || l.unit_value === undefined ? "—" : "$" + num(l.unit_value) + "/" + l.unit));
+          tr.appendChild(h("td", { class: "num" }, l.unit_value === null || l.unit_value === undefined ? "—" : (l.unit === "lb" ? "$" + num(SBR.pr(l.unit_value)) + "/" + SBR.wu : "$" + num(l.unit_value) + "/" + l.unit)));
           const sp = h("td", { class: "num" });
           sp.appendChild(sparkline(l.spark));
           tr.appendChild(sp);

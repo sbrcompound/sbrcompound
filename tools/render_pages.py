@@ -32,7 +32,10 @@ HEAD = """<!doctype html>
 <body>
 <header class="topbar"><div class="wrap">
   <a class="logo" href="/">{logo}SBR Compound</a>
-  <nav class="topnav" aria-label="Main"><ul>{topnav}</ul></nav>
+  <div class="topright">
+    <nav class="topnav" aria-label="Main"><ul>{topnav}</ul></nav>
+    <div class="units" role="group" aria-label="Units"><button type="button" data-u="lb" aria-pressed="true">lb</button><button type="button" data-u="kg" aria-pressed="false">kg</button></div>
+  </div>
 </div><div class="batch" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div></header>
 """
 FOOT = """<footer class="site-footer"><div class="wrap">

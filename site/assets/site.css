@@ -230,3 +230,8 @@ main.wrap > h2:first-child { margin-top: 8px; }
 .index-meta .down { color: var(--down); }
 .chart-block[data-p^="fillers"] { --c: var(--ink); }
 .grid2 > .chart-block:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.topright { display: flex; align-items: center; gap: 18px; }
+.units { display: inline-flex; border: 1px solid var(--carbon-muted); border-radius: 999px; padding: 2px; }
+.units button { font: inherit; font-size: 13px; font-weight: 650; color: var(--carbon-muted); background: none; border: 0; border-radius: 999px; padding: 4px 11px; cursor: pointer; }
+.units button[aria-pressed="true"] { background: var(--yellow); color: var(--carbon); }
+.units button:focus-visible { outline: 2px solid var(--yellow); outline-offset: 2px; }

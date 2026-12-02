@@ -16,7 +16,10 @@
 <body>
 <header class="topbar"><div class="wrap">
   <a class="logo" href="/"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="4" fill="#f2b300"/><rect x="5" y="7" width="22" height="18" rx="2" fill="#22201d"/><path d="M10 7v18" stroke="#e0a400" stroke-width="3"/><path d="M15 7v18" stroke="#2c8a57" stroke-width="3"/><path d="M20 7v18" stroke="#2d62d0" stroke-width="3"/></svg>SBR Compound</a>
-  <nav class="topnav" aria-label="Main"><ul><li><a href="/">Outlook</a></li><li><a href="/markets.html" aria-current="page">Markets</a></li><li><a href="/news.html">News</a></li><li><a href="/alerts.html">Alerts</a></li></ul></nav>
+  <div class="topright">
+    <nav class="topnav" aria-label="Main"><ul><li><a href="/">Outlook</a></li><li><a href="/markets.html" aria-current="page">Markets</a></li><li><a href="/news.html">News</a></li><li><a href="/alerts.html">Alerts</a></li></ul></nav>
+    <div class="units" role="group" aria-label="Units"><button type="button" data-u="lb" aria-pressed="true">lb</button><button type="button" data-u="kg" aria-pressed="false">kg</button></div>
+  </div>
 </div><div class="batch" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div></header>
 <main class="wrap">
   <h1>Markets</h1>
@@ -34,7 +37,7 @@
     <section class="chart-block" data-p="oil.wti" data-unit="$/bbl" data-name="WTI crude"></section>
     <section class="chart-block" data-p="diesel.us" data-unit="$/gal" data-name="Diesel, U.S. average retail"></section>
   </div>
-  <p class="small muted">Natural rubber: World Bank monthly prices (SICOM), converted to $/lb. Synthetic rubber and carbon black: U.S. Census import value per pound, averaged over three months, since no free published price exists. Oil and diesel: U.S. Energy Information Administration (EIA) daily spot and weekly retail prices.</p>
+  <p class="small muted" data-kg="Natural rubber: World Bank monthly prices (SICOM). Synthetic rubber and carbon black: U.S. Census import value per kilogram, averaged over three months, since no free published price exists. Oil and diesel: U.S. Energy Information Administration (EIA) daily spot and weekly retail prices.">Natural rubber: World Bank monthly prices (SICOM), converted to $/lb. Synthetic rubber and carbon black: U.S. Census import value per pound, averaged over three months, since no free published price exists. Oil and diesel: U.S. Energy Information Administration (EIA) daily spot and weekly retail prices.</p>
 
   <h2>U.S. trade</h2>
   <p class="muted">Monthly U.S. imports and exports by HTS code. Volume is compared with the average of the previous 12 months. Select a row for its history and trading partners.</p>

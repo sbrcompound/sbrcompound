@@ -1,7 +1,7 @@
 (function () {
   "use strict";
   const $ = id => document.getElementById(id);
-  const { h, num, month, day, change } = SBR;
+  const { h, num, month, day, change, wt, pr, wu } = SBR;
 
   function pending(li, text) {
     const v = li.querySelector(".val");
@@ -62,15 +62,16 @@
     [["uncured", "scrap-uncured"], ["cured", "scrap-cured"]].forEach(([k, id]) => {
       const g = f.scrap && f.scrap[k];
       if (!g) return pending(li(id));
-      value(li(id), "$" + num(g.value, 3), "/lb");
-      const t = lb => (lb / 1e6).toFixed(1) + " million lbs";
-      let text = "Three months to " + month(g.month) + ", " + t(g.qty_3m_lb);
-      if (g.qty_3m_lb_4004 !== undefined) text += " (" + t(g.qty_3m_lb_4004).replace(" million lbs", "") + " million under the scrap code, " + t(g.qty_3m_lb - g.qty_3m_lb_4004).replace(" million lbs", "") + " million under compound codes)";
+      value(li(id), "$" + num(pr(g.value), 3), "/" + wu);
+      const m = lb => (wt(lb) / 1e6).toFixed(1);
+      const label = wu === "kg" ? " million kg" : " million lbs";
+      let text = "Three months to " + month(g.month) + ", " + m(g.qty_3m_lb) + label;
+      if (g.qty_3m_lb_4004 !== undefined) text += " (" + m(g.qty_3m_lb_4004) + " million under the scrap code, " + m(g.qty_3m_lb - g.qty_3m_lb_4004) + " million under compound codes)";
       context(li(id), text + ".", g.change_yoy_pct, "vs a year earlier");
     });
 
     if (f.virgin) {
-      value(li("virgin"), "$" + num(f.virgin.value), "/lb");
+      value(li("virgin"), "$" + num(pr(f.virgin.value)), "/" + wu);
       context(li("virgin"), "TSR20, " + month(f.virgin.month) + ".", f.virgin.change_pct, "on the month");
     } else pending(li("virgin"));
 

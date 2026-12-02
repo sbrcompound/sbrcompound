@@ -3,7 +3,17 @@
   "use strict";
   const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 
+  // Weights and prices are stored in pounds; a reader can switch the display to metric.
+  const LB_PER_KG = 2.20462262;
+  let units = "lb";
+  try { if (localStorage.getItem("sbr-units") === "kg") units = "kg"; } catch (e) {}
+
   const SBR = {
+    units,
+    metric: units === "kg",
+    wu: units,                                                      // weight unit label
+    wt(lb) { return lb === null || lb === undefined ? lb : units === "kg" ? lb / LB_PER_KG : lb; },
+    pr(perLb) { return perLb === null || perLb === undefined ? perLb : units === "kg" ? perLb * LB_PER_KG : perLb; },
     config: { indexUrl: "https://market-recycle.com/data/index.json", newsletter: { provider: "buttondown", username: "" } },
 
     json(url) {
@@ -60,6 +70,23 @@
   addEventListener("offline", offline);
   offline();
   if ("serviceWorker" in navigator) addEventListener("load", () => navigator.serviceWorker.register("/sw.js").catch(() => {}));
+
+  // Unit toggle in the header. The choice is remembered on this device.
+  function unitToggle() {
+    document.querySelectorAll("[data-kg]").forEach(el => {
+      if (!el.dataset.lb) el.dataset.lb = el.textContent;
+      el.textContent = units === "kg" ? el.dataset.kg : el.dataset.lb;
+    });
+    document.querySelectorAll(".units button").forEach(b => {
+      b.setAttribute("aria-pressed", String(b.dataset.u === units));
+      b.addEventListener("click", () => {
+        if (b.dataset.u === units) return;
+        try { localStorage.setItem("sbr-units", b.dataset.u); } catch (e) {}
+        location.reload();
+      });
+    });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", unitToggle); else unitToggle();
 
   g.SBR = SBR;
 })(window);
