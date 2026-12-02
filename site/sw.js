@@ -1,6 +1,6 @@
-/* Offline support: pages and assets from cache first; data from the network first,
-   falling back to the last copy saved on the device. */
-const VERSION = "sbr-v17";
+/* Offline support: everything comes from the network first, so a new version of the site shows
+   on the next load; the last copy saved on the device is used only when offline. */
+const VERSION = "sbr-v18";
 const SHELL = ["/", "/markets.html", "/trade.html", "/news.html", "/alerts.html", "/privacy.html",
   "/assets/site.css", "/assets/app.js", "/assets/chart.js", "/assets/home.js", "/assets/markets.js",
   "/assets/trade.js", "/assets/news.js", "/assets/alerts.js", "/assets/fonts/archivo-latin-wdth-normal.woff2",
@@ -26,11 +26,8 @@ self.addEventListener("fetch", e => {
     return;
   }
   if (url.origin !== location.origin) return;
-  e.respondWith(caches.match(req, { ignoreSearch: true }).then(hit => {
-    const net = fetch(req).then(res => {
-      if (res.ok) { const copy = res.clone(); caches.open(VERSION).then(c => c.put(req, copy)); }
-      return res;
-    }).catch(() => hit);
-    return hit || net;
-  }));
+  e.respondWith(fetch(req).then(res => {
+    if (res.ok) { const copy = res.clone(); caches.open(VERSION).then(c => c.put(req, copy)); }
+    return res;
+  }).catch(() => caches.match(req, { ignoreSearch: true }).then(r => r || Response.error())));
 });
