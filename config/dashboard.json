@@ -30,6 +30,12 @@
     },
     "THB": {
       "country": "Thailand"
+    },
+    "CNY": {
+      "country": "China"
+    },
+    "EUR": {
+      "country": "Euro area"
     }
   },
   "trade_groups": [

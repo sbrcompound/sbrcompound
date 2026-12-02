@@ -10,7 +10,10 @@ import xml.etree.ElementTree as ET
 from . import net
 
 FRED_URL = "https://api.stlouisfed.org/fred/series/observations"
-FRED_SERIES = {"INR": "DEXINUS", "BRL": "DEXBZUS", "THB": "DEXTHUS"}
+# Every series is stored as units of local currency per U.S. dollar. FRED quotes the euro the
+# other way (dollars per euro), so it is inverted on the way in.
+FRED_SERIES = {"INR": "DEXINUS", "BRL": "DEXBZUS", "THB": "DEXTHUS", "CNY": "DEXCHUS", "EUR": "DEXUSEU"}
+FRED_INVERTED = {"EUR"}
 TCMB_DAY_URL = "https://www.tcmb.gov.tr/kurlar/{ym}/{dmy}.xml"
 
 
@@ -19,7 +22,10 @@ def fetch_fred(currency, api_key, start):
         "series_id": FRED_SERIES[currency], "api_key": api_key,
         "file_type": "json", "observation_start": start,
     })
-    return parse_fred(payload)
+    out = parse_fred(payload)
+    if currency in FRED_INVERTED:
+        out = {d: round(1 / v, 6) for d, v in out.items() if v}
+    return out
 
 
 def parse_fred(payload):
