@@ -10,7 +10,8 @@
     },
     {
       "name": "Recycling Today",
-      "url": "https://www.recyclingtoday.com/rss/"
+      "url": "https://www.recyclingtoday.com/rss/",
+      "rubber_only": true
     },
     {
       "name": "Rubber Journal Asia",

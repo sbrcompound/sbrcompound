@@ -737,23 +737,23 @@
    "value": 91.8
   },
   "policy": {
-   "count_30d": 6,
+   "count_30d": 2,
    "latest": [
     {
      "category": "Trade policy",
-     "excerpt": "A 50 percent tariff on Canadian molded fiber egg cartons has been lifted by the United States government, according to carton producer Hartmann.",
-     "published": "2026-11-30T01:50:00Z",
-     "source": "Recycling Today",
-     "title": "Tariff rescinded on recycled-content egg cartons",
-     "url": "https://www.recyclingtoday.com/hartmann-egg-cartons-recycled-paper-canada-tariff-rescinded"
+     "excerpt": "The European Commission will impose temporary quotas on imports of certain new hybrid passenger vehicles from 1 December 2026 to 18 June 2027 inclusive. The measure covers full hybrids, plug-in hybrids and mild hybrids designed to carry up…",
+     "published": "2026-11-25T14:18:58Z",
+     "source": "Tyrepress",
+     "title": "EU hybrid vehicle quotas to cover UK exports",
+     "url": "https://www.tyrepress.com/2026/11/eu-hybrid-vehicle-quotas-to-cover-uk-exports/"
     },
     {
      "category": "Trade policy",
-     "excerpt": "The organisers of Autopromotec 2027 have accelerated their international promotional campaign, targeting high-growth automotive aftermarket regions to attract global buyers and industry leaders to next year’s Bologna trade show.",
-     "published": "2026-11-27T06:00:53Z",
+     "excerpt": "The Society of Motor Manufacturers and Traders (SMMT) has called on the UK government to revise its zero-emission vehicle (ZEV) mandate, keep electric vehicle trade with the EU tariff-free and bring down industrial energy costs. The trade…",
+     "published": "2026-11-25T07:56:40Z",
      "source": "Tyrepress",
-     "title": "Autopromotec ramps up global outreach ahead of 2027 exhibition",
-     "url": "https://www.tyrepress.com/2026/11/autopromotec-ramps-up-global-outreach-ahead-of-2027-exhibition/"
+     "title": "SMMT calls for ZEV mandate reform and tariff-free EV trade with EU",
+     "url": "https://www.tyrepress.com/2026/11/smmt-calls-for-zev-mandate-reform-and-tariff-free-ev-trade-with-eu/"
     }
    ]
   },
@@ -5283,7 +5283,7 @@
    "strength_30d_pct": -1.91
   }
  },
- "generated": "2026-12-02T14:13:47Z",
+ "generated": "2026-12-02T16:32:06Z",
  "jobs": {
   "fx": {
    "at": "2026-12-02T00:17:03Z",

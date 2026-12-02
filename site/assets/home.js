@@ -89,9 +89,13 @@
       if (f.energy.diesel) {
         const p = li("energy").querySelector(".ctx");
         if (p) {
-          const ch = f.energy.diesel.change_30d_pct;
-          p.append(" Diesel, which sets freight cost: ", h("strong", {}, "$" + f.energy.diesel.value.toFixed(3) + "/gal"),
-            ch === null || ch === undefined ? "." : ", " + (ch >= 0 ? "up " : "down ") + Math.abs(ch).toFixed(1) + "% over 30 days.");
+          const line = h("span", { class: "ctx-line" });
+          line.append("Diesel (U.S. average), which affects freight cost, " + day(f.energy.diesel.date) + ": ",
+            h("strong", {}, "$" + f.energy.diesel.value.toFixed(3) + "/gal"), " ");
+          const s = h("span");
+          change(s, f.energy.diesel.change_30d_pct, "over 30 days");
+          line.appendChild(s);
+          p.appendChild(line);
         }
       }
     } else pending(li("energy"));
