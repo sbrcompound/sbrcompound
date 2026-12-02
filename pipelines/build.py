@@ -15,7 +15,10 @@ from marketdata import census, store
 from .run import RAW, ROOT, load_config, raw
 
 SITE_DATA = os.path.join(ROOT, "site", "data")
-UNIT_NAMES = {"KG": "kg", "NO": "tire", "T": "metric ton", "X": None}
+UNIT_NAMES = {"LB": "lb", "NO": "tire", "T": "metric ton", "X": None}
+# The site shows everything in pounds. Census and the World Bank report kilograms, so weights
+# are converted here, once, and every per-unit price downstream comes out in $/lb.
+LB_PER_KG = 2.20462262
 
 
 def pct(a, b):
@@ -71,13 +74,19 @@ def combine(line):
                 tgt["value"] += c["value"]
                 tgt["qty"] += c["qty"]
         out[m] = rec
+    if unit == "KG":
+        for rec in out.values():
+            rec["qty"] *= LB_PER_KG
+            for c in rec["countries"].values():
+                c["qty"] *= LB_PER_KG
+        unit = "LB"
     return out, unit
 
 
 def grade_split(data, ms, bands):
     """Estimate cured vs uncured within one lumped code from the price each destination paid.
 
-    Census reports value and weight per country per month; scrap bought at a high price per kg
+    Census reports value and weight per country per month; scrap bought at a high price per lb
     is almost always uncured compound, low-price scrap is cured crumb and buffings. Country-months
     above the misreport ceiling are left out (usually other goods filed under the code)."""
     cut_lo, cut_hi, ceiling = bands["cured_below"], bands["uncured_above"], bands["exclude_above"]
@@ -155,7 +164,7 @@ def trade_line(line):
 
 
 def scrap_factor(cfg):
-    """Cured and uncured scrap export value per kg, three-month averages.
+    """Cured and uncured scrap export value per lb, three-month averages.
 
     Within 4004, cured and uncured are split by the price each destination paid (see
     grade_split); the middle band is left out. Uncured scrap is also often filed under the
@@ -163,7 +172,7 @@ def scrap_factor(cfg):
     of those codes priced like scrap are added to uncured."""
     line = cfg["trade_groups"][0]["lines"][0]
     data, unit = combine(line)
-    if not data or unit != "KG" or not line.get("grade_bands"):
+    if not data or unit != "LB" or not line.get("grade_bands"):
         return None
     ms = sorted(data)
     grades = {r["month"]: r for r in grade_split(data, ms, line["grade_bands"])["months"]}
@@ -176,7 +185,7 @@ def scrap_factor(cfg):
         lo, hi = extra["above"], extra["below"]
         for lid in extra["lines"]:
             cdata, cunit = combine(by_id[lid])
-            if not cdata or cunit != "KG":
+            if not cdata or cunit != "LB":
                 continue
             for m, rec in cdata.items():
                 if m not in grades:
@@ -200,11 +209,11 @@ def scrap_factor(cfg):
         now, q = sum3(kind, last)
         year_ago, _ = sum3(kind, M.add(last, -12))
         out[kind] = None if now is None else {
-            "value": round(now, 3), "unit": "$/kg", "month": last,
-            "qty_3m_kg": round(q), "change_yoy_pct": pct(now, year_ago)}
+            "value": round(now, 4), "unit": "$/lb", "month": last,
+            "qty_3m_lb": round(q), "change_yoy_pct": pct(now, year_ago)}
     if out["uncured"]:
         _, q4004 = sum3("uncured_4004", last)
-        out["uncured"]["qty_3m_kg_4004"] = round(q4004 or 0)
+        out["uncured"]["qty_3m_lb_4004"] = round(q4004 or 0)
     return out
 
 
@@ -214,9 +223,10 @@ def build():
     oil = store.load(raw("oil.json"), {})
     status = store.load(raw("status.json"), {})
 
-    rubber = {k: monthly_block(wb.get(k, {}).get("months", {})) for k in ("tsr20", "rss3")}
+    rubber = {k: monthly_block({m: v / LB_PER_KG for m, v in wb.get(k, {}).get("months", {}).items()})
+              for k in ("tsr20", "rss3")}
     oil_out = {k: daily_block(oil.get(k, {})) for k in ("brent", "wti")}
-    # Import value per kg, as a 3-month rolling average, used as a monthly price line where no
+    # Import value per lb, as a 3-month rolling average, used as a monthly price line where no
     # free published price exists (carbon black, E-SBR, S-SBR, polybutadiene).
     def import_uv(file_key):
         ms = (store.load(raw(os.path.join("trade", f"{file_key}_imports.json"))) or {}).get("months", {})
@@ -224,7 +234,7 @@ def build():
         for m in ms:
             win = [ms.get(M.add(m, -k)) for k in range(3)]
             if all(w and w.get("qty") for w in win):
-                out[m] = sum(w["value"] for w in win) / sum(w["qty"] for w in win)
+                out[m] = sum(w["value"] for w in win) / (sum(w["qty"] for w in win) * LB_PER_KG)
         return out
     fillers_out = {"carbon_black": monthly_block(import_uv("2803000010"))}
     for k, fk in (("esbr", "4002190015"), ("ssbr", "4002190016"), ("br", "4002200000")):
@@ -269,7 +279,7 @@ def build():
         "trade": {"asof_month": max(latest_months) if latest_months else None, "groups": groups},
         "factors": {
             "scrap": scrap_factor(cfg),
-            "virgin": rubber["tsr20"] and {"value": rubber["tsr20"]["latest"]["value"], "unit": "$/kg",
+            "virgin": rubber["tsr20"] and {"value": rubber["tsr20"]["latest"]["value"], "unit": "$/lb",
                                            "month": rubber["tsr20"]["latest"]["month"], "change_pct": rubber["tsr20"]["change_pct"]},
             "energy": oil_out["brent"] and {"value": oil_out["brent"]["latest"]["value"], "unit": "$/bbl",
                                              "date": oil_out["brent"]["latest"]["date"], "change_30d_pct": oil_out["brent"]["change_30d_pct"],

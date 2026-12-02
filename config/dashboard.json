@@ -47,10 +47,10 @@
           "countries": true,
           "ports": "400400",
           "grade_bands": {
-            "cured_below": 0.2,
-            "uncured_above": 0.4,
-            "exclude_above": 3.0,
-            "note": "Estimated from the price each destination paid. Cutoffs are about 9\u00a2 and 18\u00a2 per lb; country-months above $3/kg are left out as likely misfiled goods."
+            "cured_below": 0.09,
+            "uncured_above": 0.18,
+            "exclude_above": 1.36,
+            "note": "Estimated from the price each destination paid: under 9\u00a2/lb counts as cured, 18\u00a2/lb and over as uncured; country-months above $1.36/lb are left out as likely misfiled goods."
           },
           "uncured_in_compound": {
             "lines": [
@@ -59,9 +59,9 @@
               "x-compound-4005-99",
               "x-forms-4006-90"
             ],
-            "below": 1.1,
-            "above": 0.1,
-            "note": "Uncured scrap is often filed under compound codes. Country-months of 4005/4006 exports averaging $0.10 to $1.10/kg are counted as scrap; new compound sells for about $2-4/kg."
+            "below": 0.5,
+            "above": 0.045,
+            "note": "Uncured scrap is often filed under compound codes. Country-months of 4005/4006 exports averaging 4.5 to 50 cents/lb are counted as scrap; new compound sells for about $0.90-1.80/lb."
           }
         },
         {

@@ -62,15 +62,15 @@
     [["uncured", "scrap-uncured"], ["cured", "scrap-cured"]].forEach(([k, id]) => {
       const g = f.scrap && f.scrap[k];
       if (!g) return pending(li(id));
-      value(li(id), "$" + num(g.value, 3), "/kg");
-      const t = kg => Math.round(kg / 1000).toLocaleString("en-US");
-      let text = "Three months to " + month(g.month) + ", " + t(g.qty_3m_kg) + " metric tons";
-      if (g.qty_3m_kg_4004 !== undefined) text += " (" + t(g.qty_3m_kg_4004) + " under the scrap code, " + t(g.qty_3m_kg - g.qty_3m_kg_4004) + " under compound codes)";
+      value(li(id), "$" + num(g.value, 3), "/lb");
+      const t = lb => (lb / 1e6).toFixed(1) + " million lbs";
+      let text = "Three months to " + month(g.month) + ", " + t(g.qty_3m_lb);
+      if (g.qty_3m_lb_4004 !== undefined) text += " (" + t(g.qty_3m_lb_4004).replace(" million lbs", "") + " million under the scrap code, " + t(g.qty_3m_lb - g.qty_3m_lb_4004).replace(" million lbs", "") + " million under compound codes)";
       context(li(id), text + ".", g.change_yoy_pct, "vs a year earlier");
     });
 
     if (f.virgin) {
-      value(li("virgin"), "$" + num(f.virgin.value), "/kg");
+      value(li("virgin"), "$" + num(f.virgin.value), "/lb");
       context(li("virgin"), "TSR20, " + month(f.virgin.month) + ".", f.virgin.change_pct, "on the month");
     } else pending(li("virgin"));
 

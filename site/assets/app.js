@@ -17,7 +17,9 @@
     },
     num(v, digits) {
       if (v === null || v === undefined) return "—";
-      return Number(v).toLocaleString("en-US", { minimumFractionDigits: digits ?? 2, maximumFractionDigits: digits ?? 2 });
+      // Small per-pound prices (scrap at a few cents) keep a third decimal so they don't round away.
+      const d = digits ?? (Math.abs(v) > 0 && Math.abs(v) < 0.5 ? 3 : 2);
+      return Number(v).toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d });
     },
     big(v) {
       if (v === null || v === undefined) return "—";
