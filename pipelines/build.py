@@ -155,22 +155,32 @@ def trade_line(line):
 
 
 def scrap_factor(cfg):
+    """Cured and uncured scrap export value per kg, three-month averages, split by the price
+    each destination paid (see grade_split). Country-months in the middle band are left out."""
     line = cfg["trade_groups"][0]["lines"][0]
     data, unit = combine(line)
-    if not data or unit != "KG":
+    if not data or unit != "KG" or not line.get("grade_bands"):
         return None
-    last = max(data)
+    ms = sorted(data)
+    grades = {r["month"]: r for r in grade_split(data, ms, line["grade_bands"])["months"]}
+    last = ms[-1]
 
-    def uv3(end):
-        ms = M.span(M.add(end, -2), end)
-        if not all(m in data for m in ms):
-            return None
-        q = sum(data[m]["qty"] for m in ms)
-        return sum(data[m]["value"] for m in ms) / q if q else None
+    def uv3(kind, end):
+        win = M.span(M.add(end, -2), end)
+        if not all(m in grades for m in win):
+            return None, None
+        q = sum(grades[m][kind]["qty"] for m in win)
+        v = sum(grades[m][kind]["value"] for m in win)
+        return (v / q if q else None), q
 
-    now, year_ago = uv3(last), uv3(M.add(last, -12))
-    return None if now is None else {"value": round(now, 3), "unit": "$/kg", "month": last,
-                                     "change_yoy_pct": pct(now, year_ago)}
+    out = {"month": last}
+    for kind in ("cured", "uncured"):
+        now, q = uv3(kind, last)
+        year_ago, _ = uv3(kind, M.add(last, -12))
+        out[kind] = None if now is None else {
+            "value": round(now, 3), "unit": "$/kg", "month": last,
+            "qty_3m_kg": round(q), "change_yoy_pct": pct(now, year_ago)}
+    return out
 
 
 def build():

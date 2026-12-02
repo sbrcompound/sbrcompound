@@ -117,7 +117,7 @@ main.wrap { padding-top: 32px; padding-bottom: 56px; }
 .factor { --c: var(--ink); display: grid; grid-template-columns: minmax(170px, 1.05fr) minmax(150px, 0.85fr) 2fr; gap: 6px 28px; align-items: baseline; padding: 22px 24px 22px 30px; border-bottom: 1px solid var(--rule); position: relative; }
 .factor:last-child { border-bottom: 0; }
 .factor::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 8px; background: var(--c); }
-.factor[data-f="scrap"] { --c: var(--c-scrap); }
+.factor[data-f^="scrap"] { --c: var(--c-scrap); }
 .factor[data-f="virgin"] { --c: var(--c-virgin); }
 .factor[data-f="currencies"] { --c: var(--c-fx); }
 .factor[data-f="energy"] { --c: var(--c-energy); }

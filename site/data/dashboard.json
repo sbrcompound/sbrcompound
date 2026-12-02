@@ -758,10 +758,21 @@
    ]
   },
   "scrap": {
-   "change_yoy_pct": -33.08,
+   "cured": {
+    "change_yoy_pct": -24.59,
+    "month": "2026-09",
+    "qty_3m_kg": 135701922,
+    "unit": "$/kg",
+    "value": 0.083
+   },
    "month": "2026-09",
-   "unit": "$/kg",
-   "value": 0.114
+   "uncured": {
+    "change_yoy_pct": -39.46,
+    "month": "2026-09",
+    "qty_3m_kg": 4102768,
+    "unit": "$/kg",
+    "value": 0.57
+   }
   },
   "virgin": {
    "change_pct": 5.81,
@@ -5283,7 +5294,7 @@
    "strength_30d_pct": -1.91
   }
  },
- "generated": "2026-12-02T16:32:06Z",
+ "generated": "2026-12-02T16:46:04Z",
  "jobs": {
   "fx": {
    "at": "2026-12-02T00:17:03Z",

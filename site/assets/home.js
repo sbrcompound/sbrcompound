@@ -59,10 +59,13 @@
     const f = d.factors || {};
     const li = k => document.querySelector(`[data-f="${k}"]`);
 
-    if (f.scrap) {
-      value(li("scrap"), "$" + num(f.scrap.value, 3), "/kg");
-      context(li("scrap"), "U.S. exports, three months to " + month(f.scrap.month) + ".", f.scrap.change_yoy_pct, "vs a year earlier");
-    } else pending(li("scrap"));
+    [["uncured", "scrap-uncured"], ["cured", "scrap-cured"]].forEach(([k, id]) => {
+      const g = f.scrap && f.scrap[k];
+      if (!g) return pending(li(id));
+      value(li(id), "$" + num(g.value, 3), "/kg");
+      const tons = Math.round(g.qty_3m_kg / 1000).toLocaleString("en-US");
+      context(li(id), "Three months to " + month(g.month) + ", " + tons + " metric tons.", g.change_yoy_pct, "vs a year earlier");
+    });
 
     if (f.virgin) {
       value(li("virgin"), "$" + num(f.virgin.value), "/kg");
