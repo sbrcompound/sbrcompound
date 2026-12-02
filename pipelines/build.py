@@ -155,17 +155,39 @@ def trade_line(line):
 
 
 def scrap_factor(cfg):
-    """Cured and uncured scrap export value per kg, three-month averages, split by the price
-    each destination paid (see grade_split). Country-months in the middle band are left out."""
+    """Cured and uncured scrap export value per kg, three-month averages.
+
+    Within 4004, cured and uncured are split by the price each destination paid (see
+    grade_split); the middle band is left out. Uncured scrap is also often filed under the
+    compound codes (4005/4006), where Census can't tell it from new compound, so country-months
+    of those codes priced like scrap are added to uncured."""
     line = cfg["trade_groups"][0]["lines"][0]
     data, unit = combine(line)
     if not data or unit != "KG" or not line.get("grade_bands"):
         return None
     ms = sorted(data)
     grades = {r["month"]: r for r in grade_split(data, ms, line["grade_bands"])["months"]}
+    for r in grades.values():
+        r["uncured_4004"] = dict(r["uncured"])
+
+    extra = line.get("uncured_in_compound")
+    if extra:
+        by_id = {l["id"]: l for g in cfg["trade_groups"] for l in g["lines"]}
+        lo, hi = extra["above"], extra["below"]
+        for lid in extra["lines"]:
+            cdata, cunit = combine(by_id[lid])
+            if not cdata or cunit != "KG":
+                continue
+            for m, rec in cdata.items():
+                if m not in grades:
+                    continue
+                for c in rec["countries"].values():
+                    if c["qty"] > 0 and lo <= c["value"] / c["qty"] < hi:
+                        grades[m]["uncured"]["qty"] += c["qty"]
+                        grades[m]["uncured"]["value"] += c["value"]
     last = ms[-1]
 
-    def uv3(kind, end):
+    def sum3(kind, end):
         win = M.span(M.add(end, -2), end)
         if not all(m in grades for m in win):
             return None, None
@@ -175,11 +197,14 @@ def scrap_factor(cfg):
 
     out = {"month": last}
     for kind in ("cured", "uncured"):
-        now, q = uv3(kind, last)
-        year_ago, _ = uv3(kind, M.add(last, -12))
+        now, q = sum3(kind, last)
+        year_ago, _ = sum3(kind, M.add(last, -12))
         out[kind] = None if now is None else {
             "value": round(now, 3), "unit": "$/kg", "month": last,
             "qty_3m_kg": round(q), "change_yoy_pct": pct(now, year_ago)}
+    if out["uncured"]:
+        _, q4004 = sum3("uncured_4004", last)
+        out["uncured"]["qty_3m_kg_4004"] = round(q4004 or 0)
     return out
 
 

@@ -51,6 +51,17 @@
             "uncured_above": 0.4,
             "exclude_above": 3.0,
             "note": "Estimated from the price each destination paid. Cutoffs are about 9\u00a2 and 18\u00a2 per lb; country-months above $3/kg are left out as likely misfiled goods."
+          },
+          "uncured_in_compound": {
+            "lines": [
+              "x-compound-4005-10",
+              "x-sheet-4005-91",
+              "x-compound-4005-99",
+              "x-forms-4006-90"
+            ],
+            "below": 1.1,
+            "above": 0.1,
+            "note": "Uncured scrap is often filed under compound codes. Country-months of 4005/4006 exports averaging $0.10 to $1.10/kg are counted as scrap; new compound sells for about $2-4/kg."
           }
         },
         {

@@ -63,8 +63,10 @@
       const g = f.scrap && f.scrap[k];
       if (!g) return pending(li(id));
       value(li(id), "$" + num(g.value, 3), "/kg");
-      const tons = Math.round(g.qty_3m_kg / 1000).toLocaleString("en-US");
-      context(li(id), "Three months to " + month(g.month) + ", " + tons + " metric tons.", g.change_yoy_pct, "vs a year earlier");
+      const t = kg => Math.round(kg / 1000).toLocaleString("en-US");
+      let text = "Three months to " + month(g.month) + ", " + t(g.qty_3m_kg) + " metric tons";
+      if (g.qty_3m_kg_4004 !== undefined) text += " (" + t(g.qty_3m_kg_4004) + " under the scrap code, " + t(g.qty_3m_kg - g.qty_3m_kg_4004) + " under compound codes)";
+      context(li(id), text + ".", g.change_yoy_pct, "vs a year earlier");
     });
 
     if (f.virgin) {

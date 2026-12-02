@@ -767,11 +767,12 @@
    },
    "month": "2026-09",
    "uncured": {
-    "change_yoy_pct": -39.46,
+    "change_yoy_pct": -19.83,
     "month": "2026-09",
-    "qty_3m_kg": 4102768,
+    "qty_3m_kg": 12660252,
+    "qty_3m_kg_4004": 4102768,
     "unit": "$/kg",
-    "value": 0.57
+    "value": 0.672
    }
   },
   "virgin": {
@@ -5294,7 +5295,7 @@
    "strength_30d_pct": -1.91
   }
  },
- "generated": "2026-12-02T16:46:04Z",
+ "generated": "2026-12-02T16:55:01Z",
  "jobs": {
   "fx": {
    "at": "2026-12-02T00:17:03Z",
