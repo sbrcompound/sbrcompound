@@ -25,26 +25,20 @@ for sid, name in FRED.items():
     except Exception as e:
         OUT["errors"].append(f"FRED {sid}: {type(e).__name__} {str(e)[:100]}"); print("FRED fail", sid, e.__class__.__name__)
 
-# UN Comtrade public preview: monthly imports of rubber waste (4004) and compound (4005)
-REPORTERS = {"764": "Thailand", "699": "India", "792": "Turkey", "156": "China", "704": "Vietnam",
-             "458": "Malaysia", "360": "Indonesia", "586": "Pakistan", "484": "Mexico", "410": "Korea"}
-for code, name in REPORTERS.items():
-    for year in (2023, 2024, 2025, 2026):
-        periods = ",".join(f"{year}{m:02d}" for m in range(1, 13))
-        q = urllib.parse.urlencode({"reporterCode": code, "period": periods, "cmdCode": "4004,4005", "flowCode": "M",
-                                    "partnerCode": "0,842", "includeDesc": "false"}, safe=",")
-        try:
-            d = get("https://comtradeapi.un.org/public/v1/preview/C/M/HS?" + q)
-            rows = d.get("data") or []
-            for r in rows:
-                k = f"{name}|{r['cmdCode']}|{'US' if str(r['partnerCode']) == '842' else 'World'}"
-                OUT["comtrade"].setdefault(k, {})[str(r["period"])] = {"kg": r.get("netWgt"), "usd": r.get("primaryValue") or r.get("cifvalue")}
-            print(name, year, len(rows), d.get("error") or "")
-        except urllib.error.HTTPError as e:
-            OUT["errors"].append(f"Comtrade {name} {year}: HTTP {e.code}"); print(name, year, "HTTP", e.code)
-        except Exception as e:
-            OUT["errors"].append(f"Comtrade {name} {year}: {type(e).__name__}"); print(name, year, type(e).__name__)
-        time.sleep(1.5)
+# UN Comtrade public preview: try a few request shapes and report the error text
+def tryq(params):
+    url = "https://comtradeapi.un.org/public/v1/preview/C/M/HS?" + urllib.parse.urlencode(params, safe=",")
+    try:
+        d = get(url); return len(d.get("data") or []), d
+    except urllib.error.HTTPError as e:
+        return f"HTTP {e.code}: {e.read()[:200]!r}", None
+for params in ({"reporterCode": "764", "period": "202401", "cmdCode": "4004", "flowCode": "M"},
+               {"reporterCode": "764", "period": "202401,202402,202403", "cmdCode": "4004", "flowCode": "M", "partnerCode": "842"},
+               {"reporterCode": "764", "period": "202401", "cmdCode": "4004,4005", "flowCode": "M", "partnerCode": "0,842"}):
+    n, d = tryq(params); print("COMTRADE", params, "->", n)
+    if d and d.get("data"): print("COMTRADE_ROW", json.dumps(d["data"][0])[:600])
+    time.sleep(8)
 
 json.dump(OUT, open("probe_out.json", "w"))
+print("FREDJSON " + json.dumps({k: v["obs"] for k, v in OUT["fred"].items()}))
 print("errors:", len(OUT["errors"]))
