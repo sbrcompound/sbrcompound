@@ -1,6 +1,6 @@
 {
  "fx": {
-  "at": "2026-12-02T17:04:33Z",
+  "at": "2026-12-03T00:37:11Z",
   "ok": true,
   "warnings": []
  },
@@ -10,9 +10,10 @@
   "warnings": []
  },
  "oil": {
-  "at": "2026-12-02T00:15:46Z",
-  "ok": true,
-  "warnings": []
+  "at": "2026-12-03T00:35:59Z",
+  "error": "Gave up on https://api.eia.gov/v2/petroleum/pri/spt/data/?api_key=%2A%2A%2A&frequency=daily&data%5B0%5D=value&facets%5Bseries%5D%5B%5D=RBRTE&facets%5Bseries%5D%5B%5D=RWTC&start=2025-10-29&sort%5B0%5D%5Bcolumn%5D=period&sort%5B0%5D%5Bdirection%5D=asc&length=5000: HTTP Error 503: Service Unavailable",
+  "last_ok": "2026-12-02T00:15:46Z",
+  "ok": false
  },
  "trade": {
   "at": "2026-12-01T02:42:21Z",
