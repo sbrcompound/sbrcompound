@@ -1,5 +1,10 @@
 name: Market data probe
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+    inputs:
+      comtrade_from:
+        description: First month for the UN Comtrade pull (YYYYMM)
+        default: "202301"
 permissions:
   contents: read
 jobs:
@@ -13,6 +18,7 @@ jobs:
           python-version: "3.12"
       - env:
           FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+          COMTRADE_FROM: ${{ inputs.comtrade_from }}
         run: python -m tools.market_probe
       - uses: actions/upload-artifact@v4
         with:

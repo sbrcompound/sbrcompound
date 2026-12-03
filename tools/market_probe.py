@@ -28,7 +28,8 @@ for sid, name in FRED.items():
 # UN Comtrade public preview allows one period per call: walk month by month, gently
 REPORTERS = {"764": "Thailand", "699": "India", "792": "Turkey", "156": "China", "704": "Vietnam",
              "458": "Malaysia", "360": "Indonesia", "484": "Mexico"}
-months = [f"{y}{m:02d}" for y in (2023, 2024, 2025, 2026) for m in range(1, 13) if f"{y}{m:02d}" <= "202609"]
+FROM = os.environ.get("COMTRADE_FROM", "202301")
+months = [f"{y}{m:02d}" for y in (2023, 2024, 2025, 2026) for m in range(1, 13) if FROM <= f"{y}{m:02d}" <= "202609"]
 if os.environ.get("SKIP_COMTRADE"):
     months = []
 for per in months:
