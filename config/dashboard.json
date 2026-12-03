@@ -1,5 +1,5 @@
 {
-  "index_url": "https://market-recycle.com/data/index.json",
+  "index_url": "https://market-recycle.com/data/streams.json",
   "worldbank_monthly_url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
   "trade_history_months": 36,
   "daily_history_days": 400,

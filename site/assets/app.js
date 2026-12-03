@@ -14,7 +14,7 @@
     wu: units,                                                      // weight unit label
     wt(lb) { return lb === null || lb === undefined ? lb : units === "kg" ? lb / LB_PER_KG : lb; },
     pr(perLb) { return perLb === null || perLb === undefined ? perLb : units === "kg" ? perLb * LB_PER_KG : perLb; },
-    config: { indexUrl: "https://market-recycle.com/data/index.json", newsletter: { provider: "buttondown", username: "" } },
+    config: { indexUrl: "https://market-recycle.com/data/streams.json", newsletter: { provider: "buttondown", username: "" } },
 
     json(url) {
       return fetch(url, { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error(url + " " + r.status); return r.json(); });

@@ -23,24 +23,29 @@
     p.appendChild(s);
   }
 
+  // Reads market-recycle's stream indexes and shows the first one (green tires and fabric friction).
   function renderIndex(rec) {
-    $("index-name").textContent = rec.name || "Uncured Rubber Scrap Index";
+    const ix = rec && rec.indexes && rec.indexes[0];
     const v = $("index-value"), meta = $("index-meta");
     meta.textContent = "";
     const link = h("a", { href: "https://market-recycle.com/" }, "Published by market-recycle.com");
-    if (!rec.latest) {
+    if (!ix || !ix.latest) {
+      $("index-name").textContent = "Uncured Rubber Scrap Indexes";
       v.className = "index-value pending";
       v.textContent = "First value publishes when the methodology takes effect.";
       meta.appendChild(link);
       return;
     }
+    $("index-name").textContent = ix.name + (rec.status === "provisional" ? " (provisional)" : "");
     v.className = "index-value";
-    v.textContent = rec.latest.value.toFixed(1);
-    meta.appendChild(document.createTextNode(month(rec.latest.month) + " · "));
-    const c = h("span", { class: rec.latest.change_pct >= 0 ? "up" : "down" },
-      rec.latest.change_pct === null ? "first value" :
-      (rec.latest.change_pct >= 0 ? "▲ " : "▼ ") + Math.abs(rec.latest.change_pct).toFixed(1) + "% on the month");
-    meta.append(c, h("br"), link);
+    v.textContent = ix.latest.value.toFixed(1);
+    meta.appendChild(document.createTextNode(month(ix.latest.month) + " · "));
+    const c = h("span", { class: ix.latest.change_pct >= 0 ? "up" : "down" },
+      ix.latest.change_pct === null ? "first value" :
+      (ix.latest.change_pct >= 0 ? "▲ " : "▼ ") + Math.abs(ix.latest.change_pct).toFixed(1) + "% on the month");
+    meta.append(c, h("br"));
+    if (ix.latest_quarter) meta.append(document.createTextNode("Q" + ix.latest_quarter[0].split("-Q")[1] + " " + ix.latest_quarter[0].split("-")[0] + " settlement value: " + ix.latest_quarter[1].toFixed(1)), h("br"));
+    meta.appendChild(link);
   }
 
   function renderOutlook(o) {
