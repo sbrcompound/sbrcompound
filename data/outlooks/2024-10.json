@@ -1,0 +1,16 @@
+{
+ "month": "2024-10",
+ "title": "Natural rubber surges",
+ "text": "TSR20 rose 10% in September to 86.6¢/lb, 35% above a year earlier, and RSS3 11%. SBR import values rose 4.5%. Uncured scrap exports held near 35.9¢/lb on 38 million lbs, with Canada taking 32% in August. Brent fell 8% to $74. Watch: the virgin rubber rally should keep supporting compound and synthetic-linked scrap.",
+ "data_through": {
+  "prices": "2024-09",
+  "trade": "2024-08"
+ },
+ "written": "2026-12-03",
+ "retroactive": true,
+ "sources": [
+  "World Bank commodity prices",
+  "U.S. Census Bureau trade data",
+  "Federal Reserve and CBRT exchange rates"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "month": "2025-05",
+ "title": "Natural rubber drops sharply",
+ "text": "TSR20 fell 14% in April to 77.6¢/lb and RSS3 10%, the steepest drop in over a year. Brent fell 7% to $68. Uncured scrap exports were still firm at 36.6¢/lb, 20% above a year earlier, on lower volume. SBR import values eased 3%. Watch: lower virgin rubber prices usually weigh on scrap bids within a few months.",
+ "data_through": {
+  "prices": "2025-04",
+  "trade": "2025-03"
+ },
+ "written": "2026-12-03",
+ "retroactive": true,
+ "sources": [
+  "World Bank commodity prices",
+  "U.S. Census Bureau trade data",
+  "Federal Reserve and CBRT exchange rates"
+ ]
+}

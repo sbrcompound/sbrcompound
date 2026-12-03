@@ -1,0 +1,16 @@
+{
+ "month": "2024-08",
+ "title": "Uncured scrap prices jump",
+ "text": "Uncured scrap exports rose 16% in price over three months to 35.4¢/lb, though volume fell to 33 million lbs. Natural rubber dipped in July: TSR20 fell 6% to 74.8¢/lb and RSS3 9%. SBR import values edged up 1%. Watch: higher prices on lower volume suggest buyers are paying up for the better grades.",
+ "data_through": {
+  "prices": "2024-07",
+  "trade": "2024-06"
+ },
+ "written": "2026-12-03",
+ "retroactive": true,
+ "sources": [
+  "World Bank commodity prices",
+  "U.S. Census Bureau trade data",
+  "Federal Reserve and CBRT exchange rates"
+ ]
+}

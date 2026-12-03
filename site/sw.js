@@ -1,9 +1,9 @@
 /* Offline support: everything comes from the network first, so a new version of the site shows
    on the next load; the last copy saved on the device is used only when offline. */
-const VERSION = "sbr-v19";
+const VERSION = "sbr-v20";
 const SHELL = ["/", "/markets.html", "/trade.html", "/news.html", "/alerts.html", "/privacy.html",
   "/assets/site.css", "/assets/app.js", "/assets/chart.js", "/assets/home.js", "/assets/markets.js",
-  "/assets/trade.js", "/assets/news.js", "/assets/alerts.js", "/assets/fonts/archivo-latin-wdth-normal.woff2",
+  "/assets/trade.js", "/assets/outlooks.js", "/outlooks.html", "/assets/news.js", "/assets/alerts.js", "/assets/fonts/archivo-latin-wdth-normal.woff2",
   "/assets/icons/icon.svg", "/manifest.webmanifest"];
 
 self.addEventListener("install", e => {

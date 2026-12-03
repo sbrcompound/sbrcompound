@@ -1,0 +1,16 @@
+{
+ "month": "2024-02",
+ "title": "Natural rubber turns up",
+ "text": "TSR20 rose 5% in January to 69.4¢/lb and RSS3 gained 8%, the first clear lift in months. Brent recovered 3% to $80. SBR import values held flat at about 93¢/lb, so synthetic-linked scrap had no new push either way. Turkey's share of U.S. uncured exports rose to 19% in December, with India at 43%. Watch: whether firmer natural rubber pulls buyers toward recycled compound.",
+ "data_through": {
+  "prices": "2024-01",
+  "trade": "2023-12"
+ },
+ "written": "2026-12-03",
+ "retroactive": true,
+ "sources": [
+  "World Bank commodity prices",
+  "U.S. Census Bureau trade data",
+  "Federal Reserve and CBRT exchange rates"
+ ]
+}

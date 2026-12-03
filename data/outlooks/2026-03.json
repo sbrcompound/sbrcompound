@@ -1,0 +1,16 @@
+{
+ "month": "2026-03",
+ "title": "Natural rubber up, synthetics down",
+ "text": "TSR20 rose 5% in February to 87.5¢/lb and RSS3 6%. SBR import values fell another 6% over three months. Uncured scrap exports eased to 34.2¢/lb, 5% below a year earlier. Brent rose 6% to $71. Watch: the split between rising natural and falling synthetic rubber makes compound and synthetic-linked scrap move differently.",
+ "data_through": {
+  "prices": "2026-02",
+  "trade": "2026-01"
+ },
+ "written": "2026-12-03",
+ "retroactive": true,
+ "sources": [
+  "World Bank commodity prices",
+  "U.S. Census Bureau trade data",
+  "Federal Reserve and CBRT exchange rates"
+ ]
+}

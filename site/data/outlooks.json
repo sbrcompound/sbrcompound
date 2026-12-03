@@ -1,0 +1,580 @@
+{
+ "items": [
+  {
+   "data_through": {
+    "prices": "2026-11",
+    "trade": "2026-09"
+   },
+   "month": "2026-12",
+   "retroactive": false,
+   "sources": [
+    "World Bank commodity prices",
+    "U.S. Census Bureau trade data",
+    "Federal Reserve and CBRT exchange rates"
+   ],
+   "text": "Brent fell 24% in November to $95, and natural rubber eased 5%, with TSR20 at 109.8¢/lb. The Green Tire and Fabric Friction Index slipped 2.1% in September to 116.3, after its sharp summer rise. With oil now falling, synthetic rubber costs and green tire and fabric friction prices are likely to soften over the next few months. Uncured scrap exports held at 30.5¢/lb, 20% below a year earlier, with Thailand (35%), Turkey (30%) and India (20%) the main buyers. Watch: the October trade data, due in early December.",
+   "title": "Downward pressure ahead for synthetic-linked scrap",
+   "written": "2026-12-03"
+  },
+  {
+   "data_through": {
+    "prices": "2026-10",
+    "trade": "2026-09"
+   },
+   "month": "2026-11",
+   "retroactive": true,
+   "sources": [
+    "World Bank commodity prices",
+    "U.S. Census Bureau trade data",
+    "Federal Reserve and CBRT exchange rates"
+   ],
+   "text": "TSR20 rose 6% in October to 115.7¢/lb, nearly 50% above a year earlier, and Brent 7% to $125. SBR import values eased slightly to 110.6¢/lb after three months of gains. Uncured scrap exports held at 30.5¢/lb, 20% below a year earlier, on 28 million lbs. Watch: SBR's first dip suggests the synthetic-rubber lift for green tires and fabric friction is peaking.",
+   "title": "Virgin rubber at a high",
+   "written": "2026-12-03"
+  },
+  {
+   "data_through": {
+    "prices": "2026-09",
+    "trade": "2026-08"
+   },
+   "month": "2026-10",
+   "retroactive": true,
+   "sources": [
+    "World Bank commodity prices",
+    "U.S. Census Bureau trade data",
+    "Federal Reserve and CBRT exchange rates"
+   ],
+   "text": "Brent rose 29% in September to $117, and TSR20 8% to 109.3¢/lb, 39% above a year earlier. SBR import values held near 113¢/lb, up 15% over three months. Uncured scrap exports eased to 30.5¢/lb, 13% below a year earlier. Thailand took 43% in August. Watch: scrap prices are well behind virgin rubber, which leaves room for scrap to catch up if demand holds.",
+   "title": "Oil and rubber high, scrap lagging",
+   "written": "2026-12-03"
+  },
+  {
+   "data_through": {
+    "prices": "2026-08",
+    "trade": "2026-07"
+   },
+   "month": "2026-09",
+   "retroactive": true,
+   "sources": [
+    "World Bank commodity prices",
+    "U.S. Census Bureau trade data",
+    "Federal Reserve and CBRT exchange rates"
+   ],
+   "text": "SBR import values rose 20% over three months to 112¢/lb, 13% above a year earlier. That is the strongest support for green tires and fabric friction in the record. TSR20 rose 5% to 101.6¢/lb, and Brent 9% to $91. Uncured scrap exports were 32.4¢/lb, still 14% below a year earlier. Watch: the gap between rising virgin rubber and flat uncured scrap prices.",
+   "title": "Synthetic-linked scrap well supported",
+   "written": "2026-12-03"
+  },
+  {
+   "data_through": {
+    "prices": "2026-07",
+    "trade": "2026-06"
+   },
+   "month": "2026-08",
+   "retroactive": true,
+   "sources": [
+    "World Bank commodity prices",
+    "U.S. Census Bureau trade data",
+    "Federal Reserve and CBRT exchange rates"
+   ],
+   "text": "SBR import values jumped 16% over three months to 106.3¢/lb, a strong signal for green tires and fabric friction. TSR20 eased 5% to 97.1¢/lb. Uncured scrap exports firmed slightly to 32.9¢/lb but remained 10% below a year earlier, on lower volume. Watch: India and Thailand each took 36% in June.",
+   "title": "Synthetic rubber surges",
+   "written": "2026-12-03"
+  },
+  {
+   "data_through": {
+    "prices": "2026-06",
+    "trade": "2026-05"
+   },
+   "month": "2026-07",
+   "retroactive": true,
+   "sources": [
+    "World Bank commodity prices",
+    "U.S. Census Bureau trade data",
+    "Federal Reserve and CBRT exchange rates"
+   ],
+   "text": "SBR import values rose 8% over three months, the first sign of oil reaching synthetic rubber, which supports green tires and fabric friction. Brent fell 21% to $85. TSR20 held near $1.02/lb. Uncured scrap exports were 31.8¢/lb, 15% below a year earlier, with Thailand taking 43% in May. Watch: the synthetic rubber rise should firm green tire and fabric friction prices over the summer.",
+   "title": "Synthetic rubber starts to rise",
+   "written": "2026-12-03"
+  },
+  {
+   "data_through": {
+    "prices": "2026-05",
+    "trade": "2026-04"
+   },
+   "month": "2026-06",
+   "retroactive": true,
+   "sources": [
+    "World Bank commodity prices",
+    "U.S. Census Bureau trade data",
+    "Federal Reserve and CBRT exchange rates"
+   ],
+   "text": "TSR20 rose 7% in May to 100.2¢/lb, 30% above a year earlier, and RSS3 reached 122¢/lb. Brent eased 11% to $108. Uncured scrap exports slipped to 31.2¢/lb, 13% below a year earlier, so scrap is lagging well behind virgin rubber. The rupee lost 5% in three months. Watch: whether buyers turn to recycled compound as virgin rubber costs climb.",
+   "title": "Natural rubber breaks $1",
+   "written": "2026-12-03"
+  },
+  {
+   "data_through": {
+    "prices": "2026-04",
+    "trade": "2026-03"
+   },
+   "month": "2026-05",
+   "retroactive": true,
+   "sources": [
+    "World Bank commodity prices",
+    "U.S. Census Bureau trade data",
+    "Federal Reserve and CBRT exchange rates"
+   ],
+   "text": "Brent rose another 16% to $120. TSR20 gained 6% to 93.4¢/lb, 21% above a year earlier. SBR import values had not yet responded, down 5% over three months. Uncured scrap exports fell to 32.2¢/lb, 12% below a year earlier. Turkey, India and Thailand each took about 30%. Watch: higher feedstock costs should reach synthetic rubber prices soon.",
+   "title": "Oil climbs further, rubber firms",
+   "written": "2026-12-03"
+  },
+  {
+   "data_through": {
+    "prices": "2026-03",
+    "trade": "2026-02"
+   },
+   "month": "2026-04",
+   "retroactive": true,
+   "sources": [
+    "World Bank commodity prices",
+    "U.S. Census Bureau trade data",
+    "Federal Reserve and CBRT exchange rates"
+   ],
+   "text": "Brent jumped 46% in March to $104. SBR import values were still falling, down 8% over three months to the 91¢ range. Synthetic rubber costs typically follow oil within a few months, which would support green tires and fabric friction later in the year. Uncured scrap exports fell 11% over three months to 32.7¢/lb, on volume 19% lower than a year earlier. Watch: whether the oil spike holds.",
+   "title": "Oil spikes",
+   "written": "2026-12-03"
+  },
+  {
+   "data_through": {
+    "prices": "2026-02",
+    "trade": "2026-01"
+   },
+   "month": "2026-03",
+   "retroactive": true,
+   "sources": [
+    "World Bank commodity prices",
+    "U.S. Census Bureau trade data",
+    "Federal Reserve and CBRT exchange rates"
+   ],
+   "text": "TSR20 rose 5% in February to 87.5¢/lb and RSS3 6%. SBR import values fell another 6% over three months. Uncured scrap exports eased to 34.2¢/lb, 5% below a year earlier. Brent rose 6% to $71. Watch: the split between rising natural and falling synthetic rubber makes compound and synthetic-linked scrap move differently.",
+   "title": "Natural rubber up, synthetics down",
+   "written": "2026-12-03"
+  },
+  {
+   "data_through": {
+    "prices": "2026-01",
+    "trade": "2025-12"
+   },
+   "month": "2026-02",
+   "retroactive": true,
+   "sources": [
+    "World Bank commodity prices",
+    "U.S. Census Bureau trade data",
+    "Federal Reserve and CBRT exchange rates"
+   ],
+   "text": "SBR import values fell 5% over three months and were 8% lower on the year, a soft signal for green tires and fabric friction. Uncured scrap exports fell 12% over three months to 33.5¢/lb. Natural rubber firmed, with TSR20 up 6% to 83.5¢/lb. Brent rose 7% to $67. Watch: Thailand's share rose to 31%.",
+   "title": "Synthetic rubber turns lower",
+   "written": "2026-12-03"
+  },
+  {
+   "data_through": {
+    "prices": "2025-12",
+    "trade": "2025-11"
+   },
+   "month": "2026-01",
+   "retroactive": true,
+   "sources": [
+    "World Bank commodity prices",
+    "U.S. Census Bureau trade data",
+    "Federal Reserve and CBRT exchange rates"
+   ],
+   "text": "Uncured scrap exports held at 36.9¢/lb, 10% above a year earlier, on 35 million lbs. TSR20 edged up 2% to 78.9¢/lb. Brent slipped to $63, its lowest since these outlooks begin in 2024. SBR import values were flat. Watch: low oil keeps synthetic rubber costs and synthetic-linked scrap prices subdued.",
+   "title": "Stable, with oil at a low",
+   "written": "2026-12-03"
+  },
+  {
+   "data_through": {
+    "prices": "2025-11",
+    "trade": "2025-10"
+   },
+   "month": "2025-12",
+   "retroactive": true,
+   "sources": [
+    "World Bank commodity prices",
+    "U.S. Census Bureau trade data",
+    "Federal Reserve and CBRT exchange rates"
+   ],
+   "text": "Uncured scrap exports were steady at 36.2¢/lb, 11% above a year earlier, on 32 million lbs. TSR20 was unchanged at 77.6¢/lb. SBR import values were flat over three months and 5% lower on the year. Brent eased to $64. Watch: buyer demand split more evenly between India (41%), Thailand (24%) and Turkey (19%).",
+   "title": "Quiet end to the year",
+   "written": "2026-12-03"
+  },
+  {
+   "data_through": {
+    "prices": "2025-10",
+    "trade": "2025-09"
+   },
+   "month": "2025-11",
+   "retroactive": true,
+   "sources": [
+    "World Bank commodity prices",
+    "U.S. Census Bureau trade data",
+    "Federal Reserve and CBRT exchange rates"
+   ],
+   "text": "Uncured scrap exports rose to 38.0¢/lb, 10% above a year earlier. India took 61% in September and Mexico 16%. Natural rubber softened, with TSR20 at 77.6¢/lb, 15% below a year earlier. Brent fell 5% to $65. Watch: scrap prices are holding up better than virgin rubber, which points to steady demand for recycled compound.",
+   "title": "Mexico and India pick up",
+   "written": "2026-12-03"
+  },
+  {
+   "data_through": {
+    "prices": "2025-09",
+    "trade": "2025-08"
+   },
+   "month": "2025-10",
+   "retroactive": true,
+   "sources": [
+    "World Bank commodity prices",
+    "U.S. Census Bureau trade data",
+    "Federal Reserve and CBRT exchange rates"
+   ],
+   "text": "Uncured scrap exports fell 6% over three months to 35.2¢/lb, and volume was down 24% on the year at 29 million lbs. Thailand took 36% in August. TSR20 was 9% below a year earlier at 78.9¢/lb. Synthetic rubber was flat. Watch: lower volume across the board suggests weaker demand from buyers.",
+   "title": "Prices ease, volumes fall",
+   "written": "2026-12-03"
+  },
+  {
+   "data_through": {
+    "prices": "2025-08",
+    "trade": "2025-07"
+   },
+   "month": "2025-09",
+   "retroactive": true,
+   "sources": [
+    "World Bank commodity prices",
+    "U.S. Census Bureau trade data",
+    "Federal Reserve and CBRT exchange rates"
+   ],
+   "text": "Thailand took 33% of U.S. uncured scrap exports in July, its largest share in over a year. Prices held at 37.6¢/lb on 30 million lbs. Natural rubber was mixed, with TSR20 up 2% to 77.6¢/lb and RSS3 down 4%. Brent eased to $68. Watch: the rupee lost 2.7% in three months.",
+   "title": "Thailand gains share",
+   "written": "2026-12-03"
+  },
+  {
+   "data_through": {
+    "prices": "2025-07",
+    "trade": "2025-06"
+   },
+   "month": "2025-08",
+   "retroactive": true,
+   "sources": [
+    "World Bank commodity prices",
+    "U.S. Census Bureau trade data",
+    "Federal Reserve and CBRT exchange rates"
+   ],
+   "text": "Uncured scrap exports eased to 36.4¢/lb, only 3% above a year earlier, as the gap with virgin rubber narrowed. TSR20 rose 4% in July to 76.2¢/lb. SBR import values were down 2% over three months. Turkey took 24% in June. Watch: a flat synthetic rubber market gives green tire and fabric friction prices little lift.",
+   "title": "Gains stall",
+   "written": "2026-12-03"
+  },
+  {
+   "data_through": {
+    "prices": "2025-06",
+    "trade": "2025-05"
+   },
+   "month": "2025-07",
+   "retroactive": true,
+   "sources": [
+    "World Bank commodity prices",
+    "U.S. Census Bureau trade data",
+    "Federal Reserve and CBRT exchange rates"
+   ],
+   "text": "Uncured scrap exports rose to 37.4¢/lb, 18% above a year earlier, on 38 million lbs. TSR20 fell 5% in June to 73.0¢/lb, now below a year earlier. Brent jumped 11% to $72. SBR import values eased 3% over three months. Watch: scrap prices running ahead of virgin rubber may not last.",
+   "title": "Scrap holds up as rubber slips",
+   "written": "2026-12-03"
+  },
+  {
+   "data_through": {
+    "prices": "2025-05",
+    "trade": "2025-04"
+   },
+   "month": "2025-06",
+   "retroactive": true,
+   "sources": [
+    "World Bank commodity prices",
+    "U.S. Census Bureau trade data",
+    "Federal Reserve and CBRT exchange rates"
+   ],
+   "text": "Brent fell another 5% to $64. SBR import values were down 3% over three months, a soft signal for green tires and fabric friction. TSR20 was flat at 77.1¢/lb. Uncured scrap exports held at 35.8¢/lb, 15% above a year earlier, with Mexico taking 18% in April. Watch: the rupee firmed 2%, mildly helpful for Indian buyers.",
+   "title": "Oil and synthetics soften",
+   "written": "2026-12-03"
+  },
+  {
+   "data_through": {
+    "prices": "2025-04",
+    "trade": "2025-03"
+   },
+   "month": "2025-05",
+   "retroactive": true,
+   "sources": [
+    "World Bank commodity prices",
+    "U.S. Census Bureau trade data",
+    "Federal Reserve and CBRT exchange rates"
+   ],
+   "text": "TSR20 fell 14% in April to 77.6¢/lb and RSS3 10%, the steepest drop in over a year. Brent fell 7% to $68. Uncured scrap exports were still firm at 36.6¢/lb, 20% above a year earlier, on lower volume. SBR import values eased 3%. Watch: lower virgin rubber prices usually weigh on scrap bids within a few months.",
+   "title": "Natural rubber drops sharply",
+   "written": "2026-12-03"
+  },
+  {
+   "data_through": {
+    "prices": "2025-03",
+    "trade": "2025-02"
+   },
+   "month": "2025-04",
+   "retroactive": true,
+   "sources": [
+    "World Bank commodity prices",
+    "U.S. Census Bureau trade data",
+    "Federal Reserve and CBRT exchange rates"
+   ],
+   "text": "Turkey took 34% of U.S. uncured scrap exports in February, India 48%. Prices stayed firm at 35.4¢/lb, 11% above a year earlier, but volume was a quarter lower. Natural rubber eased slightly, with TSR20 at 89.8¢/lb. Brent fell to $73. Watch: the lira lost nearly 6% in three months, a headwind for Turkish buyers.",
+   "title": "Turkey steps up",
+   "written": "2026-12-03"
+  },
+  {
+   "data_through": {
+    "prices": "2025-02",
+    "trade": "2025-01"
+   },
+   "month": "2025-03",
+   "retroactive": true,
+   "sources": [
+    "World Bank commodity prices",
+    "U.S. Census Bureau trade data",
+    "Federal Reserve and CBRT exchange rates"
+   ],
+   "text": "Uncured scrap exports rose 11% over three months to 36.1¢/lb and were 19% above a year earlier. Volume fell 15% on the year. TSR20 gained 4% in February to 91.2¢/lb. SBR import values slipped 2%. Watch: higher prices on less material point to tight supply of clean uncured scrap.",
+   "title": "Uncured prices up, volumes down",
+   "written": "2026-12-03"
+  },
+  {
+   "data_through": {
+    "prices": "2025-01",
+    "trade": "2024-12"
+   },
+   "month": "2025-02",
+   "retroactive": true,
+   "sources": [
+    "World Bank commodity prices",
+    "U.S. Census Bureau trade data",
+    "Federal Reserve and CBRT exchange rates"
+   ],
+   "text": "Uncured scrap exports held at 34.7¢/lb on 35 million lbs in the three months to December. TSR20 eased 3% to 87.5¢/lb. Brent rose 7% to $79. The rupee lost 2.6% in three months, which makes U.S. scrap a little dearer for Indian buyers. Watch: rupee weakness against still-firm scrap prices.",
+   "title": "Steady prices, weaker rupee",
+   "written": "2026-12-03"
+  },
+  {
+   "data_through": {
+    "prices": "2024-12",
+    "trade": "2024-11"
+   },
+   "month": "2025-01",
+   "retroactive": true,
+   "sources": [
+    "World Bank commodity prices",
+    "U.S. Census Bureau trade data",
+    "Federal Reserve and CBRT exchange rates"
+   ],
+   "text": "India took 88% of U.S. uncured scrap exports in November. Prices eased 7% over three months to 33.5¢/lb on 35 million lbs. TSR20 rose 3% in December to 90.3¢/lb, 36% above a year earlier. The real lost 9% in three months. Watch: with one buyer this dominant, any change in Indian import policy would move the whole market.",
+   "title": "India dominates uncured exports",
+   "written": "2026-12-03"
+  },
+  {
+   "data_through": {
+    "prices": "2024-11",
+    "trade": "2024-10"
+   },
+   "month": "2024-12",
+   "retroactive": true,
+   "sources": [
+    "World Bank commodity prices",
+    "U.S. Census Bureau trade data",
+    "Federal Reserve and CBRT exchange rates"
+   ],
+   "text": "SBR import values rose to 105.4¢/lb, up 16% on the year. Natural rubber cooled in November, with TSR20 down 4% to 87.5¢/lb and RSS3 13%. Uncured scrap exports fell 14% over three months to 32.6¢/lb, while India's share climbed to 70%. Watch: reliance on one buyer country makes the uncured market sensitive to Indian demand.",
+   "title": "Virgin up, scrap gives back some ground",
+   "written": "2026-12-03"
+  },
+  {
+   "data_through": {
+    "prices": "2024-10",
+    "trade": "2024-09"
+   },
+   "month": "2024-11",
+   "retroactive": true,
+   "sources": [
+    "World Bank commodity prices",
+    "U.S. Census Bureau trade data",
+    "Federal Reserve and CBRT exchange rates"
+   ],
+   "text": "SBR import values rose 7% over three months to 102.6¢/lb and were 10% above a year earlier, good news for green tires and fabric friction. TSR20 gained another 5% to 91.2¢/lb. Uncured scrap exports eased 3% to 34.4¢/lb, with India taking 63%. Watch: whether scrap catches up with the rise in virgin rubber.",
+   "title": "Synthetic rubber costs rise",
+   "written": "2026-12-03"
+  },
+  {
+   "data_through": {
+    "prices": "2024-09",
+    "trade": "2024-08"
+   },
+   "month": "2024-10",
+   "retroactive": true,
+   "sources": [
+    "World Bank commodity prices",
+    "U.S. Census Bureau trade data",
+    "Federal Reserve and CBRT exchange rates"
+   ],
+   "text": "TSR20 rose 10% in September to 86.6¢/lb, 35% above a year earlier, and RSS3 11%. SBR import values rose 4.5%. Uncured scrap exports held near 35.9¢/lb on 38 million lbs, with Canada taking 32% in August. Brent fell 8% to $74. Watch: the virgin rubber rally should keep supporting compound and synthetic-linked scrap.",
+   "title": "Natural rubber surges",
+   "written": "2026-12-03"
+  },
+  {
+   "data_through": {
+    "prices": "2024-08",
+    "trade": "2024-07"
+   },
+   "month": "2024-09",
+   "retroactive": true,
+   "sources": [
+    "World Bank commodity prices",
+    "U.S. Census Bureau trade data",
+    "Federal Reserve and CBRT exchange rates"
+   ],
+   "text": "Uncured scrap exports reached 37.7¢/lb, up 21% over three months, on 30 million lbs. RSS3 jumped 16% in August and TSR20 6% to 78.9¢/lb. Brent fell 5% to $81. The Thai baht strengthened 5.5% in three months, which helps Thai buyers. Watch: firm prices on falling volume, a sign of tight supply.",
+   "title": "Scrap firm, rubber rebounds",
+   "written": "2026-12-03"
+  },
+  {
+   "data_through": {
+    "prices": "2024-07",
+    "trade": "2024-06"
+   },
+   "month": "2024-08",
+   "retroactive": true,
+   "sources": [
+    "World Bank commodity prices",
+    "U.S. Census Bureau trade data",
+    "Federal Reserve and CBRT exchange rates"
+   ],
+   "text": "Uncured scrap exports rose 16% in price over three months to 35.4¢/lb, though volume fell to 33 million lbs. Natural rubber dipped in July: TSR20 fell 6% to 74.8¢/lb and RSS3 9%. SBR import values edged up 1%. Watch: higher prices on lower volume suggest buyers are paying up for the better grades.",
+   "title": "Uncured scrap prices jump",
+   "written": "2026-12-03"
+  },
+  {
+   "data_through": {
+    "prices": "2024-06",
+    "trade": "2024-05"
+   },
+   "month": "2024-07",
+   "retroactive": true,
+   "sources": [
+    "World Bank commodity prices",
+    "U.S. Census Bureau trade data",
+    "Federal Reserve and CBRT exchange rates"
+   ],
+   "text": "TSR20 gained 4% in June to 79.4¢/lb, a third above a year earlier, and RSS3 rose 5%. Brent held near $83. Uncured scrap exports averaged 31.7¢/lb, with volume easing to 38 million lbs. Turkey took 22% in May and Mexico 13%. Watch: the real fell 7.5% in three months, which may slow Brazilian interest.",
+   "title": "Turkey's share rises",
+   "written": "2026-12-03"
+  },
+  {
+   "data_through": {
+    "prices": "2024-05",
+    "trade": "2024-04"
+   },
+   "month": "2024-06",
+   "retroactive": true,
+   "sources": [
+    "World Bank commodity prices",
+    "U.S. Census Bureau trade data",
+    "Federal Reserve and CBRT exchange rates"
+   ],
+   "text": "TSR20 rose 4% in May to 76.7¢/lb, a quarter above a year earlier, while RSS3 eased 6%. Brent fell 9% to $82. Uncured scrap exports were steady at 31.2¢/lb on 44 million lbs, up 3% in price over three months. India took just over half. Watch: currency weakness across buyer markets, with Brazil, Thailand and Turkey all down against the dollar.",
+   "title": "Steady scrap, softer oil",
+   "written": "2026-12-03"
+  },
+  {
+   "data_through": {
+    "prices": "2024-04",
+    "trade": "2024-03"
+   },
+   "month": "2024-05",
+   "retroactive": true,
+   "sources": [
+    "World Bank commodity prices",
+    "U.S. Census Bureau trade data",
+    "Federal Reserve and CBRT exchange rates"
+   ],
+   "text": "Natural rubber gave back a little in April: TSR20 fell 1% to 73.9¢/lb and RSS3 5%. Brent rose 6% to $90. Uncured scrap volumes rose to 45 million lbs over three months at 30.6¢/lb, with Canada a larger buyer than usual. Watch: oil above $90 tends to lift synthetic rubber prices a few months later.",
+   "title": "Pause in rubber, oil climbs",
+   "written": "2026-12-03"
+  },
+  {
+   "data_through": {
+    "prices": "2024-03",
+    "trade": "2024-02"
+   },
+   "month": "2024-04",
+   "retroactive": true,
+   "sources": [
+    "World Bank commodity prices",
+    "U.S. Census Bureau trade data",
+    "Federal Reserve and CBRT exchange rates"
+   ],
+   "text": "RSS3 rose 18% in March, and TSR20 gained 6% to 74.8¢/lb, 21% above a year earlier. Uncured scrap exports firmed to 31.9¢/lb on 40 million lbs. Thailand's share rose to 31%, with India at 47%. The Turkish lira lost 9% in three months, which makes U.S. scrap dearer for Turkish buyers. Watch: whether Turkish demand holds up against the weaker lira.",
+   "title": "Virgin rubber rally gathers pace",
+   "written": "2026-12-03"
+  },
+  {
+   "data_through": {
+    "prices": "2024-02",
+    "trade": "2024-01"
+   },
+   "month": "2024-03",
+   "retroactive": true,
+   "sources": [
+    "World Bank commodity prices",
+    "U.S. Census Bureau trade data",
+    "Federal Reserve and CBRT exchange rates"
+   ],
+   "text": "RSS3 jumped 12% in February and TSR20 rose 2% to 70.8¢/lb. SBR import values rose 5% over three months, the first increase in a while. Uncured scrap exports, including scrap filed under compound codes, averaged 30.3¢/lb on 39 million lbs in the three months to January. India took 59%. Watch: rising virgin rubber usually reaches scrap buyers' bids with a lag of a few months.",
+   "title": "Rubber firming, uncured exports steady near 30¢",
+   "written": "2026-12-03"
+  },
+  {
+   "data_through": {
+    "prices": "2024-01",
+    "trade": "2023-12"
+   },
+   "month": "2024-02",
+   "retroactive": true,
+   "sources": [
+    "World Bank commodity prices",
+    "U.S. Census Bureau trade data",
+    "Federal Reserve and CBRT exchange rates"
+   ],
+   "text": "TSR20 rose 5% in January to 69.4¢/lb and RSS3 gained 8%, the first clear lift in months. Brent recovered 3% to $80. SBR import values held flat at about 93¢/lb, so synthetic-linked scrap had no new push either way. Turkey's share of U.S. uncured exports rose to 19% in December, with India at 43%. Watch: whether firmer natural rubber pulls buyers toward recycled compound.",
+   "title": "Natural rubber turns up",
+   "written": "2026-12-03"
+  },
+  {
+   "data_through": {
+    "prices": "2023-12",
+    "trade": "2023-11"
+   },
+   "month": "2024-01",
+   "retroactive": true,
+   "sources": [
+    "World Bank commodity prices",
+    "U.S. Census Bureau trade data",
+    "Federal Reserve and CBRT exchange rates"
+   ],
+   "text": "Natural rubber eased in December, with TSR20 at 66.2¢/lb, though still 8% above a year earlier. Brent fell 6% to $78. U.S. SBR import values slipped 6% over the three months to November, taking some pressure off synthetic-linked scrap such as green tires and fabric friction. India took 59% of the uncured scrap leaving the U.S. in November, ahead of Thailand and Turkey. Watch: whether the lira's slide, about 7% in three months, cools Turkish demand.",
+   "title": "Softer start, India still the main outlet",
+   "written": "2026-12-03"
+  }
+ ]
+}

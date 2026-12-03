@@ -1,0 +1,16 @@
+{
+ "month": "2025-01",
+ "title": "India dominates uncured exports",
+ "text": "India took 88% of U.S. uncured scrap exports in November. Prices eased 7% over three months to 33.5¢/lb on 35 million lbs. TSR20 rose 3% in December to 90.3¢/lb, 36% above a year earlier. The real lost 9% in three months. Watch: with one buyer this dominant, any change in Indian import policy would move the whole market.",
+ "data_through": {
+  "prices": "2024-12",
+  "trade": "2024-11"
+ },
+ "written": "2026-12-03",
+ "retroactive": true,
+ "sources": [
+  "World Bank commodity prices",
+  "U.S. Census Bureau trade data",
+  "Federal Reserve and CBRT exchange rates"
+ ]
+}

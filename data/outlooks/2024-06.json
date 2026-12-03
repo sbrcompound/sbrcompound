@@ -1,0 +1,16 @@
+{
+ "month": "2024-06",
+ "title": "Steady scrap, softer oil",
+ "text": "TSR20 rose 4% in May to 76.7¢/lb, a quarter above a year earlier, while RSS3 eased 6%. Brent fell 9% to $82. Uncured scrap exports were steady at 31.2¢/lb on 44 million lbs, up 3% in price over three months. India took just over half. Watch: currency weakness across buyer markets, with Brazil, Thailand and Turkey all down against the dollar.",
+ "data_through": {
+  "prices": "2024-05",
+  "trade": "2024-04"
+ },
+ "written": "2026-12-03",
+ "retroactive": true,
+ "sources": [
+  "World Bank commodity prices",
+  "U.S. Census Bureau trade data",
+  "Federal Reserve and CBRT exchange rates"
+ ]
+}

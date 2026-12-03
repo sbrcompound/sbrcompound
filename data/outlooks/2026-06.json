@@ -1,0 +1,16 @@
+{
+ "month": "2026-06",
+ "title": "Natural rubber breaks $1",
+ "text": "TSR20 rose 7% in May to 100.2¢/lb, 30% above a year earlier, and RSS3 reached 122¢/lb. Brent eased 11% to $108. Uncured scrap exports slipped to 31.2¢/lb, 13% below a year earlier, so scrap is lagging well behind virgin rubber. The rupee lost 5% in three months. Watch: whether buyers turn to recycled compound as virgin rubber costs climb.",
+ "data_through": {
+  "prices": "2026-05",
+  "trade": "2026-04"
+ },
+ "written": "2026-12-03",
+ "retroactive": true,
+ "sources": [
+  "World Bank commodity prices",
+  "U.S. Census Bureau trade data",
+  "Federal Reserve and CBRT exchange rates"
+ ]
+}

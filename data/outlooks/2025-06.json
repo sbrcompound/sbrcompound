@@ -1,0 +1,16 @@
+{
+ "month": "2025-06",
+ "title": "Oil and synthetics soften",
+ "text": "Brent fell another 5% to $64. SBR import values were down 3% over three months, a soft signal for green tires and fabric friction. TSR20 was flat at 77.1¢/lb. Uncured scrap exports held at 35.8¢/lb, 15% above a year earlier, with Mexico taking 18% in April. Watch: the rupee firmed 2%, mildly helpful for Indian buyers.",
+ "data_through": {
+  "prices": "2025-05",
+  "trade": "2025-04"
+ },
+ "written": "2026-12-03",
+ "retroactive": true,
+ "sources": [
+  "World Bank commodity prices",
+  "U.S. Census Bureau trade data",
+  "Federal Reserve and CBRT exchange rates"
+ ]
+}

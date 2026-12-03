@@ -1,0 +1,16 @@
+{
+ "month": "2024-12",
+ "title": "Virgin up, scrap gives back some ground",
+ "text": "SBR import values rose to 105.4¢/lb, up 16% on the year. Natural rubber cooled in November, with TSR20 down 4% to 87.5¢/lb and RSS3 13%. Uncured scrap exports fell 14% over three months to 32.6¢/lb, while India's share climbed to 70%. Watch: reliance on one buyer country makes the uncured market sensitive to Indian demand.",
+ "data_through": {
+  "prices": "2024-11",
+  "trade": "2024-10"
+ },
+ "written": "2026-12-03",
+ "retroactive": true,
+ "sources": [
+  "World Bank commodity prices",
+  "U.S. Census Bureau trade data",
+  "Federal Reserve and CBRT exchange rates"
+ ]
+}

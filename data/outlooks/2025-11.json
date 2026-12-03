@@ -1,0 +1,16 @@
+{
+ "month": "2025-11",
+ "title": "Mexico and India pick up",
+ "text": "Uncured scrap exports rose to 38.0¢/lb, 10% above a year earlier. India took 61% in September and Mexico 16%. Natural rubber softened, with TSR20 at 77.6¢/lb, 15% below a year earlier. Brent fell 5% to $65. Watch: scrap prices are holding up better than virgin rubber, which points to steady demand for recycled compound.",
+ "data_through": {
+  "prices": "2025-10",
+  "trade": "2025-09"
+ },
+ "written": "2026-12-03",
+ "retroactive": true,
+ "sources": [
+  "World Bank commodity prices",
+  "U.S. Census Bureau trade data",
+  "Federal Reserve and CBRT exchange rates"
+ ]
+}

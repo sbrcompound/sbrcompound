@@ -50,10 +50,14 @@
 
   function renderOutlook(o) {
     const p = $("outlook-text");
+    p.textContent = "";
     if (o && o.status === "published" && o.text) {
       p.className = "outlook-text";
-      p.textContent = o.text;
-      if (o.month) p.appendChild(h("span", { class: "asof" }, " Outlook for " + month(o.month) + "."));
+      if (o.title) p.appendChild(h("strong", { class: "outlook-title" }, o.title + ". "));
+      p.appendChild(document.createTextNode(o.text));
+      const more = h("span", { class: "asof" }, " Outlook for " + month(o.month) + ". ");
+      more.appendChild(h("a", { href: "/outlooks.html" }, "All outlooks"));
+      p.appendChild(more);
     } else {
       p.className = "outlook-text pending";
       p.textContent = "A written outlook publishes each month alongside the index.";

@@ -1,0 +1,16 @@
+{
+ "month": "2026-09",
+ "title": "Synthetic-linked scrap well supported",
+ "text": "SBR import values rose 20% over three months to 112¢/lb, 13% above a year earlier. That is the strongest support for green tires and fabric friction in the record. TSR20 rose 5% to 101.6¢/lb, and Brent 9% to $91. Uncured scrap exports were 32.4¢/lb, still 14% below a year earlier. Watch: the gap between rising virgin rubber and flat uncured scrap prices.",
+ "data_through": {
+  "prices": "2026-08",
+  "trade": "2026-07"
+ },
+ "written": "2026-12-03",
+ "retroactive": true,
+ "sources": [
+  "World Bank commodity prices",
+  "U.S. Census Bureau trade data",
+  "Federal Reserve and CBRT exchange rates"
+ ]
+}

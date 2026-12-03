@@ -1,0 +1,16 @@
+{
+ "month": "2024-03",
+ "title": "Rubber firming, uncured exports steady near 30¢",
+ "text": "RSS3 jumped 12% in February and TSR20 rose 2% to 70.8¢/lb. SBR import values rose 5% over three months, the first increase in a while. Uncured scrap exports, including scrap filed under compound codes, averaged 30.3¢/lb on 39 million lbs in the three months to January. India took 59%. Watch: rising virgin rubber usually reaches scrap buyers' bids with a lag of a few months.",
+ "data_through": {
+  "prices": "2024-02",
+  "trade": "2024-01"
+ },
+ "written": "2026-12-03",
+ "retroactive": true,
+ "sources": [
+  "World Bank commodity prices",
+  "U.S. Census Bureau trade data",
+  "Federal Reserve and CBRT exchange rates"
+ ]
+}

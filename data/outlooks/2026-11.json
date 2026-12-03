@@ -1,0 +1,16 @@
+{
+ "month": "2026-11",
+ "title": "Virgin rubber at a high",
+ "text": "TSR20 rose 6% in October to 115.7¢/lb, nearly 50% above a year earlier, and Brent 7% to $125. SBR import values eased slightly to 110.6¢/lb after three months of gains. Uncured scrap exports held at 30.5¢/lb, 20% below a year earlier, on 28 million lbs. Watch: SBR's first dip suggests the synthetic-rubber lift for green tires and fabric friction is peaking.",
+ "data_through": {
+  "prices": "2026-10",
+  "trade": "2026-09"
+ },
+ "written": "2026-12-03",
+ "retroactive": true,
+ "sources": [
+  "World Bank commodity prices",
+  "U.S. Census Bureau trade data",
+  "Federal Reserve and CBRT exchange rates"
+ ]
+}

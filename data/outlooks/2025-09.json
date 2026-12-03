@@ -1,0 +1,16 @@
+{
+ "month": "2025-09",
+ "title": "Thailand gains share",
+ "text": "Thailand took 33% of U.S. uncured scrap exports in July, its largest share in over a year. Prices held at 37.6¢/lb on 30 million lbs. Natural rubber was mixed, with TSR20 up 2% to 77.6¢/lb and RSS3 down 4%. Brent eased to $68. Watch: the rupee lost 2.7% in three months.",
+ "data_through": {
+  "prices": "2025-08",
+  "trade": "2025-07"
+ },
+ "written": "2026-12-03",
+ "retroactive": true,
+ "sources": [
+  "World Bank commodity prices",
+  "U.S. Census Bureau trade data",
+  "Federal Reserve and CBRT exchange rates"
+ ]
+}

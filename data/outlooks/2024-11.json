@@ -1,0 +1,16 @@
+{
+ "month": "2024-11",
+ "title": "Synthetic rubber costs rise",
+ "text": "SBR import values rose 7% over three months to 102.6¢/lb and were 10% above a year earlier, good news for green tires and fabric friction. TSR20 gained another 5% to 91.2¢/lb. Uncured scrap exports eased 3% to 34.4¢/lb, with India taking 63%. Watch: whether scrap catches up with the rise in virgin rubber.",
+ "data_through": {
+  "prices": "2024-10",
+  "trade": "2024-09"
+ },
+ "written": "2026-12-03",
+ "retroactive": true,
+ "sources": [
+  "World Bank commodity prices",
+  "U.S. Census Bureau trade data",
+  "Federal Reserve and CBRT exchange rates"
+ ]
+}

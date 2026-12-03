@@ -1,0 +1,16 @@
+{
+ "month": "2026-05",
+ "title": "Oil climbs further, rubber firms",
+ "text": "Brent rose another 16% to $120. TSR20 gained 6% to 93.4¢/lb, 21% above a year earlier. SBR import values had not yet responded, down 5% over three months. Uncured scrap exports fell to 32.2¢/lb, 12% below a year earlier. Turkey, India and Thailand each took about 30%. Watch: higher feedstock costs should reach synthetic rubber prices soon.",
+ "data_through": {
+  "prices": "2026-04",
+  "trade": "2026-03"
+ },
+ "written": "2026-12-03",
+ "retroactive": true,
+ "sources": [
+  "World Bank commodity prices",
+  "U.S. Census Bureau trade data",
+  "Federal Reserve and CBRT exchange rates"
+ ]
+}

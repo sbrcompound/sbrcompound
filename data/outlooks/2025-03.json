@@ -1,0 +1,16 @@
+{
+ "month": "2025-03",
+ "title": "Uncured prices up, volumes down",
+ "text": "Uncured scrap exports rose 11% over three months to 36.1¢/lb and were 19% above a year earlier. Volume fell 15% on the year. TSR20 gained 4% in February to 91.2¢/lb. SBR import values slipped 2%. Watch: higher prices on less material point to tight supply of clean uncured scrap.",
+ "data_through": {
+  "prices": "2025-02",
+  "trade": "2025-01"
+ },
+ "written": "2026-12-03",
+ "retroactive": true,
+ "sources": [
+  "World Bank commodity prices",
+  "U.S. Census Bureau trade data",
+  "Federal Reserve and CBRT exchange rates"
+ ]
+}

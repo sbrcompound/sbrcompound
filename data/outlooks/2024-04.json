@@ -1,0 +1,16 @@
+{
+ "month": "2024-04",
+ "title": "Virgin rubber rally gathers pace",
+ "text": "RSS3 rose 18% in March, and TSR20 gained 6% to 74.8¢/lb, 21% above a year earlier. Uncured scrap exports firmed to 31.9¢/lb on 40 million lbs. Thailand's share rose to 31%, with India at 47%. The Turkish lira lost 9% in three months, which makes U.S. scrap dearer for Turkish buyers. Watch: whether Turkish demand holds up against the weaker lira.",
+ "data_through": {
+  "prices": "2024-03",
+  "trade": "2024-02"
+ },
+ "written": "2026-12-03",
+ "retroactive": true,
+ "sources": [
+  "World Bank commodity prices",
+  "U.S. Census Bureau trade data",
+  "Federal Reserve and CBRT exchange rates"
+ ]
+}

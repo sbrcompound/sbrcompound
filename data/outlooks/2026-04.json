@@ -1,0 +1,16 @@
+{
+ "month": "2026-04",
+ "title": "Oil spikes",
+ "text": "Brent jumped 46% in March to $104. SBR import values were still falling, down 8% over three months to the 91¢ range. Synthetic rubber costs typically follow oil within a few months, which would support green tires and fabric friction later in the year. Uncured scrap exports fell 11% over three months to 32.7¢/lb, on volume 19% lower than a year earlier. Watch: whether the oil spike holds.",
+ "data_through": {
+  "prices": "2026-03",
+  "trade": "2026-02"
+ },
+ "written": "2026-12-03",
+ "retroactive": true,
+ "sources": [
+  "World Bank commodity prices",
+  "U.S. Census Bureau trade data",
+  "Federal Reserve and CBRT exchange rates"
+ ]
+}

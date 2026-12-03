@@ -1,0 +1,16 @@
+{
+ "month": "2026-02",
+ "title": "Synthetic rubber turns lower",
+ "text": "SBR import values fell 5% over three months and were 8% lower on the year, a soft signal for green tires and fabric friction. Uncured scrap exports fell 12% over three months to 33.5¢/lb. Natural rubber firmed, with TSR20 up 6% to 83.5¢/lb. Brent rose 7% to $67. Watch: Thailand's share rose to 31%.",
+ "data_through": {
+  "prices": "2026-01",
+  "trade": "2025-12"
+ },
+ "written": "2026-12-03",
+ "retroactive": true,
+ "sources": [
+  "World Bank commodity prices",
+  "U.S. Census Bureau trade data",
+  "Federal Reserve and CBRT exchange rates"
+ ]
+}

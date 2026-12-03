@@ -1,0 +1,16 @@
+{
+ "month": "2025-04",
+ "title": "Turkey steps up",
+ "text": "Turkey took 34% of U.S. uncured scrap exports in February, India 48%. Prices stayed firm at 35.4¢/lb, 11% above a year earlier, but volume was a quarter lower. Natural rubber eased slightly, with TSR20 at 89.8¢/lb. Brent fell to $73. Watch: the lira lost nearly 6% in three months, a headwind for Turkish buyers.",
+ "data_through": {
+  "prices": "2025-03",
+  "trade": "2025-02"
+ },
+ "written": "2026-12-03",
+ "retroactive": true,
+ "sources": [
+  "World Bank commodity prices",
+  "U.S. Census Bureau trade data",
+  "Federal Reserve and CBRT exchange rates"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "month": "2026-10",
+ "title": "Oil and rubber high, scrap lagging",
+ "text": "Brent rose 29% in September to $117, and TSR20 8% to 109.3¢/lb, 39% above a year earlier. SBR import values held near 113¢/lb, up 15% over three months. Uncured scrap exports eased to 30.5¢/lb, 13% below a year earlier. Thailand took 43% in August. Watch: scrap prices are well behind virgin rubber, which leaves room for scrap to catch up if demand holds.",
+ "data_through": {
+  "prices": "2026-09",
+  "trade": "2026-08"
+ },
+ "written": "2026-12-03",
+ "retroactive": true,
+ "sources": [
+  "World Bank commodity prices",
+  "U.S. Census Bureau trade data",
+  "Federal Reserve and CBRT exchange rates"
+ ]
+}

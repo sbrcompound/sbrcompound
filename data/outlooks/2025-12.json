@@ -1,0 +1,16 @@
+{
+ "month": "2025-12",
+ "title": "Quiet end to the year",
+ "text": "Uncured scrap exports were steady at 36.2¢/lb, 11% above a year earlier, on 32 million lbs. TSR20 was unchanged at 77.6¢/lb. SBR import values were flat over three months and 5% lower on the year. Brent eased to $64. Watch: buyer demand split more evenly between India (41%), Thailand (24%) and Turkey (19%).",
+ "data_through": {
+  "prices": "2025-11",
+  "trade": "2025-10"
+ },
+ "written": "2026-12-03",
+ "retroactive": true,
+ "sources": [
+  "World Bank commodity prices",
+  "U.S. Census Bureau trade data",
+  "Federal Reserve and CBRT exchange rates"
+ ]
+}

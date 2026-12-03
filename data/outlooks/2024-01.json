@@ -1,0 +1,16 @@
+{
+ "month": "2024-01",
+ "title": "Softer start, India still the main outlet",
+ "text": "Natural rubber eased in December, with TSR20 at 66.2¢/lb, though still 8% above a year earlier. Brent fell 6% to $78. U.S. SBR import values slipped 6% over the three months to November, taking some pressure off synthetic-linked scrap such as green tires and fabric friction. India took 59% of the uncured scrap leaving the U.S. in November, ahead of Thailand and Turkey. Watch: whether the lira's slide, about 7% in three months, cools Turkish demand.",
+ "data_through": {
+  "prices": "2023-12",
+  "trade": "2023-11"
+ },
+ "written": "2026-12-03",
+ "retroactive": true,
+ "sources": [
+  "World Bank commodity prices",
+  "U.S. Census Bureau trade data",
+  "Federal Reserve and CBRT exchange rates"
+ ]
+}

@@ -235,3 +235,10 @@ main.wrap > h2:first-child { margin-top: 8px; }
 .units button { font: inherit; font-size: 13px; font-weight: 650; color: var(--carbon-muted); background: none; border: 0; border-radius: 999px; padding: 4px 11px; cursor: pointer; }
 .units button[aria-pressed="true"] { background: var(--yellow); color: var(--carbon); }
 .units button:focus-visible { outline: 2px solid var(--yellow); outline-offset: 2px; }
+.outlook-title { font-weight: 700; }
+.outlook-text .asof a { color: inherit; }
+.outlook-list { max-width: 68ch; }
+.outlook-year { margin: 40px 0 8px; padding-bottom: 6px; border-bottom: 1px solid var(--rule); }
+.outlook-item { padding: 18px 0; border-bottom: 1px solid var(--rule); }
+.outlook-item h3 { margin: 0 0 6px; font-size: 18px; }
+.outlook-item p { margin: 0 0 6px; line-height: 1.6; }

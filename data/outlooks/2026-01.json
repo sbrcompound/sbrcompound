@@ -1,0 +1,16 @@
+{
+ "month": "2026-01",
+ "title": "Stable, with oil at a low",
+ "text": "Uncured scrap exports held at 36.9¢/lb, 10% above a year earlier, on 35 million lbs. TSR20 edged up 2% to 78.9¢/lb. Brent slipped to $63, its lowest since these outlooks begin in 2024. SBR import values were flat. Watch: low oil keeps synthetic rubber costs and synthetic-linked scrap prices subdued.",
+ "data_through": {
+  "prices": "2025-12",
+  "trade": "2025-11"
+ },
+ "written": "2026-12-03",
+ "retroactive": true,
+ "sources": [
+  "World Bank commodity prices",
+  "U.S. Census Bureau trade data",
+  "Federal Reserve and CBRT exchange rates"
+ ]
+}

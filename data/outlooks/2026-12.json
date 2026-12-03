@@ -1,0 +1,16 @@
+{
+ "month": "2026-12",
+ "title": "Downward pressure ahead for synthetic-linked scrap",
+ "text": "Brent fell 24% in November to $95, and natural rubber eased 5%, with TSR20 at 109.8¢/lb. The Green Tire and Fabric Friction Index slipped 2.1% in September to 116.3, after its sharp summer rise. With oil now falling, synthetic rubber costs and green tire and fabric friction prices are likely to soften over the next few months. Uncured scrap exports held at 30.5¢/lb, 20% below a year earlier, with Thailand (35%), Turkey (30%) and India (20%) the main buyers. Watch: the October trade data, due in early December.",
+ "data_through": {
+  "prices": "2026-11",
+  "trade": "2026-09"
+ },
+ "written": "2026-12-03",
+ "retroactive": false,
+ "sources": [
+  "World Bank commodity prices",
+  "U.S. Census Bureau trade data",
+  "Federal Reserve and CBRT exchange rates"
+ ]
+}

@@ -290,9 +290,22 @@ def build():
     }
     store.save(os.path.join(SITE_DATA, "dashboard.json"), dashboard)
     store.save(os.path.join(SITE_DATA, "news.json"), {"generated": dashboard["generated"], "items": items[:150]})
-    if not os.path.exists(os.path.join(SITE_DATA, "outlook.json")):
-        store.save(os.path.join(SITE_DATA, "outlook.json"), {"status": "pending"})
+    outlooks(SITE_DATA)
     return dashboard
+
+
+def outlooks(site_data):
+    """Monthly written outlooks live in data/outlooks/YYYY-MM.json (one file each, kept in the repo).
+    The site gets the full archive and the latest one for the home page."""
+    folder = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "outlooks")
+    recs = []
+    for f in sorted(os.listdir(folder)) if os.path.isdir(folder) else []:
+        if f.endswith(".json"):
+            recs.append(store.load(os.path.join(folder, f)))
+    recs.sort(key=lambda r: r["month"], reverse=True)
+    store.save(os.path.join(site_data, "outlooks.json"), {"items": recs})
+    store.save(os.path.join(site_data, "outlook.json"),
+               dict(recs[0], status="published") if recs else {"status": "pending"})
 
 
 if __name__ == "__main__":

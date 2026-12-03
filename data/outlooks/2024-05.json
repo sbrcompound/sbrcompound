@@ -1,0 +1,16 @@
+{
+ "month": "2024-05",
+ "title": "Pause in rubber, oil climbs",
+ "text": "Natural rubber gave back a little in April: TSR20 fell 1% to 73.9¢/lb and RSS3 5%. Brent rose 6% to $90. Uncured scrap volumes rose to 45 million lbs over three months at 30.6¢/lb, with Canada a larger buyer than usual. Watch: oil above $90 tends to lift synthetic rubber prices a few months later.",
+ "data_through": {
+  "prices": "2024-04",
+  "trade": "2024-03"
+ },
+ "written": "2026-12-03",
+ "retroactive": true,
+ "sources": [
+  "World Bank commodity prices",
+  "U.S. Census Bureau trade data",
+  "Federal Reserve and CBRT exchange rates"
+ ]
+}

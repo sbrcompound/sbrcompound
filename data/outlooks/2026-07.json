@@ -1,0 +1,16 @@
+{
+ "month": "2026-07",
+ "title": "Synthetic rubber starts to rise",
+ "text": "SBR import values rose 8% over three months, the first sign of oil reaching synthetic rubber, which supports green tires and fabric friction. Brent fell 21% to $85. TSR20 held near $1.02/lb. Uncured scrap exports were 31.8¢/lb, 15% below a year earlier, with Thailand taking 43% in May. Watch: the synthetic rubber rise should firm green tire and fabric friction prices over the summer.",
+ "data_through": {
+  "prices": "2026-06",
+  "trade": "2026-05"
+ },
+ "written": "2026-12-03",
+ "retroactive": true,
+ "sources": [
+  "World Bank commodity prices",
+  "U.S. Census Bureau trade data",
+  "Federal Reserve and CBRT exchange rates"
+ ]
+}

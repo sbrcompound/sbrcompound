@@ -1,0 +1,16 @@
+{
+ "month": "2025-02",
+ "title": "Steady prices, weaker rupee",
+ "text": "Uncured scrap exports held at 34.7¢/lb on 35 million lbs in the three months to December. TSR20 eased 3% to 87.5¢/lb. Brent rose 7% to $79. The rupee lost 2.6% in three months, which makes U.S. scrap a little dearer for Indian buyers. Watch: rupee weakness against still-firm scrap prices.",
+ "data_through": {
+  "prices": "2025-01",
+  "trade": "2024-12"
+ },
+ "written": "2026-12-03",
+ "retroactive": true,
+ "sources": [
+  "World Bank commodity prices",
+  "U.S. Census Bureau trade data",
+  "Federal Reserve and CBRT exchange rates"
+ ]
+}

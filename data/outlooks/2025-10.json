@@ -1,0 +1,16 @@
+{
+ "month": "2025-10",
+ "title": "Prices ease, volumes fall",
+ "text": "Uncured scrap exports fell 6% over three months to 35.2¢/lb, and volume was down 24% on the year at 29 million lbs. Thailand took 36% in August. TSR20 was 9% below a year earlier at 78.9¢/lb. Synthetic rubber was flat. Watch: lower volume across the board suggests weaker demand from buyers.",
+ "data_through": {
+  "prices": "2025-09",
+  "trade": "2025-08"
+ },
+ "written": "2026-12-03",
+ "retroactive": true,
+ "sources": [
+  "World Bank commodity prices",
+  "U.S. Census Bureau trade data",
+  "Federal Reserve and CBRT exchange rates"
+ ]
+}

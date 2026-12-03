@@ -1,0 +1,16 @@
+{
+ "month": "2026-08",
+ "title": "Synthetic rubber surges",
+ "text": "SBR import values jumped 16% over three months to 106.3¢/lb, a strong signal for green tires and fabric friction. TSR20 eased 5% to 97.1¢/lb. Uncured scrap exports firmed slightly to 32.9¢/lb but remained 10% below a year earlier, on lower volume. Watch: India and Thailand each took 36% in June.",
+ "data_through": {
+  "prices": "2026-07",
+  "trade": "2026-06"
+ },
+ "written": "2026-12-03",
+ "retroactive": true,
+ "sources": [
+  "World Bank commodity prices",
+  "U.S. Census Bureau trade data",
+  "Federal Reserve and CBRT exchange rates"
+ ]
+}
