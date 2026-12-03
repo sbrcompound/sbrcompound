@@ -45,6 +45,7 @@
       (ix.latest.change_pct >= 0 ? "▲ " : "▼ ") + Math.abs(ix.latest.change_pct).toFixed(1) + "% on the month");
     meta.append(c, h("br"));
     if (ix.latest_quarter) meta.append(document.createTextNode("Q" + ix.latest_quarter[0].split("-Q")[1] + " " + ix.latest_quarter[0].split("-")[0] + " settlement value: " + ix.latest_quarter[1].toFixed(1)), h("br"));
+    meta.append(document.createTextNode("Indicative reference, not a quote or offer."), h("br"));
     meta.appendChild(link);
   }
 

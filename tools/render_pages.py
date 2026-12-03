@@ -39,8 +39,8 @@ HEAD = """<!doctype html>
 </div><div class="batch" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div></header>
 """
 FOOT = """<footer class="site-footer"><div class="wrap">
-  <p>For information only. Not financial, legal or purchasing advice. Prices and trade figures come from public sources (U.S. Census Bureau, World Bank, U.S. Energy Information Administration, Federal Reserve, Central Bank of the Republic of Türkiye) and may be delayed or revised.</p>
-  <p>SBR Compound is sponsored by <a href="https://www.carolinarecycle.com">Carolina Recycle Partners</a>, which buys and sells rubber compound. <a href="/privacy.html">Privacy</a></p>
+  <p>For information only. Not financial, legal, trading or purchasing advice. Figures, index values and outlooks are indicative references and commentary, not quotes, bids, offers or appraisals. They come from public sources (U.S. Census Bureau, World Bank, U.S. Energy Information Administration, Federal Reserve, Central Bank of the Republic of Türkiye) and may be delayed, revised or wrong. Everything here is provided as is, without warranty.</p>
+  <p>SBR Compound is sponsored by <a href="https://www.carolinarecycle.com">Carolina Recycle Partners</a>. Carolina Recycle buys, processes and sells the rubber materials discussed on this site, may buy or sell above or below any figure shown, and may have interests that differ from yours. <a href="/privacy.html">Privacy</a></p>
 </div></footer>
 <nav class="tabbar" aria-label="Main">{tabs}</nav>
 {scripts}
