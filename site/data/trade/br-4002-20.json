@@ -1,81 +1,81 @@
 {
  "countries": [
   {
-   "name": "Japan",
-   "qty": 729525.0573163399,
-   "qty_share_pct": 27.3,
-   "share_pct": 37.3,
-   "value": 1552663.0
-  },
-  {
-   "name": "Taiwan",
-   "qty": 767437.95251248,
-   "qty_share_pct": 28.7,
-   "share_pct": 20.5,
-   "value": 854793.0
+   "name": "Saudi Arabia",
+   "qty": 1777807.680768,
+   "qty_share_pct": 46.9,
+   "share_pct": 23.6,
+   "value": 1253120.0
   },
   {
    "name": "Germany",
-   "qty": 478270.83118279994,
-   "qty_share_pct": 17.9,
-   "share_pct": 16.6,
-   "value": 691620.0
+   "qty": 884584.98467142,
+   "qty_share_pct": 23.3,
+   "share_pct": 21.5,
+   "value": 1141188.0
   },
   {
-   "name": "Singapore",
-   "qty": 178243.738827,
-   "qty_share_pct": 6.7,
-   "share_pct": 8.0,
-   "value": 332745.0
-  },
-  {
-   "name": "Thailand",
-   "qty": 194447.715084,
-   "qty_share_pct": 7.3,
-   "share_pct": 7.5,
-   "value": 310993.0
+   "name": "Japan",
+   "qty": 417057.27951588,
+   "qty_share_pct": 11.0,
+   "share_pct": 19.5,
+   "value": 1034783.0
   },
   {
    "name": "Korea, South",
-   "qty": 152780.34756599998,
-   "qty_share_pct": 5.7,
-   "share_pct": 3.8,
-   "value": 159235.0
+   "qty": 433501.55963846,
+   "qty_share_pct": 11.4,
+   "share_pct": 14.2,
+   "value": 753374.0
+  },
+  {
+   "name": "Taiwan",
+   "qty": 81791.49920199999,
+   "qty_share_pct": 2.2,
+   "share_pct": 13.8,
+   "value": 733842.0
+  },
+  {
+   "name": "Thailand",
+   "qty": 77779.08603359999,
+   "qty_share_pct": 2.1,
+   "share_pct": 2.4,
+   "value": 128278.0
   },
   {
    "name": "United Kingdom",
-   "qty": 31270.36724208,
-   "qty_share_pct": 1.2,
-   "share_pct": 2.2,
-   "value": 90443.0
+   "qty": 64749.76634939999,
+   "qty_share_pct": 1.7,
+   "share_pct": 2.4,
+   "value": 125048.0
   },
   {
-   "name": "Poland",
-   "qty": 72631.2922159,
-   "qty_share_pct": 2.7,
-   "share_pct": 1.7,
-   "value": 70502.0
-  },
-  {
-   "name": "Slovakia",
+   "name": "Singapore",
    "qty": 37037.660015999994,
-   "qty_share_pct": 1.4,
+   "qty_share_pct": 1.0,
    "share_pct": 1.6,
-   "value": 66528.0
+   "value": 82577.0
   },
   {
-   "name": "Canada",
-   "qty": 30500.9539477,
-   "qty_share_pct": 1.1,
-   "share_pct": 0.8,
-   "value": 34465.0
+   "name": "Netherlands",
+   "qty": 3218.7490252,
+   "qty_share_pct": 0.1,
+   "share_pct": 0.6,
+   "value": 34230.0
+  },
+  {
+   "name": "China",
+   "qty": 7478.079927039999,
+   "qty_share_pct": 0.2,
+   "share_pct": 0.3,
+   "value": 17877.0
   }
  ],
  "flow": "imports",
  "hts": "4002.20.00",
  "id": "br-4002-20",
  "label": "Polybutadiene",
- "latest_month": "2026-09",
+ "latest_month": "2026-10",
  "months": [
   {
    "month": "2023-11",
@@ -286,6 +286,12 @@
    "qty": 2672981.46788328,
    "unit_value": 1.5589,
    "value": 4166894.0
+  },
+  {
+   "month": "2026-10",
+   "qty": 3788648.38171524,
+   "unit_value": 1.4028,
+   "value": 5314785.0
   }
  ],
  "unit": "lb"

@@ -4,78 +4,78 @@
    "name": "Mexico",
    "qty": 0.0,
    "qty_share_pct": null,
-   "share_pct": 23.2,
-   "value": 178796460.0
+   "share_pct": 21.9,
+   "value": 182654378.0
   },
   {
    "name": "Thailand",
    "qty": 0.0,
    "qty_share_pct": null,
    "share_pct": 13.8,
-   "value": 106178501.0
+   "value": 114836005.0
   },
   {
    "name": "Canada",
    "qty": 0.0,
    "qty_share_pct": null,
    "share_pct": 9.1,
-   "value": 70380168.0
+   "value": 75909540.0
   },
   {
    "name": "Cambodia",
    "qty": 0.0,
    "qty_share_pct": null,
-   "share_pct": 7.2,
-   "value": 55466071.0
+   "share_pct": 7.0,
+   "value": 58456553.0
   },
   {
    "name": "Japan",
    "qty": 0.0,
    "qty_share_pct": null,
-   "share_pct": 6.2,
-   "value": 48031938.0
-  },
-  {
-   "name": "Indonesia",
-   "qty": 0.0,
-   "qty_share_pct": null,
-   "share_pct": 4.7,
-   "value": 36414267.0
+   "share_pct": 6.9,
+   "value": 57265545.0
   },
   {
    "name": "Korea, South",
    "qty": 0.0,
    "qty_share_pct": null,
-   "share_pct": 4.2,
-   "value": 32053835.0
+   "share_pct": 5.1,
+   "value": 42111534.0
   },
   {
    "name": "Vietnam",
    "qty": 0.0,
    "qty_share_pct": null,
-   "share_pct": 4.0,
-   "value": 30690091.0
+   "share_pct": 4.2,
+   "value": 34896953.0
   },
   {
-   "name": "Philippines",
+   "name": "Indonesia",
    "qty": 0.0,
    "qty_share_pct": null,
-   "share_pct": 2.3,
-   "value": 17704585.0
+   "share_pct": 4.1,
+   "value": 34371228.0
   },
   {
    "name": "Chile",
    "qty": 0.0,
    "qty_share_pct": null,
-   "share_pct": 2.2,
-   "value": 17290959.0
+   "share_pct": 3.1,
+   "value": 25404627.0
+  },
+  {
+   "name": "Philippines",
+   "qty": 0.0,
+   "qty_share_pct": null,
+   "share_pct": 2.6,
+   "value": 21991327.0
   }
  ],
  "flow": "imports",
  "hts": "4011.10",
  "id": "tires-passenger",
  "label": "New passenger car tires",
- "latest_month": "2026-09",
+ "latest_month": "2026-10",
  "months": [
   {
    "month": "2023-11",
@@ -286,6 +286,12 @@
    "qty": 0.0,
    "unit_value": null,
    "value": 769445871.0
+  },
+  {
+   "month": "2026-10",
+   "qty": 0.0,
+   "unit_value": null,
+   "value": 832799787.0
   }
  ],
  "unit": "-"

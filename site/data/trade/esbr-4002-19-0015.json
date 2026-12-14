@@ -2,59 +2,38 @@
  "countries": [
   {
    "name": "Mexico",
-   "qty": 3241985.7476148,
-   "qty_share_pct": 73.9,
-   "share_pct": 75.2,
-   "value": 3670123.0
+   "qty": 2696343.85378742,
+   "qty_share_pct": 80.1,
+   "share_pct": 83.6,
+   "value": 3089348.0
   },
   {
    "name": "Germany",
-   "qty": 515881.69308,
-   "qty_share_pct": 11.8,
-   "share_pct": 10.2,
-   "value": 498478.0
-  },
-  {
-   "name": "Korea, South",
-   "qty": 222225.960096,
-   "qty_share_pct": 5.1,
-   "share_pct": 6.1,
-   "value": 296554.0
-  },
-  {
-   "name": "Taiwan",
-   "qty": 198416.03579999998,
-   "qty_share_pct": 4.5,
-   "share_pct": 3.8,
-   "value": 184866.0
-  },
-  {
-   "name": "India",
-   "qty": 91026.66335717999,
-   "qty_share_pct": 2.1,
-   "share_pct": 2.3,
-   "value": 111350.0
-  },
-  {
-   "name": "Thailand",
-   "qty": 74075.32003199999,
-   "qty_share_pct": 1.7,
-   "share_pct": 1.6,
-   "value": 77498.0
+   "qty": 412705.354464,
+   "qty_share_pct": 12.3,
+   "share_pct": 10.1,
+   "value": 374226.0
   },
   {
    "name": "Poland",
-   "qty": 36702.55737776,
-   "qty_share_pct": 0.8,
-   "share_pct": 0.8,
-   "value": 36649.0
+   "qty": 220063.22530577998,
+   "qty_share_pct": 6.5,
+   "share_pct": 5.4,
+   "value": 199459.0
   },
   {
-   "name": "Japan",
-   "qty": 4629.707501999999,
-   "qty_share_pct": 0.1,
-   "share_pct": 0.1,
-   "value": 4326.0
+   "name": "Taiwan",
+   "qty": 38801.358111999994,
+   "qty_share_pct": 1.2,
+   "share_pct": 0.9,
+   "value": 31680.0
+  },
+  {
+   "name": "China",
+   "qty": 88.1849048,
+   "qty_share_pct": 0.0,
+   "share_pct": 0.0,
+   "value": 433.0
   },
   {
    "name": "Brazil",
@@ -69,13 +48,34 @@
    "qty_share_pct": null,
    "share_pct": 0.0,
    "value": 0.0
+  },
+  {
+   "name": "France",
+   "qty": 0.0,
+   "qty_share_pct": null,
+   "share_pct": 0.0,
+   "value": 0.0
+  },
+  {
+   "name": "India",
+   "qty": 0.0,
+   "qty_share_pct": null,
+   "share_pct": 0.0,
+   "value": 0.0
+  },
+  {
+   "name": "Thailand",
+   "qty": 0.0,
+   "qty_share_pct": null,
+   "share_pct": 0.0,
+   "value": 0.0
   }
  ],
  "flow": "imports",
  "hts": "4002.19.0015",
  "id": "esbr-4002-19-0015",
  "label": "E-SBR in bales",
- "latest_month": "2026-09",
+ "latest_month": "2026-10",
  "months": [
   {
    "month": "2023-12",
@@ -280,6 +280,12 @@
    "qty": 4384943.68485974,
    "unit_value": 1.1129,
    "value": 4879844.0
+  },
+  {
+   "month": "2026-10",
+   "qty": 3368001.976574,
+   "unit_value": 1.0971,
+   "value": 3695146.0
   }
  ],
  "unit": "lb"

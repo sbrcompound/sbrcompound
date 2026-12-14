@@ -2311,6 +2311,72 @@
    },
    "qty": 509250.0,
    "value": 3449983.0
+  },
+  "2026-10": {
+   "countries": {
+    "1220": {
+     "name": "Canada",
+     "qty": 382459.0,
+     "value": 2046993.0
+    },
+    "2010": {
+     "name": "Mexico",
+     "qty": 179232.0,
+     "value": 1267757.0
+    },
+    "2230": {
+     "name": "Costa Rica",
+     "qty": 8435.0,
+     "value": 69854.0
+    },
+    "2470": {
+     "name": "Dominican Republic",
+     "qty": 100.0,
+     "value": 4176.0
+    },
+    "3510": {
+     "name": "Brazil",
+     "qty": 10292.0,
+     "value": 287475.0
+    },
+    "4510": {
+     "name": "Lithuania",
+     "qty": 4090.0,
+     "value": 22706.0
+    },
+    "5330": {
+     "name": "India",
+     "qty": 6371.0,
+     "value": 35366.0
+    },
+    "5380": {
+     "name": "Bangladesh",
+     "qty": 131307.0,
+     "value": 257082.0
+    },
+    "5490": {
+     "name": "Thailand",
+     "qty": 9660.0,
+     "value": 156161.0
+    },
+    "5800": {
+     "name": "Korea, South",
+     "qty": 74315.0,
+     "value": 122619.0
+    },
+    "7700": {
+     "name": "Somalia",
+     "qty": 7515.0,
+     "value": 4500.0
+    },
+    "7910": {
+     "name": "South Africa",
+     "qty": 357.0,
+     "value": 4988.0
+    }
+   },
+   "qty": 814849.0,
+   "value": 4285668.0
   }
  },
  "unit": "KG"

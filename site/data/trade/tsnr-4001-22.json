@@ -2,80 +2,80 @@
  "countries": [
   {
    "name": "Indonesia",
-   "qty": 43104069.373133734,
-   "qty_share_pct": 32.7,
-   "share_pct": 32.6,
-   "value": 47461788.0
-  },
-  {
-   "name": "Thailand",
-   "qty": 37070929.975958414,
-   "qty_share_pct": 28.1,
-   "share_pct": 29.4,
-   "value": 42888531.0
+   "qty": 63258455.991968855,
+   "qty_share_pct": 39.2,
+   "share_pct": 39.5,
+   "value": 70508744.0
   },
   {
    "name": "Cote D'Ivoire",
-   "qty": 29467806.058534637,
-   "qty_share_pct": 22.3,
-   "share_pct": 21.4,
-   "value": 31220580.0
+   "qty": 42340130.1567192,
+   "qty_share_pct": 26.3,
+   "share_pct": 25.7,
+   "value": 45795512.0
   },
   {
-   "name": "Liberia",
-   "qty": 6872320.178987839,
-   "qty_share_pct": 5.2,
-   "share_pct": 5.0,
-   "value": 7302001.0
+   "name": "Thailand",
+   "qty": 30214575.673984617,
+   "qty_share_pct": 18.7,
+   "share_pct": 19.1,
+   "value": 34029756.0
   },
   {
    "name": "Ghana",
-   "qty": 5822320.154515199,
-   "qty_share_pct": 4.4,
-   "share_pct": 4.4,
-   "value": 6393527.0
+   "qty": 5155642.2742272,
+   "qty_share_pct": 3.2,
+   "share_pct": 3.3,
+   "value": 5888566.0
   },
   {
    "name": "Malaysia",
-   "qty": 3769580.6006748597,
-   "qty_share_pct": 2.9,
-   "share_pct": 2.9,
-   "value": 4251545.0
+   "qty": 5455455.518188859,
+   "qty_share_pct": 3.4,
+   "share_pct": 3.2,
+   "value": 5737282.0
   },
   {
-   "name": "Guatemala",
-   "qty": 2612162.5436653397,
-   "qty_share_pct": 2.0,
-   "share_pct": 2.0,
-   "value": 2911028.0
+   "name": "Liberia",
+   "qty": 5333423.042304,
+   "qty_share_pct": 3.3,
+   "share_pct": 3.0,
+   "value": 5366239.0
   },
   {
    "name": "Vietnam",
-   "qty": 1423683.5585626399,
-   "qty_share_pct": 1.1,
-   "share_pct": 1.1,
-   "value": 1544998.0
+   "qty": 2881102.2524565198,
+   "qty_share_pct": 1.8,
+   "share_pct": 1.8,
+   "value": 3245007.0
   },
   {
-   "name": "Cameroon",
-   "qty": 594454.4432568,
-   "qty_share_pct": 0.5,
-   "share_pct": 0.4,
-   "value": 649634.0
+   "name": "Nigeria",
+   "qty": 2488930.7530751997,
+   "qty_share_pct": 1.5,
+   "share_pct": 1.6,
+   "value": 2940952.0
   },
   {
-   "name": "Japan",
-   "qty": 638899.635276,
-   "qty_share_pct": 0.5,
-   "share_pct": 0.4,
-   "value": 566849.0
+   "name": "Brazil",
+   "qty": 1326874.1700732,
+   "qty_share_pct": 0.8,
+   "share_pct": 0.9,
+   "value": 1687261.0
+  },
+  {
+   "name": "Guatemala",
+   "qty": 1350022.7075832,
+   "qty_share_pct": 0.8,
+   "share_pct": 0.9,
+   "value": 1557096.0
   }
  ],
  "flow": "imports",
  "hts": "4001.22.00",
  "id": "tsnr-4001-22",
  "label": "Natural rubber, TSNR",
- "latest_month": "2026-09",
+ "latest_month": "2026-10",
  "months": [
   {
    "month": "2023-11",
@@ -286,6 +286,12 @@
    "qty": 131939225.41028011,
    "unit_value": 1.1051,
    "value": 145811146.0
+  },
+  {
+   "month": "2026-10",
+   "qty": 161283991.48039255,
+   "unit_value": 1.1067,
+   "value": 178486570.0
   }
  ],
  "unit": "lb"

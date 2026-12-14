@@ -2,80 +2,80 @@
  "countries": [
   {
    "name": "Mexico",
-   "qty": 11417339.30766316,
-   "qty_share_pct": 43.9,
-   "share_pct": 54.3,
-   "value": 23815021.0
+   "qty": 12710255.675520498,
+   "qty_share_pct": 48.9,
+   "share_pct": 55.7,
+   "value": 25755508.0
   },
   {
    "name": "Canada",
-   "qty": 4700497.934328199,
-   "qty_share_pct": 18.1,
-   "share_pct": 23.5,
-   "value": 10327872.0
+   "qty": 5901929.0773233995,
+   "qty_share_pct": 22.7,
+   "share_pct": 24.9,
+   "value": 11518421.0
   },
   {
    "name": "China",
-   "qty": 1245946.88293824,
-   "qty_share_pct": 4.8,
-   "share_pct": 7.0,
-   "value": 3055557.0
-  },
-  {
-   "name": "Thailand",
-   "qty": 3928223.0397874396,
-   "qty_share_pct": 15.1,
-   "share_pct": 2.9,
-   "value": 1264771.0
+   "qty": 842635.42545806,
+   "qty_share_pct": 3.2,
+   "share_pct": 3.7,
+   "value": 1711098.0
   },
   {
    "name": "India",
-   "qty": 1718606.94955314,
-   "qty_share_pct": 6.6,
-   "share_pct": 2.4,
-   "value": 1042664.0
+   "qty": 1565077.03029634,
+   "qty_share_pct": 6.0,
+   "share_pct": 2.7,
+   "value": 1227751.0
   },
   {
    "name": "Brazil",
-   "qty": 513946.03441963997,
-   "qty_share_pct": 2.0,
-   "share_pct": 2.3,
-   "value": 995803.0
+   "qty": 370517.69600768,
+   "qty_share_pct": 1.4,
+   "share_pct": 1.6,
+   "value": 747695.0
+  },
+  {
+   "name": "Thailand",
+   "qty": 1964755.2696987598,
+   "qty_share_pct": 7.6,
+   "share_pct": 1.4,
+   "value": 634589.0
   },
   {
    "name": "Japan",
-   "qty": 415853.55556536,
-   "qty_share_pct": 1.6,
-   "share_pct": 1.7,
-   "value": 763594.0
+   "qty": 371040.19156862,
+   "qty_share_pct": 1.4,
+   "share_pct": 1.4,
+   "value": 628126.0
   },
   {
    "name": "Netherlands",
-   "qty": 268090.92908247997,
-   "qty_share_pct": 1.0,
-   "share_pct": 1.4,
-   "value": 626369.0
-  },
-  {
-   "name": "Turkey",
-   "qty": 1048026.8872277399,
-   "qty_share_pct": 4.0,
-   "share_pct": 0.9,
-   "value": 378885.0
+   "qty": 148536.4490225,
+   "qty_share_pct": 0.6,
+   "share_pct": 0.8,
+   "value": 378979.0
   },
   {
    "name": "Belgium",
-   "qty": 150106.14032794,
-   "qty_share_pct": 0.6,
-   "share_pct": 0.6,
-   "value": 278635.0
+   "qty": 251917.81754216,
+   "qty_share_pct": 1.0,
+   "share_pct": 0.8,
+   "value": 369921.0
+  },
+  {
+   "name": "Hong Kong",
+   "qty": 55115.5655,
+   "qty_share_pct": 0.2,
+   "share_pct": 0.7,
+   "value": 311960.0
   }
  ],
  "flow": "exports",
  "hts": "4005.10.00",
  "id": "x-compound-4005-10",
  "label": "Compound with carbon black or silica",
- "latest_month": "2026-09",
+ "latest_month": "2026-10",
  "months": [
   {
    "month": "2023-11",
@@ -286,63 +286,69 @@
    "qty": 25988422.137953,
    "unit_value": 1.6888,
    "value": 43889156.0
+  },
+  {
+   "month": "2026-10",
+   "qty": 25986365.22504854,
+   "unit_value": 1.7783,
+   "value": 46210637.0
   }
  ],
  "ports": {
   "months": [
-   "2026-07",
-   "2026-09"
+   "2026-08",
+   "2026-10"
   ],
   "rows": [
    {
     "name": "Laredo, TX",
-    "share_pct": 29.9,
-    "value": 39499368.0
+    "share_pct": 30.3,
+    "value": 40907824.0
    },
    {
     "name": "Eagle Pass, TX",
-    "share_pct": 9.3,
-    "value": 12294100.0
+    "share_pct": 9.0,
+    "value": 12080050.0
    },
    {
     "name": "Mobile, AL",
-    "share_pct": 9.1,
-    "value": 11983152.0
+    "share_pct": 8.5,
+    "value": 11493876.0
    },
    {
     "name": "Ysleta, TX",
-    "share_pct": 7.1,
-    "value": 9343318.0
+    "share_pct": 6.4,
+    "value": 8624919.0
    },
    {
     "name": "Houlton, ME",
-    "share_pct": 6.1,
-    "value": 8078909.0
-   },
-   {
-    "name": "Brownsville, TX",
-    "share_pct": 4.7,
-    "value": 6266434.0
+    "share_pct": 5.4,
+    "value": 7231516.0
    },
    {
     "name": "Buffalo-Niagara Falls, NY",
-    "share_pct": 4.4,
-    "value": 5769756.0
+    "share_pct": 4.8,
+    "value": 6523620.0
    },
    {
-    "name": "Port Huron, MI",
-    "share_pct": 3.5,
-    "value": 4669248.0
+    "name": "Brownsville, TX",
+    "share_pct": 4.6,
+    "value": 6230095.0
    },
    {
     "name": "El Paso, TX",
-    "share_pct": 3.2,
-    "value": 4256927.0
+    "share_pct": 3.1,
+    "value": 4235821.0
    },
    {
     "name": "Detroit, MI",
-    "share_pct": 2.6,
-    "value": 3408993.0
+    "share_pct": 3.1,
+    "value": 4152474.0
+   },
+   {
+    "name": "Port Huron, MI",
+    "share_pct": 3.1,
+    "value": 4130250.0
    }
   ]
  },

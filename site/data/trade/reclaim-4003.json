@@ -2,80 +2,80 @@
  "countries": [
   {
    "name": "Thailand",
-   "qty": 6337079.694681619,
-   "qty_share_pct": 71.2,
-   "share_pct": 48.2,
-   "value": 806888.0
+   "qty": 6476504.43841566,
+   "qty_share_pct": 72.6,
+   "share_pct": 45.7,
+   "value": 876077.0
   },
   {
    "name": "Canada",
-   "qty": 1761537.5658324,
-   "qty_share_pct": 19.8,
-   "share_pct": 41.8,
-   "value": 699765.0
+   "qty": 1960934.6586983,
+   "qty_share_pct": 22.0,
+   "share_pct": 43.1,
+   "value": 826097.0
   },
   {
    "name": "Mexico",
-   "qty": 255449.62297939998,
-   "qty_share_pct": 2.9,
-   "share_pct": 4.9,
-   "value": 82496.0
+   "qty": 280782.94150581997,
+   "qty_share_pct": 3.1,
+   "share_pct": 4.4,
+   "value": 84457.0
   },
   {
-   "name": "Malaysia",
-   "qty": 472406.53501359996,
-   "qty_share_pct": 5.3,
-   "share_pct": 3.9,
-   "value": 65099.0
+   "name": "Denmark",
+   "qty": 36376.27323,
+   "qty_share_pct": 0.4,
+   "share_pct": 2.9,
+   "value": 55000.0
   },
   {
-   "name": "Venezuela",
-   "qty": 56661.00595662,
-   "qty_share_pct": 0.6,
-   "share_pct": 1.0,
-   "value": 16269.0
-  },
-  {
-   "name": "Colombia",
-   "qty": 15998.94635334,
+   "name": "Guatemala",
+   "qty": 20685.97404346,
    "qty_share_pct": 0.2,
+   "share_pct": 1.7,
+   "value": 33145.0
+  },
+  {
+   "name": "Turkey",
+   "qty": 103970.0027592,
+   "qty_share_pct": 1.2,
+   "share_pct": 1.3,
+   "value": 24900.0
+  },
+  {
+   "name": "Finland",
+   "qty": 33069.3393,
+   "qty_share_pct": 0.4,
+   "share_pct": 0.3,
+   "value": 6500.0
+  },
+  {
+   "name": "Spain",
+   "qty": 8044.66794038,
+   "qty_share_pct": 0.1,
+   "share_pct": 0.3,
+   "value": 6330.0
+  },
+  {
+   "name": "Trinidad And Tobago",
+   "qty": 24.250848819999998,
+   "qty_share_pct": 0.0,
    "share_pct": 0.2,
-   "value": 4160.0
+   "value": 3200.0
   },
   {
-   "name": "India",
-   "qty": 0.0,
-   "qty_share_pct": null,
-   "share_pct": 0.0,
-   "value": 0.0
-  },
-  {
-   "name": "Pakistan",
-   "qty": 0.0,
-   "qty_share_pct": null,
-   "share_pct": 0.0,
-   "value": 0.0
-  },
-  {
-   "name": "China",
-   "qty": 0.0,
-   "qty_share_pct": null,
-   "share_pct": 0.0,
-   "value": 0.0
-  },
-  {
-   "name": "Korea, South",
-   "qty": 0.0,
-   "qty_share_pct": null,
-   "share_pct": 0.0,
-   "value": 0.0
+   "name": "United Kingdom",
+   "qty": 66.13867859999999,
+   "qty_share_pct": 0.0,
+   "share_pct": 0.1,
+   "value": 2594.0
   }
  ],
  "flow": "exports",
  "hts": "4003.00.00",
  "id": "reclaim-4003",
  "label": "Reclaimed rubber",
- "latest_month": "2026-09",
+ "latest_month": "2026-10",
  "months": [
   {
    "month": "2023-11",
@@ -286,6 +286,12 @@
    "qty": 8899133.37081698,
    "unit_value": 0.1882,
    "value": 1674677.0
+  },
+  {
+   "month": "2026-10",
+   "qty": 8920458.68542024,
+   "unit_value": 0.215,
+   "value": 1918300.0
   }
  ],
  "unit": "lb"

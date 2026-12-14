@@ -2,80 +2,80 @@
  "countries": [
   {
    "name": "Mexico",
-   "qty": 2267381.6121235397,
-   "qty_share_pct": 38.3,
-   "share_pct": 49.6,
-   "value": 9469355.0
+   "qty": 2327581.0373852598,
+   "qty_share_pct": 36.2,
+   "share_pct": 51.9,
+   "value": 10810880.0
   },
   {
    "name": "Canada",
-   "qty": 922740.3883557599,
-   "qty_share_pct": 15.6,
-   "share_pct": 21.8,
-   "value": 4166652.0
+   "qty": 1102858.05640976,
+   "qty_share_pct": 17.2,
+   "share_pct": 20.3,
+   "value": 4236875.0
   },
   {
-   "name": "Brazil",
-   "qty": 1220020.52092704,
-   "qty_share_pct": 20.6,
-   "share_pct": 3.4,
-   "value": 649472.0
-  },
-  {
-   "name": "United Kingdom",
-   "qty": 150496.35853168,
-   "qty_share_pct": 2.5,
-   "share_pct": 3.1,
-   "value": 586403.0
+   "name": "Dominican Republic",
+   "qty": 173847.72132272,
+   "qty_share_pct": 2.7,
+   "share_pct": 4.0,
+   "value": 825350.0
   },
   {
    "name": "Germany",
-   "qty": 209858.0271978,
-   "qty_share_pct": 3.5,
-   "share_pct": 2.9,
-   "value": 546409.0
+   "qty": 253403.73318803997,
+   "qty_share_pct": 3.9,
+   "share_pct": 3.2,
+   "value": 668381.0
+  },
+  {
+   "name": "United Kingdom",
+   "qty": 100588.11166011999,
+   "qty_share_pct": 1.6,
+   "share_pct": 2.2,
+   "value": 457524.0
   },
   {
    "name": "Poland",
-   "qty": 58224.083394199995,
-   "qty_share_pct": 1.0,
-   "share_pct": 2.3,
-   "value": 440912.0
-  },
-  {
-   "name": "China",
-   "qty": 511677.47774366,
-   "qty_share_pct": 8.6,
-   "share_pct": 2.3,
-   "value": 437005.0
+   "qty": 32145.60242222,
+   "qty_share_pct": 0.5,
+   "share_pct": 2.0,
+   "value": 415097.0
   },
   {
    "name": "Japan",
-   "qty": 62452.54957936,
-   "qty_share_pct": 1.1,
-   "share_pct": 2.0,
-   "value": 374730.0
+   "qty": 55049.4268214,
+   "qty_share_pct": 0.9,
+   "share_pct": 1.5,
+   "value": 316557.0
+  },
+  {
+   "name": "Netherlands",
+   "qty": 91679.2316527,
+   "qty_share_pct": 1.4,
+   "share_pct": 1.4,
+   "value": 297161.0
   },
   {
    "name": "Australia",
-   "qty": 114766.03972933999,
-   "qty_share_pct": 1.9,
-   "share_pct": 1.8,
-   "value": 352135.0
+   "qty": 53060.857218159996,
+   "qty_share_pct": 0.8,
+   "share_pct": 1.1,
+   "value": 228917.0
   },
   {
-   "name": "Thailand",
-   "qty": 32213.94572344,
-   "qty_share_pct": 0.5,
-   "share_pct": 1.1,
-   "value": 203205.0
+   "name": "China",
+   "qty": 127852.67960166,
+   "qty_share_pct": 2.0,
+   "share_pct": 0.9,
+   "value": 190854.0
   }
  ],
  "flow": "exports",
  "hts": "5906",
  "id": "x-rubberized-5906",
  "label": "Rubberized textile fabrics",
- "latest_month": "2026-09",
+ "latest_month": "2026-10",
  "months": [
   {
    "month": "2023-11",
@@ -286,6 +286,12 @@
    "qty": 5917833.22490408,
    "unit_value": 3.2246,
    "value": 19082568.0
+  },
+  {
+   "month": "2026-10",
+   "qty": 6430114.76924562,
+   "unit_value": 3.2398,
+   "value": 20832440.0
   }
  ],
  "unit": "lb"

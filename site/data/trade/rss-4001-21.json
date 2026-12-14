@@ -2,45 +2,45 @@
  "countries": [
   {
    "name": "Thailand",
-   "qty": 9992412.34194284,
-   "qty_share_pct": 82.9,
-   "share_pct": 83.9,
-   "value": 13841095.0
-  },
-  {
-   "name": "Vietnam",
-   "qty": 1110071.5816223999,
-   "qty_share_pct": 9.2,
-   "share_pct": 7.8,
-   "value": 1291938.0
+   "qty": 7217885.95618236,
+   "qty_share_pct": 70.6,
+   "share_pct": 72.8,
+   "value": 10191612.0
   },
   {
    "name": "Indonesia",
-   "qty": 793002.756414,
-   "qty_share_pct": 6.6,
-   "share_pct": 7.0,
-   "value": 1150764.0
+   "qty": 2004927.9030803998,
+   "qty_share_pct": 19.6,
+   "share_pct": 19.0,
+   "value": 2665537.0
   },
   {
-   "name": "Cote D'Ivoire",
-   "qty": 88890.38403839999,
-   "qty_share_pct": 0.7,
-   "share_pct": 0.6,
-   "value": 93744.0
+   "name": "Vietnam",
+   "qty": 750012.6153239999,
+   "qty_share_pct": 7.3,
+   "share_pct": 5.9,
+   "value": 825481.0
   },
   {
-   "name": "Mexico",
-   "qty": 33080.362413099996,
-   "qty_share_pct": 0.3,
-   "share_pct": 0.4,
-   "value": 66472.0
+   "name": "Cambodia",
+   "qty": 222225.960096,
+   "qty_share_pct": 2.2,
+   "share_pct": 2.1,
+   "value": 292320.0
   },
   {
-   "name": "Malaysia",
-   "qty": 42328.754303999995,
-   "qty_share_pct": 0.4,
-   "share_pct": 0.3,
-   "value": 52224.0
+   "name": "Hungary",
+   "qty": 22222.596009599998,
+   "qty_share_pct": 0.2,
+   "share_pct": 0.2,
+   "value": 27915.0
+  },
+  {
+   "name": "Canada",
+   "qty": 24.250848819999998,
+   "qty_share_pct": 0.0,
+   "share_pct": 0.0,
+   "value": 344.0
   },
   {
    "name": "Germany",
@@ -50,7 +50,7 @@
    "value": 0.0
   },
   {
-   "name": "Cambodia",
+   "name": "Malaysia",
    "qty": 0.0,
    "qty_share_pct": null,
    "share_pct": 0.0,
@@ -75,7 +75,7 @@
  "hts": "4001.21.00",
  "id": "rss-4001-21",
  "label": "Natural rubber, smoked sheets",
- "latest_month": "2026-09",
+ "latest_month": "2026-10",
  "months": [
   {
    "month": "2023-11",
@@ -286,6 +286,12 @@
    "qty": 12059786.180734739,
    "unit_value": 1.3679,
    "value": 16496237.0
+  },
+  {
+   "month": "2026-10",
+   "qty": 10217299.28154118,
+   "unit_value": 1.3705,
+   "value": 14003209.0
   }
  ],
  "unit": "lb"

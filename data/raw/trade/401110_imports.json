@@ -2311,6 +2311,72 @@
    },
    "qty": 0.0,
    "value": 769445871.0
+  },
+  "2026-10": {
+   "countries": {
+    "1220": {
+     "name": "Canada",
+     "qty": 0.0,
+     "value": 75909540.0
+    },
+    "2010": {
+     "name": "Mexico",
+     "qty": 0.0,
+     "value": 182654378.0
+    },
+    "3370": {
+     "name": "Chile",
+     "qty": 0.0,
+     "value": 25404627.0
+    },
+    "4710": {
+     "name": "Portugal",
+     "qty": 0.0,
+     "value": 19336437.0
+    },
+    "5490": {
+     "name": "Thailand",
+     "qty": 0.0,
+     "value": 114836005.0
+    },
+    "5520": {
+     "name": "Vietnam",
+     "qty": 0.0,
+     "value": 34896953.0
+    },
+    "5550": {
+     "name": "Cambodia",
+     "qty": 0.0,
+     "value": 58456553.0
+    },
+    "5600": {
+     "name": "Indonesia",
+     "qty": 0.0,
+     "value": 34371228.0
+    },
+    "5650": {
+     "name": "Philippines",
+     "qty": 0.0,
+     "value": 21991327.0
+    },
+    "5800": {
+     "name": "Korea, South",
+     "qty": 0.0,
+     "value": 42111534.0
+    },
+    "5880": {
+     "name": "Japan",
+     "qty": 0.0,
+     "value": 57265545.0
+    },
+    "7140": {
+     "name": "Morocco",
+     "qty": 0.0,
+     "value": 17473972.0
+    }
+   },
+   "qty": 0.0,
+   "value": 832799787.0
   }
  },
  "unit": "-"

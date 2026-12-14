@@ -2186,6 +2186,72 @@
    },
    "qty": 4036579.0,
    "value": 1674677.0
+  },
+  "2026-10": {
+   "countries": {
+    "1220": {
+     "name": "Canada",
+     "qty": 889465.0,
+     "value": 826097.0
+    },
+    "2010": {
+     "name": "Mexico",
+     "qty": 127361.0,
+     "value": 84457.0
+    },
+    "2050": {
+     "name": "Guatemala",
+     "qty": 9383.0,
+     "value": 33145.0
+    },
+    "2740": {
+     "name": "Trinidad And Tobago",
+     "qty": 11.0,
+     "value": 3200.0
+    },
+    "4050": {
+     "name": "Finland",
+     "qty": 15000.0,
+     "value": 6500.0
+    },
+    "4099": {
+     "name": "Denmark",
+     "qty": 16500.0,
+     "value": 55000.0
+    },
+    "4120": {
+     "name": "United Kingdom",
+     "qty": 30.0,
+     "value": 2594.0
+    },
+    "4700": {
+     "name": "Spain",
+     "qty": 3649.0,
+     "value": 6330.0
+    },
+    "4890": {
+     "name": "Turkey",
+     "qty": 47160.0,
+     "value": 24900.0
+    },
+    "5330": {
+     "name": "India",
+     "qty": 0.0,
+     "value": 0.0
+    },
+    "5350": {
+     "name": "Pakistan",
+     "qty": 0.0,
+     "value": 0.0
+    },
+    "5490": {
+     "name": "Thailand",
+     "qty": 2937693.0,
+     "value": 876077.0
+    }
+   },
+   "qty": 4046252.0,
+   "value": 1918300.0
   }
  },
  "unit": "KG"

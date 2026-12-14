@@ -1,81 +1,81 @@
 {
  "countries": [
   {
-   "name": "Germany",
-   "qty": 24627.839288019997,
-   "qty_share_pct": 2.0,
-   "share_pct": 19.2,
-   "value": 951145.0
-  },
-  {
    "name": "Canada",
-   "qty": 17286.44596342,
-   "qty_share_pct": 1.4,
-   "share_pct": 12.2,
-   "value": 606377.0
+   "qty": 22096.932520259998,
+   "qty_share_pct": 1.3,
+   "share_pct": 15.3,
+   "value": 775086.0
   },
   {
-   "name": "United Kingdom",
-   "qty": 23364.59052676,
-   "qty_share_pct": 1.9,
-   "share_pct": 12.2,
-   "value": 605453.0
+   "name": "Germany",
+   "qty": 19901.12839074,
+   "qty_share_pct": 1.1,
+   "share_pct": 14.7,
+   "value": 747286.0
   },
   {
    "name": "India",
-   "qty": 1001897.3635268599,
-   "qty_share_pct": 83.0,
-   "share_pct": 9.2,
-   "value": 453906.0
+   "qty": 1517957.63103908,
+   "qty_share_pct": 86.8,
+   "share_pct": 9.7,
+   "value": 489491.0
   },
   {
    "name": "Mexico",
-   "qty": 39625.88697188,
-   "qty_share_pct": 3.3,
-   "share_pct": 8.1,
-   "value": 399499.0
+   "qty": 48616.33801624,
+   "qty_share_pct": 2.8,
+   "share_pct": 9.3,
+   "value": 469262.0
   },
   {
-   "name": "Singapore",
-   "qty": 4488.61165432,
-   "qty_share_pct": 0.4,
-   "share_pct": 7.4,
-   "value": 364332.0
-  },
-  {
-   "name": "Ireland",
-   "qty": 4755.37099134,
-   "qty_share_pct": 0.4,
-   "share_pct": 3.5,
-   "value": 174800.0
-  },
-  {
-   "name": "Italy",
-   "qty": 7537.60473778,
-   "qty_share_pct": 0.6,
-   "share_pct": 3.2,
-   "value": 156265.0
+   "name": "China",
+   "qty": 26336.421818519997,
+   "qty_share_pct": 1.5,
+   "share_pct": 6.3,
+   "value": 318039.0
   },
   {
    "name": "Malaysia",
    "qty": 1446.23243872,
    "qty_share_pct": 0.1,
-   "share_pct": 2.8,
-   "value": 140712.0
+   "share_pct": 5.7,
+   "value": 287305.0
   },
   {
-   "name": "Dominican Republic",
-   "qty": 661.3867859999999,
+   "name": "Singapore",
+   "qty": 5116.9291010199995,
+   "qty_share_pct": 0.3,
+   "share_pct": 5.6,
+   "value": 281682.0
+  },
+  {
+   "name": "Italy",
+   "qty": 11303.10017274,
+   "qty_share_pct": 0.6,
+   "share_pct": 4.8,
+   "value": 245666.0
+  },
+  {
+   "name": "United Kingdom",
+   "qty": 2228.8734688199997,
    "qty_share_pct": 0.1,
-   "share_pct": 2.6,
-   "value": 127055.0
+   "share_pct": 4.2,
+   "value": 210517.0
+  },
+  {
+   "name": "Chile",
+   "qty": 3000.49138582,
+   "qty_share_pct": 0.2,
+   "share_pct": 3.3,
+   "value": 165937.0
   }
  ],
  "flow": "exports",
  "hts": "4006.90.00",
  "id": "x-forms-4006-90",
  "label": "Other unvulcanized shapes and articles",
- "latest_month": "2026-09",
+ "latest_month": "2026-10",
  "months": [
   {
    "month": "2023-11",
@@ -286,6 +286,12 @@
    "qty": 1207791.4792539,
    "unit_value": 4.1019,
    "value": 4954191.0
+  },
+  {
+   "month": "2026-10",
+   "qty": 1748960.1937852998,
+   "unit_value": 2.8989,
+   "value": 5069992.0
   }
  ],
  "unit": "lb"

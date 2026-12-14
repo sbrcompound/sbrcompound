@@ -2,80 +2,80 @@
  "countries": [
   {
    "name": "China",
-   "qty": 16768403.7401724,
-   "qty_share_pct": 59.7,
-   "share_pct": 33.8,
-   "value": 7977112.0
+   "qty": 22153860.285553638,
+   "qty_share_pct": 60.7,
+   "share_pct": 34.6,
+   "value": 9292419.0
   },
   {
    "name": "Japan",
-   "qty": 1653162.72707844,
-   "qty_share_pct": 5.9,
-   "share_pct": 20.9,
-   "value": 4928840.0
+   "qty": 2034048.76326798,
+   "qty_share_pct": 5.6,
+   "share_pct": 19.5,
+   "value": 5225874.0
   },
   {
    "name": "Germany",
-   "qty": 1030702.96267978,
-   "qty_share_pct": 3.7,
-   "share_pct": 13.3,
-   "value": 3141710.0
+   "qty": 672976.48711334,
+   "qty_share_pct": 1.8,
+   "share_pct": 9.5,
+   "value": 2552381.0
   },
   {
    "name": "France",
-   "qty": 1371575.09831632,
-   "qty_share_pct": 4.9,
-   "share_pct": 6.0,
-   "value": 1419101.0
-  },
-  {
-   "name": "Norway",
-   "qty": 2344583.0870307,
-   "qty_share_pct": 8.3,
-   "share_pct": 3.5,
-   "value": 833228.0
-  },
-  {
-   "name": "United Kingdom",
-   "qty": 391254.37637139997,
-   "qty_share_pct": 1.4,
-   "share_pct": 3.0,
-   "value": 700814.0
-  },
-  {
-   "name": "Finland",
-   "qty": 596107.9102218,
-   "qty_share_pct": 2.1,
-   "share_pct": 2.9,
-   "value": 692687.0
+   "qty": 2035935.9202307,
+   "qty_share_pct": 5.6,
+   "share_pct": 6.5,
+   "value": 1751788.0
   },
   {
    "name": "India",
-   "qty": 353579.58041821996,
-   "qty_share_pct": 1.3,
-   "share_pct": 2.6,
-   "value": 614342.0
+   "qty": 977203.3855602399,
+   "qty_share_pct": 2.7,
+   "share_pct": 6.5,
+   "value": 1736289.0
+  },
+  {
+   "name": "Norway",
+   "qty": 3478784.263229,
+   "qty_share_pct": 9.5,
+   "share_pct": 5.7,
+   "value": 1543022.0
+  },
+  {
+   "name": "Poland",
+   "qty": 1296318.10056,
+   "qty_share_pct": 3.6,
+   "share_pct": 3.1,
+   "value": 834663.0
   },
   {
    "name": "Canada",
-   "qty": 898050.8196343799,
-   "qty_share_pct": 3.2,
+   "qty": 1119760.8980373,
+   "qty_share_pct": 3.1,
+   "share_pct": 2.5,
+   "value": 679046.0
+  },
+  {
+   "name": "Thailand",
+   "qty": 533959.598564,
+   "qty_share_pct": 1.5,
    "share_pct": 1.8,
-   "value": 431614.0
+   "value": 471871.0
   },
   {
    "name": "Mexico",
-   "qty": 219551.75285793998,
-   "qty_share_pct": 0.8,
+   "qty": 367486.33990518,
+   "qty_share_pct": 1.0,
    "share_pct": 1.8,
-   "value": 414555.0
+   "value": 471125.0
   }
  ],
  "flow": "imports",
  "hts": "2811.22.10 and .50",
  "id": "silica-2811-22",
  "label": "Silica",
- "latest_month": "2026-09",
+ "latest_month": "2026-10",
  "months": [
   {
    "month": "2023-11",
@@ -286,6 +286,12 @@
    "qty": 28081795.09130256,
    "unit_value": 0.8411,
    "value": 23619517.0
+  },
+  {
+   "month": "2026-10",
+   "qty": 36471032.31945284,
+   "unit_value": 0.7363,
+   "value": 26852750.0
   }
  ],
  "unit": "lb"

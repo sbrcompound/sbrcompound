@@ -2271,6 +2271,72 @@
    },
    "qty": 5470227.0,
    "value": 16496237.0
+  },
+  "2026-10": {
+   "countries": {
+    "1220": {
+     "name": "Canada",
+     "qty": 11.0,
+     "value": 344.0
+    },
+    "4280": {
+     "name": "Germany",
+     "qty": 0.0,
+     "value": 0.0
+    },
+    "4370": {
+     "name": "Hungary",
+     "qty": 10080.0,
+     "value": 27915.0
+    },
+    "5490": {
+     "name": "Thailand",
+     "qty": 3273978.0,
+     "value": 10191612.0
+    },
+    "5520": {
+     "name": "Vietnam",
+     "qty": 340200.0,
+     "value": 825481.0
+    },
+    "5550": {
+     "name": "Cambodia",
+     "qty": 100800.0,
+     "value": 292320.0
+    },
+    "5570": {
+     "name": "Malaysia",
+     "qty": 0.0,
+     "value": 0.0
+    },
+    "5600": {
+     "name": "Indonesia",
+     "qty": 909420.0,
+     "value": 2665537.0
+    },
+    "5700": {
+     "name": "China",
+     "qty": 0.0,
+     "value": 0.0
+    },
+    "7460": {
+     "name": "Guinea",
+     "qty": 0.0,
+     "value": 0.0
+    },
+    "7480": {
+     "name": "Cote D'Ivoire",
+     "qty": 0.0,
+     "value": 0.0
+    },
+    "7490": {
+     "name": "Ghana",
+     "qty": 0.0,
+     "value": 0.0
+    }
+   },
+   "qty": 4634489.0,
+   "value": 14003209.0
   }
  },
  "unit": "KG"

@@ -2,80 +2,80 @@
  "countries": [
   {
    "name": "Canada",
-   "qty": 13026976.17035494,
-   "qty_share_pct": 61.3,
-   "share_pct": 60.4,
-   "value": 23065533.0
+   "qty": 11271642.412575219,
+   "qty_share_pct": 46.2,
+   "share_pct": 45.0,
+   "value": 20345355.0
   },
   {
    "name": "Thailand",
-   "qty": 2608919.5437913197,
-   "qty_share_pct": 12.3,
-   "share_pct": 13.5,
-   "value": 5174889.0
+   "qty": 6830454.39543404,
+   "qty_share_pct": 28.0,
+   "share_pct": 28.5,
+   "value": 12879636.0
   },
   {
    "name": "Mexico",
-   "qty": 2993308.72532404,
-   "qty_share_pct": 14.1,
-   "share_pct": 13.0,
-   "value": 4973126.0
+   "qty": 3061334.56088676,
+   "qty_share_pct": 12.5,
+   "share_pct": 11.3,
+   "value": 5105216.0
   },
   {
    "name": "Germany",
-   "qty": 496882.25534083997,
-   "qty_share_pct": 2.3,
-   "share_pct": 3.3,
-   "value": 1252036.0
+   "qty": 670831.3893040799,
+   "qty_share_pct": 2.7,
+   "share_pct": 4.9,
+   "value": 2218903.0
   },
   {
    "name": "Brazil",
-   "qty": 914380.4593807199,
-   "qty_share_pct": 4.3,
-   "share_pct": 2.8,
-   "value": 1063041.0
-  },
-  {
-   "name": "Italy",
-   "qty": 241461.2924555,
-   "qty_share_pct": 1.1,
-   "share_pct": 2.4,
-   "value": 906545.0
+   "qty": 1010711.4447616199,
+   "qty_share_pct": 4.1,
+   "share_pct": 2.6,
+   "value": 1195196.0
   },
   {
    "name": "France",
-   "qty": 117700.39243656,
-   "qty_share_pct": 0.6,
-   "share_pct": 0.8,
-   "value": 304903.0
-  },
-  {
-   "name": "Malaysia",
-   "qty": 84216.584084,
-   "qty_share_pct": 0.4,
-   "share_pct": 0.8,
-   "value": 294601.0
+   "qty": 508723.28343286,
+   "qty_share_pct": 2.1,
+   "share_pct": 2.3,
+   "value": 1053761.0
   },
   {
    "name": "Korea, South",
-   "qty": 140132.42759506,
-   "qty_share_pct": 0.7,
-   "share_pct": 0.7,
-   "value": 273015.0
+   "qty": 332058.05440177995,
+   "qty_share_pct": 1.4,
+   "share_pct": 1.0,
+   "value": 457279.0
+  },
+  {
+   "name": "Japan",
+   "qty": 95596.84604844,
+   "qty_share_pct": 0.4,
+   "share_pct": 0.8,
+   "value": 373906.0
   },
   {
    "name": "Netherlands",
-   "qty": 325805.74465146,
-   "qty_share_pct": 1.5,
-   "share_pct": 0.6,
-   "value": 211366.0
+   "qty": 165320.24102855998,
+   "qty_share_pct": 0.7,
+   "share_pct": 0.8,
+   "value": 344656.0
+  },
+  {
+   "name": "Italy",
+   "qty": 75702.33152555999,
+   "qty_share_pct": 0.3,
+   "share_pct": 0.7,
+   "value": 334743.0
   }
  ],
  "flow": "imports",
  "hts": "4005.10.00",
  "id": "compound-4005-10",
  "label": "Compounded rubber with carbon black or silica",
- "latest_month": "2026-09",
+ "latest_month": "2026-10",
  "months": [
   {
    "month": "2023-11",
@@ -286,6 +286,12 @@
    "qty": 21247590.6327919,
    "unit_value": 1.7979,
    "value": 38201237.0
+  },
+  {
+   "month": "2026-10",
+   "qty": 24394431.48199536,
+   "unit_value": 1.8527,
+   "value": 45195022.0
   }
  ],
  "unit": "lb"

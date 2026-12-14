@@ -1,81 +1,81 @@
 {
  "countries": [
   {
-   "name": "Mexico",
-   "qty": 10509014.94661958,
-   "qty_share_pct": 24.3,
-   "share_pct": 24.4,
-   "value": 11373196.0
-  },
-  {
    "name": "Korea, South",
-   "qty": 11795716.483311139,
-   "qty_share_pct": 27.2,
-   "share_pct": 23.4,
-   "value": 10883181.0
+   "qty": 13188372.183119899,
+   "qty_share_pct": 28.7,
+   "share_pct": 22.8,
+   "value": 11290435.0
   },
   {
-   "name": "France",
-   "qty": 4508629.6277096,
-   "qty_share_pct": 10.4,
-   "share_pct": 12.2,
-   "value": 5686899.0
+   "name": "Mexico",
+   "qty": 9872077.42547538,
+   "qty_share_pct": 21.5,
+   "share_pct": 21.6,
+   "value": 10670984.0
   },
   {
    "name": "Germany",
-   "qty": 4740937.32704686,
-   "qty_share_pct": 10.9,
-   "share_pct": 12.1,
-   "value": 5645207.0
-  },
-  {
-   "name": "Singapore",
-   "qty": 2834668.4908340797,
-   "qty_share_pct": 6.5,
-   "share_pct": 8.9,
-   "value": 4162107.0
+   "qty": 6745796.886826039,
+   "qty_share_pct": 14.7,
+   "share_pct": 15.8,
+   "value": 7841686.0
   },
   {
    "name": "Taiwan",
-   "qty": 3748131.82720488,
-   "qty_share_pct": 8.7,
-   "share_pct": 8.6,
-   "value": 3986074.0
+   "qty": 4833663.75444406,
+   "qty_share_pct": 10.5,
+   "share_pct": 11.1,
+   "value": 5496716.0
+  },
+  {
+   "name": "France",
+   "qty": 3865117.92191256,
+   "qty_share_pct": 8.4,
+   "share_pct": 10.0,
+   "value": 4957854.0
+  },
+  {
+   "name": "Singapore",
+   "qty": 1938337.2768432999,
+   "qty_share_pct": 4.2,
+   "share_pct": 5.4,
+   "value": 2659195.0
   },
   {
    "name": "Japan",
-   "qty": 1394430.4210178598,
-   "qty_share_pct": 3.2,
-   "share_pct": 2.8,
-   "value": 1295563.0
+   "qty": 1604019.4842560198,
+   "qty_share_pct": 3.5,
+   "share_pct": 3.5,
+   "value": 1714236.0
+  },
+  {
+   "name": "Thailand",
+   "qty": 925941.5003999999,
+   "qty_share_pct": 2.0,
+   "share_pct": 2.6,
+   "value": 1304859.0
   },
   {
    "name": "Spain",
-   "qty": 707866.84469746,
-   "qty_share_pct": 1.6,
-   "share_pct": 2.4,
-   "value": 1107849.0
+   "qty": 709568.8133600999,
+   "qty_share_pct": 1.5,
+   "share_pct": 2.3,
+   "value": 1162916.0
   },
   {
-   "name": "China",
-   "qty": 1500790.2346971398,
-   "qty_share_pct": 3.5,
-   "share_pct": 1.8,
-   "value": 847129.0
-  },
-  {
-   "name": "Hungary",
-   "qty": 259263.62011199998,
-   "qty_share_pct": 0.6,
-   "share_pct": 0.7,
-   "value": 333664.0
+   "name": "Brazil",
+   "qty": 401197.22438759997,
+   "qty_share_pct": 0.9,
+   "share_pct": 1.1,
+   "value": 560568.0
   }
  ],
  "flow": "imports",
  "hts": "4002.19.00",
  "id": "sbr-4002-19",
  "label": "SBR, all dry forms",
- "latest_month": "2026-09",
+ "latest_month": "2026-10",
  "months": [
   {
    "month": "2023-11",
@@ -286,6 +286,12 @@
    "qty": 43297286.908795774,
    "unit_value": 1.0748,
    "value": 46535156.0
+  },
+  {
+   "month": "2026-10",
+   "qty": 45961505.00176456,
+   "unit_value": 1.0769,
+   "value": 49495999.0
   }
  ],
  "unit": "lb"

@@ -1471,6 +1471,72 @@
    },
    "qty": 0.0,
    "value": 246682.0
+  },
+  "2026-10": {
+   "countries": {
+    "1220": {
+     "name": "Canada",
+     "qty": 0.0,
+     "value": 227022.0
+    },
+    "3510": {
+     "name": "Brazil",
+     "qty": 0.0,
+     "value": 0.0
+    },
+    "4210": {
+     "name": "Netherlands",
+     "qty": 0.0,
+     "value": 0.0
+    },
+    "4279": {
+     "name": "France",
+     "qty": 0.0,
+     "value": 0.0
+    },
+    "4330": {
+     "name": "Austria",
+     "qty": 0.0,
+     "value": 0.0
+    },
+    "4351": {
+     "name": "Czech Republic",
+     "qty": 0.0,
+     "value": 0.0
+    },
+    "4550": {
+     "name": "Poland",
+     "qty": 0.0,
+     "value": 0.0
+    },
+    "5330": {
+     "name": "India",
+     "qty": 0.0,
+     "value": 31346.0
+    },
+    "5420": {
+     "name": "Sri Lanka",
+     "qty": 0.0,
+     "value": 0.0
+    },
+    "5490": {
+     "name": "Thailand",
+     "qty": 0.0,
+     "value": 0.0
+    },
+    "5700": {
+     "name": "China",
+     "qty": 0.0,
+     "value": 0.0
+    },
+    "5880": {
+     "name": "Japan",
+     "qty": 0.0,
+     "value": 0.0
+    }
+   },
+   "qty": 0.0,
+   "value": 258368.0
   }
  },
  "unit": "-"

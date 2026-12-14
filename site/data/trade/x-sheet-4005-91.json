@@ -2,80 +2,80 @@
  "countries": [
   {
    "name": "Canada",
-   "qty": 3156688.898447,
-   "qty_share_pct": 49.5,
-   "share_pct": 54.5,
-   "value": 5221247.0
+   "qty": 2244605.65583632,
+   "qty_share_pct": 40.1,
+   "share_pct": 43.0,
+   "value": 4214049.0
   },
   {
    "name": "Mexico",
-   "qty": 951530.55515034,
-   "qty_share_pct": 14.9,
-   "share_pct": 20.8,
-   "value": 1995588.0
-  },
-  {
-   "name": "India",
-   "qty": 1254835.92134208,
-   "qty_share_pct": 19.7,
-   "share_pct": 4.0,
-   "value": 380330.0
+   "qty": 948225.8258429599,
+   "qty_share_pct": 17.0,
+   "share_pct": 26.3,
+   "value": 2577627.0
   },
   {
    "name": "United Kingdom",
-   "qty": 115467.1097225,
-   "qty_share_pct": 1.8,
-   "share_pct": 3.4,
-   "value": 325929.0
+   "qty": 246318.07608735998,
+   "qty_share_pct": 4.4,
+   "share_pct": 5.4,
+   "value": 533609.0
   },
   {
-   "name": "Turkey",
-   "qty": 447317.92959799996,
-   "qty_share_pct": 7.0,
-   "share_pct": 2.0,
-   "value": 192300.0
+   "name": "India",
+   "qty": 1314296.7980261,
+   "qty_share_pct": 23.5,
+   "share_pct": 4.3,
+   "value": 421170.0
   },
   {
    "name": "Korea, South",
-   "qty": 16980.003419239998,
-   "qty_share_pct": 0.3,
-   "share_pct": 2.0,
-   "value": 191279.0
-  },
-  {
-   "name": "Japan",
-   "qty": 23258.768641,
-   "qty_share_pct": 0.4,
-   "share_pct": 1.7,
-   "value": 163595.0
-  },
-  {
-   "name": "Philippines",
-   "qty": 8902.266139559999,
-   "qty_share_pct": 0.1,
-   "share_pct": 1.4,
-   "value": 132630.0
-  },
-  {
-   "name": "France",
-   "qty": 21272.403660379998,
-   "qty_share_pct": 0.3,
-   "share_pct": 1.3,
-   "value": 120614.0
+   "qty": 45637.89285662,
+   "qty_share_pct": 0.8,
+   "share_pct": 4.0,
+   "value": 396295.0
   },
   {
    "name": "Peru",
-   "qty": 8291.58567382,
-   "qty_share_pct": 0.1,
-   "share_pct": 1.2,
-   "value": 119195.0
+   "qty": 22295.34855606,
+   "qty_share_pct": 0.4,
+   "share_pct": 3.9,
+   "value": 378916.0
+  },
+  {
+   "name": "France",
+   "qty": 31856.796859,
+   "qty_share_pct": 0.6,
+   "share_pct": 1.7,
+   "value": 165248.0
+  },
+  {
+   "name": "Venezuela",
+   "qty": 123802.78784871999,
+   "qty_share_pct": 2.2,
+   "share_pct": 1.4,
+   "value": 140893.0
+  },
+  {
+   "name": "Brazil",
+   "qty": 87867.43914271999,
+   "qty_share_pct": 1.6,
+   "share_pct": 1.1,
+   "value": 106331.0
+  },
+  {
+   "name": "Belgium",
+   "qty": 45970.790872239995,
+   "qty_share_pct": 0.8,
+   "share_pct": 1.0,
+   "value": 100973.0
   }
  ],
  "flow": "exports",
  "hts": "4005.91.00",
  "id": "x-sheet-4005-91",
  "label": "Compound in plates, sheets and strip",
- "latest_month": "2026-09",
+ "latest_month": "2026-10",
  "months": [
   {
    "month": "2023-11",
@@ -286,6 +286,12 @@
    "qty": 6376202.92769614,
    "unit_value": 1.5035,
    "value": 9586481.0
+  },
+  {
+   "month": "2026-10",
+   "qty": 5593228.999580519,
+   "unit_value": 1.7512,
+   "value": 9795076.0
   }
  ],
  "unit": "lb"

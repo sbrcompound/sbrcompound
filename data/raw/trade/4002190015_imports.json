@@ -2000,6 +2000,72 @@
    },
    "qty": 1988977.0,
    "value": 4879844.0
+  },
+  "2026-10": {
+   "countries": {
+    "2010": {
+     "name": "Mexico",
+     "qty": 1223041.0,
+     "value": 3089348.0
+    },
+    "3510": {
+     "name": "Brazil",
+     "qty": 0.0,
+     "value": 0.0
+    },
+    "3570": {
+     "name": "Argentina",
+     "qty": 0.0,
+     "value": 0.0
+    },
+    "4279": {
+     "name": "France",
+     "qty": 0.0,
+     "value": 0.0
+    },
+    "4280": {
+     "name": "Germany",
+     "qty": 187200.0,
+     "value": 374226.0
+    },
+    "4550": {
+     "name": "Poland",
+     "qty": 99819.0,
+     "value": 199459.0
+    },
+    "5330": {
+     "name": "India",
+     "qty": 0.0,
+     "value": 0.0
+    },
+    "5490": {
+     "name": "Thailand",
+     "qty": 0.0,
+     "value": 0.0
+    },
+    "5700": {
+     "name": "China",
+     "qty": 40.0,
+     "value": 433.0
+    },
+    "5800": {
+     "name": "Korea, South",
+     "qty": 0.0,
+     "value": 0.0
+    },
+    "5830": {
+     "name": "Taiwan",
+     "qty": 17600.0,
+     "value": 31680.0
+    },
+    "5880": {
+     "name": "Japan",
+     "qty": 0.0,
+     "value": 0.0
+    }
+   },
+   "qty": 1527700.0,
+   "value": 3695146.0
   }
  },
  "unit": "KG"

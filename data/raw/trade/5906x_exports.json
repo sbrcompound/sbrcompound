@@ -2311,6 +2311,72 @@
    },
    "qty": 2684284.0,
    "value": 19082568.0
+  },
+  "2026-10": {
+   "countries": {
+    "1220": {
+     "name": "Canada",
+     "qty": 500248.0,
+     "value": 4236875.0
+    },
+    "2010": {
+     "name": "Mexico",
+     "qty": 1055773.0,
+     "value": 10810880.0
+    },
+    "2190": {
+     "name": "Nicaragua",
+     "qty": 12020.0,
+     "value": 164099.0
+    },
+    "2470": {
+     "name": "Dominican Republic",
+     "qty": 78856.0,
+     "value": 825350.0
+    },
+    "3510": {
+     "name": "Brazil",
+     "qty": 761142.0,
+     "value": 167866.0
+    },
+    "4120": {
+     "name": "United Kingdom",
+     "qty": 45626.0,
+     "value": 457524.0
+    },
+    "4210": {
+     "name": "Netherlands",
+     "qty": 41585.0,
+     "value": 297161.0
+    },
+    "4280": {
+     "name": "Germany",
+     "qty": 114942.0,
+     "value": 668381.0
+    },
+    "4550": {
+     "name": "Poland",
+     "qty": 14581.0,
+     "value": 415097.0
+    },
+    "5700": {
+     "name": "China",
+     "qty": 57993.0,
+     "value": 190854.0
+    },
+    "5880": {
+     "name": "Japan",
+     "qty": 24970.0,
+     "value": 316557.0
+    },
+    "6021": {
+     "name": "Australia",
+     "qty": 24068.0,
+     "value": 228917.0
+    }
+   },
+   "qty": 2916651.0,
+   "value": 20832440.0
   }
  },
  "unit": "KG"

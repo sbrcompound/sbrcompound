@@ -4,78 +4,78 @@
    "name": "Mexico",
    "qty": 0.0,
    "qty_share_pct": null,
-   "share_pct": 31.7,
-   "value": 639400.0
+   "share_pct": 34.6,
+   "value": 722430.0
   },
   {
    "name": "Japan",
    "qty": 0.0,
    "qty_share_pct": null,
-   "share_pct": 21.1,
-   "value": 425427.0
+   "share_pct": 15.3,
+   "value": 318508.0
   },
   {
    "name": "Canada",
    "qty": 0.0,
    "qty_share_pct": null,
-   "share_pct": 14.1,
-   "value": 284208.0
-  },
-  {
-   "name": "China",
-   "qty": 0.0,
-   "qty_share_pct": null,
-   "share_pct": 11.7,
-   "value": 235763.0
-  },
-  {
-   "name": "Thailand",
-   "qty": 0.0,
-   "qty_share_pct": null,
-   "share_pct": 5.7,
-   "value": 115418.0
-  },
-  {
-   "name": "France",
-   "qty": 0.0,
-   "qty_share_pct": null,
-   "share_pct": 4.0,
-   "value": 81733.0
+   "share_pct": 12.9,
+   "value": 269283.0
   },
   {
    "name": "Peru",
    "qty": 0.0,
    "qty_share_pct": null,
-   "share_pct": 3.8,
-   "value": 76677.0
+   "share_pct": 11.3,
+   "value": 235129.0
+  },
+  {
+   "name": "China",
+   "qty": 0.0,
+   "qty_share_pct": null,
+   "share_pct": 9.3,
+   "value": 193611.0
+  },
+  {
+   "name": "United Kingdom",
+   "qty": 0.0,
+   "qty_share_pct": null,
+   "share_pct": 8.0,
+   "value": 166241.0
+  },
+  {
+   "name": "Thailand",
+   "qty": 0.0,
+   "qty_share_pct": null,
+   "share_pct": 3.6,
+   "value": 75111.0
   },
   {
    "name": "Korea, South",
    "qty": 0.0,
    "qty_share_pct": null,
-   "share_pct": 3.5,
+   "share_pct": 3.4,
    "value": 70720.0
   },
   {
-   "name": "Netherlands",
+   "name": "India",
    "qty": 0.0,
    "qty_share_pct": null,
-   "share_pct": 3.2,
-   "value": 64857.0
+   "share_pct": 1.5,
+   "value": 31346.0
   },
   {
-   "name": "Brazil",
+   "name": "France",
    "qty": 0.0,
    "qty_share_pct": null,
-   "share_pct": 0.7,
-   "value": 14115.0
+   "share_pct": 0.2,
+   "value": 3437.0
   }
  ],
  "flow": "imports",
  "hts": "4012.11 to .19",
  "id": "tires-retread",
  "label": "Retreaded tires",
- "latest_month": "2026-09",
+ "latest_month": "2026-10",
  "months": [
   {
    "month": "2023-11",
@@ -286,6 +286,12 @@
    "qty": 0.0,
    "unit_value": null,
    "value": 2019336.0
+  },
+  {
+   "month": "2026-10",
+   "qty": 0.0,
+   "unit_value": null,
+   "value": 2086076.0
   }
  ],
  "unit": "-"

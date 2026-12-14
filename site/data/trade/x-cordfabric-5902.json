@@ -2,80 +2,80 @@
  "countries": [
   {
    "name": "Canada",
-   "qty": 564667.7870379799,
-   "qty_share_pct": 50.3,
-   "share_pct": 38.3,
-   "value": 1322989.0
+   "qty": 843177.7626225799,
+   "qty_share_pct": 46.9,
+   "share_pct": 47.8,
+   "value": 2046993.0
   },
   {
    "name": "Mexico",
-   "qty": 377603.35310835997,
-   "qty_share_pct": 33.6,
-   "share_pct": 36.7,
-   "value": 1267799.0
-  },
-  {
-   "name": "Thailand",
-   "qty": 58235.1065073,
-   "qty_share_pct": 5.2,
-   "share_pct": 11.9,
-   "value": 409329.0
-  },
-  {
-   "name": "Slovenia",
-   "qty": 17789.099920779998,
-   "qty_share_pct": 1.6,
-   "share_pct": 3.0,
-   "value": 103689.0
-  },
-  {
-   "name": "Lithuania",
-   "qty": 39169.53008954,
-   "qty_share_pct": 3.5,
-   "share_pct": 2.8,
-   "value": 98237.0
-  },
-  {
-   "name": "Belgium",
-   "qty": 10271.33678658,
-   "qty_share_pct": 0.9,
-   "share_pct": 2.5,
-   "value": 87147.0
-  },
-  {
-   "name": "Chile",
-   "qty": 16911.660118019998,
-   "qty_share_pct": 1.5,
-   "share_pct": 1.8,
-   "value": 60677.0
-  },
-  {
-   "name": "Pakistan",
-   "qty": 20114.97678488,
-   "qty_share_pct": 1.8,
-   "share_pct": 1.5,
-   "value": 50451.0
-  },
-  {
-   "name": "Bangladesh",
-   "qty": 6977.6305923,
-   "qty_share_pct": 0.6,
-   "share_pct": 0.5,
-   "value": 17500.0
+   "qty": 395138.92142783996,
+   "qty_share_pct": 22.0,
+   "share_pct": 29.6,
+   "value": 1267757.0
   },
   {
    "name": "Brazil",
-   "qty": 5425.57626782,
+   "qty": 22689.97600504,
+   "qty_share_pct": 1.3,
+   "share_pct": 6.7,
+   "value": 287475.0
+  },
+  {
+   "name": "Bangladesh",
+   "qty": 289482.38236434,
+   "qty_share_pct": 16.1,
+   "share_pct": 6.0,
+   "value": 257082.0
+  },
+  {
+   "name": "Thailand",
+   "qty": 21296.654509199998,
+   "qty_share_pct": 1.2,
+   "share_pct": 3.6,
+   "value": 156161.0
+  },
+  {
+   "name": "Korea, South",
+   "qty": 163836.53000529998,
+   "qty_share_pct": 9.1,
+   "share_pct": 2.9,
+   "value": 122619.0
+  },
+  {
+   "name": "Costa Rica",
+   "qty": 18595.991799699998,
+   "qty_share_pct": 1.0,
+   "share_pct": 1.6,
+   "value": 69854.0
+  },
+  {
+   "name": "India",
+   "qty": 14045.650712019999,
+   "qty_share_pct": 0.8,
+   "share_pct": 0.8,
+   "value": 35366.0
+  },
+  {
+   "name": "Lithuania",
+   "qty": 9016.9065158,
    "qty_share_pct": 0.5,
    "share_pct": 0.5,
-   "value": 16707.0
+   "value": 22706.0
+  },
+  {
+   "name": "South Africa",
+   "qty": 787.05027534,
+   "qty_share_pct": 0.0,
+   "share_pct": 0.1,
+   "value": 4988.0
   }
  ],
  "flow": "exports",
  "hts": "5902",
  "id": "x-cordfabric-5902",
  "label": "Tire cord fabric, incl. rubber-dipped",
- "latest_month": "2026-09",
+ "latest_month": "2026-10",
  "months": [
   {
    "month": "2023-11",
@@ -286,6 +286,12 @@
    "qty": 1122704.0692349998,
    "unit_value": 3.0729,
    "value": 3449983.0
+  },
+  {
+   "month": "2026-10",
+   "qty": 1796434.5372843798,
+   "unit_value": 2.3857,
+   "value": 4285668.0
   }
  ],
  "unit": "lb"
