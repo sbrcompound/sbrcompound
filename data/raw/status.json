@@ -1,6 +1,6 @@
 {
  "fx": {
-  "at": "2026-12-17T23:08:02Z",
+  "at": "2026-12-18T23:09:16Z",
   "ok": true,
   "warnings": []
  },
@@ -10,9 +10,10 @@
   "warnings": []
  },
  "oil": {
-  "at": "2026-12-17T23:06:57Z",
-  "ok": true,
-  "warnings": []
+  "at": "2026-12-18T23:08:12Z",
+  "error": "HTTP 403 for https://api.eia.gov/v2/petroleum/pri/spt/data/?api_key=%2A%2A%2A&frequency=daily&data%5B0%5D=value&facets%5Bseries%5D%5B%5D=RBRTE&facets%5Bseries%5D%5B%5D=RWTC&start=2025-11-13&sort%5B0%5D%5Bcolumn%5D=period&sort%5B0%5D%5Bdirection%5D=asc&length=5000",
+  "last_ok": "2026-12-17T23:06:57Z",
+  "ok": false
  },
  "trade": {
   "at": "2026-12-14T15:24:48Z",
