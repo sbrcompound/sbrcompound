@@ -5,11 +5,9 @@
   "warnings": []
  },
  "news": {
-  "at": "2026-12-19T12:48:48Z",
+  "at": "2026-12-19T15:36:57Z",
   "ok": true,
-  "warnings": [
-   "Recycling Today: mismatched tag: line 7, column 9"
-  ]
+  "warnings": []
  },
  "oil": {
   "at": "2026-12-18T23:08:12Z",
