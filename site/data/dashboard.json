@@ -761,7 +761,7 @@
    "value": 83.33
   },
   "policy": {
-   "count_30d": 3,
+   "count_30d": 2,
    "latest": [
     {
      "category": "Trade policy",
@@ -7617,14 +7617,14 @@
    "strength_30d_pct": -1.71
   }
  },
- "generated": "2026-12-25T01:02:10Z",
+ "generated": "2026-12-25T10:18:46Z",
  "jobs": {
   "fx": {
    "at": "2026-12-24T23:20:35Z",
    "ok": true
   },
   "news": {
-   "at": "2026-12-25T01:02:10Z",
+   "at": "2026-12-25T10:18:46Z",
    "ok": true
   },
   "oil": {
